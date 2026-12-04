@@ -1,0 +1,109 @@
+{
+  "note": "These findings existed when the design law was adopted in this repository. They are a WORK QUEUE, not a clearance and not a naming. A naming has an owner, a reason, an anchor and an expiry; this file has none of those. Every entry stays here until it is fixed, or until STYLE.md names the choice on purpose (owner, reason, anchor, expiry). The gate does not fail on these, and it does fail on anything new. The key is the rule and the file, not the line: a line moves when the file is edited, and a queue that empties itself when the code shifts is not a queue.",
+  "created": "2026-12-04",
+  "tool": "non-slop",
+  "entries": [
+    {
+      "key": "font-not-loaded@research/paper-print.css",
+      "rule": "font-not-loaded",
+      "file": "research/paper-print.css",
+      "severity": "P1"
+    },
+    {
+      "key": "heavy-image@public/img/illustration-1950-tank.png",
+      "rule": "heavy-image",
+      "file": "public/img/illustration-1950-tank.png",
+      "severity": "P2"
+    },
+    {
+      "key": "heavy-image@public/img/illustration-1969-chrono.png",
+      "rule": "heavy-image",
+      "file": "public/img/illustration-1969-chrono.png",
+      "severity": "P2"
+    },
+    {
+      "key": "heavy-image@public/img/illustration-1972-royaloak.png",
+      "rule": "heavy-image",
+      "file": "public/img/illustration-1972-royaloak.png",
+      "severity": "P2"
+    },
+    {
+      "key": "heavy-image@public/img/illustration-vintage-1960.png",
+      "rule": "heavy-image",
+      "file": "public/img/illustration-vintage-1960.png",
+      "severity": "P2"
+    },
+    {
+      "key": "heavy-image@public/img/watchmaking/greubel-tourbillon.jpg",
+      "rule": "heavy-image",
+      "file": "public/img/watchmaking/greubel-tourbillon.jpg",
+      "severity": "P2"
+    },
+    {
+      "key": "heavy-image@public/img/watchmaking/movement-jewels.jpg",
+      "rule": "heavy-image",
+      "file": "public/img/watchmaking/movement-jewels.jpg",
+      "severity": "P2"
+    },
+    {
+      "key": "heavy-image@public/img/watchmaking/omega-321.jpg",
+      "rule": "heavy-image",
+      "file": "public/img/watchmaking/omega-321.jpg",
+      "severity": "P2"
+    },
+    {
+      "key": "heavy-image@public/img/watchmaking/prague-orloj.jpg",
+      "rule": "heavy-image",
+      "file": "public/img/watchmaking/prague-orloj.jpg",
+      "severity": "P2"
+    },
+    {
+      "key": "index-key@src/components/MarketChart.tsx",
+      "rule": "index-key",
+      "file": "src/components/MarketChart.tsx",
+      "severity": "P1"
+    },
+    {
+      "key": "index-key@src/components/Sparkline.tsx",
+      "rule": "index-key",
+      "file": "src/components/Sparkline.tsx",
+      "severity": "P1"
+    },
+    {
+      "key": "index-key@src/pages/About.tsx",
+      "rule": "index-key",
+      "file": "src/pages/About.tsx",
+      "severity": "P1"
+    },
+    {
+      "key": "index-key@src/pages/Dossier.tsx",
+      "rule": "index-key",
+      "file": "src/pages/Dossier.tsx",
+      "severity": "P1"
+    },
+    {
+      "key": "index-key@src/pages/Economy.tsx",
+      "rule": "index-key",
+      "file": "src/pages/Economy.tsx",
+      "severity": "P1"
+    },
+    {
+      "key": "index-key@src/pages/Home.tsx",
+      "rule": "index-key",
+      "file": "src/pages/Home.tsx",
+      "severity": "P1"
+    },
+    {
+      "key": "z-index-guess@scripts/spatial/spatial-falsify.mjs",
+      "rule": "z-index-guess",
+      "file": "scripts/spatial/spatial-falsify.mjs",
+      "severity": "P1"
+    },
+    {
+      "key": "z-index-guess@src/index.css",
+      "rule": "z-index-guess",
+      "file": "src/index.css",
+      "severity": "P1"
+    }
+  ]
+}
