@@ -85,7 +85,7 @@ export const POM_COLLECTION: PomWatch[] = [
     tip: 'AP\'s loudest hitter. Multiple sales per year means comp evidence is consistent — the most cited AP in the secondary market.',
   },
   {
-    position: 6, brand: 'Rolex', reference: '116655BKSRS', watch: 'Yacht-Master 40 candidate — reported 116655BKSRS',
+    position: 6, brand: 'Rolex', reference: '116655BKSRS', watch: 'Yacht-Master 40 candidate',
     image: '/img/pom/06-pom-watch.jpg',
     price_thb_at_publication: 800_000,
     dossierId: null,
