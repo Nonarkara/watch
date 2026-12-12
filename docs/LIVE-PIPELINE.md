@@ -55,6 +55,16 @@ is not proof of a completed scheduled run; check health after the next 06:40 UTC
 - The frontend picks the fresher valid snapshot of live vs build, so a stale KV entry never
   hides a newer deploy, and the SPA fallback HTML is never mistaken for data.
 
+### Verify what readers receive
+
+Run `node scripts/verify-live-directory.mjs` on Node 24. The existing daily
+production workflow runs the same read-only check: it requests the health
+receipt, the attention snapshot, and the published register. It fails on stale
+or malformed attention, repeated references, or links to dossiers absent from
+the live register. A configured cron or a successful upload alone is not proof.
+This check does not certify freshness of prices, catalogues, or film sightings;
+those still pass through evidence review before publication.
+
 ## Why not a collector on the M3
 
 The M3 runs FloodDash (must not fail) and was at 12.9 of 13.3 GB swap used when this was
