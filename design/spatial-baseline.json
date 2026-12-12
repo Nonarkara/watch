@@ -41649,7 +41649,7 @@
       "239": {
         "findings": [],
         "firstAction": {
-          "y": 821,
+          "y": 669,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -41673,7 +41673,7 @@
       "240": {
         "findings": [],
         "firstAction": {
-          "y": 821,
+          "y": 669,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -41697,7 +41697,7 @@
       "241": {
         "findings": [],
         "firstAction": {
-          "y": 821,
+          "y": 669,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
