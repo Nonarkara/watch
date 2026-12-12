@@ -162,7 +162,7 @@ function verifyMarket() {
     browser('fill', '.pom-watch-search input', '116500LN')
     assert(evaluate(`document.fonts.ready.then(() =>
       document.querySelector('.pom-watch-search input').clientWidth >= 56 &&
-      document.querySelector('#pom-watch-select').options.length === 1 &&
+      [...document.querySelector('#pom-watch-select').options].filter(option => option.value !== 'unlisted').length === 1 &&
       document.documentElement.scrollWidth === innerWidth)`), 'Pom search must stay readable after Clear appears at 239px')
     browser('press', 'Escape')
     assert(evaluate("document.querySelector('.pom-watch-search input').value === ''"))
@@ -314,6 +314,8 @@ try {
         browser('scrollintoview', '.pom-lab-controls')
         browser('screenshot', join(out, `collector-basis-${width}.png`))
         browser('click', '.pom-history-toggle')
+        browser('select', '#pom-exit-costs select', 'chrono24')
+        browser('fill', '#pom-exit-costs input[aria-label="Annual ownership-cost reserve · USD"]', '0')
         browser('wait', '.pom-decision')
         browser('click', '.pom-basis-jumps a[href="#pom-decision"]')
         assert(evaluate(`document.activeElement.id==='pom-decision' &&

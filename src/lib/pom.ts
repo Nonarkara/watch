@@ -4,15 +4,8 @@
 // romanisations are translated to canonical brand+reference here so the
 // dossiers, brands, and 4-axis scoring all read as the catalogue would.
 //
-// The 4-axis scores are honest deductions from the reference's standing
-// in the catalogue, not PR claims. Rarity and Demand follow the same
-// logic as the dossier Top4Tiles. Provenance is the citation count
-// in the article itself. Resellability is the comp evidence we have on
-// the reference family in our register.
-//
-// We do not editorialise. The page does not ask how the watches were
-// paid for. The page is the system doing what the system does:
-// scoring public references on public data.
+// The four tiers and collecting notes are editorial, not computed results.
+// Reported reference labels do not establish ownership or authentication.
 
 export type PomAxisTier = 'STRONG' | 'NEUTRAL' | 'WEAK' | 'UNKNOWN'
 
@@ -92,13 +85,12 @@ export const POM_COLLECTION: PomWatch[] = [
     tip: 'AP\'s loudest hitter. Multiple sales per year means comp evidence is consistent — the most cited AP in the secondary market.',
   },
   {
-    position: 6, brand: 'Rolex', reference: '116655BKSRS', watch: 'Sea-Dweller Rolesor — Black / Everose (mod)',
+    position: 6, brand: 'Rolex', reference: '116655BKSRS', watch: 'Yacht-Master 40 candidate — reported 116655BKSRS',
     image: '/img/pom/06-pom-watch.jpg',
     price_thb_at_publication: 800_000,
     dossierId: null,
     rarity: 'WEAK', demand: 'NEUTRAL', provenance: 'WEAK', resellability: 'WEAK',
-    note: 'The article\'s label (116655BKSRS) overlaps the Yacht-Master 40 reference family. Either way, a two-tone Rolex; a working piece, not a trophy.',
-    tip: 'Lowest scores in the collection. The reference label is ambiguous, the modification is not catalogued, and the buyer pool is small. A watch to wear, not to chase.',
+    note: 'The reported code points toward the Yacht-Master 40 family. It is not enough to authenticate the photographed watch or establish a modification.',
   },
   {
     position: 7, brand: 'Patek Philippe', reference: '3970', watch: 'Perpetual Calendar Chronograph — yellow gold',
@@ -211,6 +203,7 @@ export const POM_BIO = {
   article_date: '2018-01-01',
   article_source: 'Voice TV (CSI LA compilation)',
   article_url: 'https://www.voicetv.co.th/read/r1MN-VvQf',
+  reviewed_url: 'https://www.voicetv.co.th/read/r1-h6KOQM',
   total_count: 14,
   /** Short, honest editorial framing. Does not ask how the watches were
    *  paid for. Does not call them "luxury" pejoratively. The framing is
@@ -219,3 +212,24 @@ export const POM_BIO = {
   framing:
     'General Prawit Wongsuwan is a well-respected figure in Thailand — a former army officer, former Deputy Prime Minister, and former Minister of Defence. The watches attributed to him are public record. We score them on the four axes the rest of the site uses — Rarity, Demand, Provenance, Resellability — exactly the way we would score any other reference.',
 }
+
+/** Source descriptions paraphrase the numbered list in the accessible Voice TV follow-up.
+ * The two dossier links are related reading, not proof of a matching sale configuration. */
+export const POM_IDENTIFICATIONS: readonly {
+  position: number; sourceLabel: string; scope: string; gap: string; exactDossierId?: string
+}[] = [
+  { position: 1, sourceLabel: 'Richard Mille RM 029', scope: 'reported ref', gap: 'No matching dossier; configuration unverified.' },
+  { position: 2, sourceLabel: 'Richard Mille RM 30', scope: 'reported ref', gap: 'No matching dossier; configuration unverified.' },
+  { position: 3, sourceLabel: 'Platinum Daytona, ice-blue dial', scope: 'candidate', gap: '116506 is a candidate; the report gives no reference or dial variant.' },
+  { position: 4, sourceLabel: 'Patek Philippe 5960/1A', scope: 'reported ref', gap: 'Suffix and dial not given; no matching dossier.' },
+  { position: 5, sourceLabel: 'Royal Oak automatic chronograph, blue dial', scope: 'candidate', gap: '26331ST dossier is related; source does not give the exact reference.' },
+  { position: 6, sourceLabel: 'Rolex 116655BKSRS', scope: 'reported code', gap: 'Yacht-Master candidate; code suffix and configuration are unverified.' },
+  { position: 7, sourceLabel: 'Patek Philippe 3970', scope: 'reported family', gap: 'Metal/series not fixed by the reference string; no matching dossier.' },
+  { position: 8, sourceLabel: 'Patek Philippe 5960P', scope: 'reported ref', gap: 'Full suffix and dial unknown; no matching dossier.' },
+  { position: 9, sourceLabel: 'Pro Hunter Deepsea Green', scope: 'modified family', gap: 'Custom configuration and base reference unresolved; stock Deepsea sales are not substitutes.' },
+  { position: 10, sourceLabel: 'Richard Mille RM010', scope: 'reported ref', gap: 'No matching dossier; the price reported was a starting price.' },
+  { position: 11, sourceLabel: 'Two-tone steel/yellow gold Daytona', scope: 'candidate', gap: '116503 is a candidate; numbered reference not supplied.' },
+  { position: 12, sourceLabel: '40 mm two-tone Everose Yacht-Master, chocolate dial', scope: 'candidate', gap: '116621 is a candidate, not an independently verified identification.' },
+  { position: 13, sourceLabel: 'Black-dial Royal Oak 15400ST.OO.1220ST.01', scope: 'reported ref', gap: 'The source diameter conflicts with the 41 mm dossier; dossier is base-reference reading, not a verified configuration match.' },
+  { position: 14, sourceLabel: 'Rolex Datejust Oyster 41', scope: 'candidate', gap: 'Model line only; 126300 is not established by the source.' },
+] as const

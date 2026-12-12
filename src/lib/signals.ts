@@ -41,5 +41,7 @@ export function scarcityReasons(card: Card): string[] {
     reasons.push(size ? `${size.toLocaleString()}-piece edition` : 'stated limited edition')
   }
   if (card.scarcity_public.waitlist_evidence_n > 0) reasons.push('sourced waitlist evidence')
+  if (card.computed.scarcity.components?.some(part => part.key === 'brand_tightness')) reasons.push('brand output proxy')
+  if (card.computed.scarcity.components?.some(part => part.key === 'availability')) reasons.push('observed listings')
   return reasons
 }

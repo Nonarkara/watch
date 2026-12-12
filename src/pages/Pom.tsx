@@ -19,9 +19,11 @@ import { useDataset } from '../lib/dataset-context.ts'
 import { useSaved } from '../lib/saved-store.ts'
 import type { Card, ContextIndex } from '../lib/data.ts'
 import { saleWindowLabel } from '../lib/format.ts'
-import { POM_AGGREGATE, POM_BIO, POM_COLLECTION, type PomAxisTier, type PomWatch } from '../lib/pom.ts'
+import { POM_AGGREGATE, POM_BIO, POM_COLLECTION, POM_IDENTIFICATIONS, type PomAxisTier, type PomWatch } from '../lib/pom.ts'
 import {
   NEUTRAL_ANNUAL_RATE,
+  enteredNumber,
+  hasSellerFee,
   netSaleOutcome,
   projectHoldingPeriods,
   projectNetHoldingPeriods,
@@ -31,6 +33,7 @@ import {
   type NetSaleOutcome,
 } from '../lib/value-lab.ts'
 import { getVenueScenarios } from '../lib/venues.ts'
+import './pom.css'
 
 function axisClass(t: PomAxisTier): string {
   switch (t) {
@@ -170,7 +173,7 @@ function ScenarioCurve({ baseline, costBasis, rows, today }: {
       </div>
       <div className="pom-scenario-legend mono">
         <span><i className="pom-scenario-swatch pom-scenario-swatch--gross" />GROSS · STARTING VALUE COMPOUNDED</span>
-        <span><i className="pom-scenario-swatch pom-scenario-swatch--net" />NET · AFTER VERIFIED FEE + YOUR COSTS</span>
+        <span><i className="pom-scenario-swatch pom-scenario-swatch--net" />NET · AFTER SELLER FEE + YOUR COSTS</span>
         <span><i className="pom-scenario-swatch pom-scenario-swatch--cost" />COST BASIS</span>
         <span>USD · AXIS LABELS ROUNDED · SELECTED NET VALUES ABOVE</span>
       </div>
@@ -205,7 +208,7 @@ function NetProjectionTable({ baseline, costBasis, annualRate, annualOwnershipCo
       <details className="pom-net-breakdown">
         <summary>Full breakdown · all five holding periods</summary>
         <div className="pom-projection-wrap" tabIndex={0} role="region" aria-label="Scrollable net sale breakdown">
-        <table className="pom-projection-table pom-net-table" aria-label="Net sale outcome after verified seller fees and user-declared ownership costs">
+        <table className="pom-projection-table pom-net-table" aria-label="Net sale outcome after modeled seller fees and ownership costs">
         <thead>
           <tr>
             <th>Hold</th>
@@ -247,7 +250,8 @@ function DecisionSheet({ baseline, basisLabel, costBasis, annualRate, annualOwne
 }) {
   const [years, setYears] = useState(3)
   const [targetReturn, setTargetReturn] = useState('5')
-  const targetAnnualReturn = Number.isFinite(Number(targetReturn)) ? Number(targetReturn) : 0
+  const enteredTarget = enteredNumber(targetReturn, -20, 50)
+  const targetAnnualReturn = enteredTarget ?? 0
   const required = requiredReturnSnapshot(
     baseline,
     costBasis,
@@ -290,20 +294,19 @@ function DecisionSheet({ baseline, basisLabel, costBasis, annualRate, annualOwne
             onChange={(event) => setTargetReturn(event.target.value)} />
         </label>
       </div>
-      <div className="pom-decision-read" data-clears={clearsTarget}>
+      {enteredTarget == null ? <p>Enter a target between −20% and 50%.</p> : <div className="pom-decision-read" data-clears={clearsTarget}>
         <span className="mono">YOUR {annualRate.toFixed(1)}% GROSS SCENARIO</span>
-        <strong>{clearsTarget
-          ? `Clears your ${targetAnnualReturn.toFixed(1)}% net target in year ${years}`
-          : `Does not clear your ${targetAnnualReturn.toFixed(1)}% net target in year ${years}`}</strong>
-        <p>{clearsTarget
-          ? `Modeled net proceeds are ${money(scenario.net_proceeds, 'USD')}, ${signedMoney(scenario.net_proceeds - required.target_net_value, 'USD')} against the target.`
-          : `The market scenario needs ${Math.max(0, rateGap).toFixed(1)} percentage points more annual growth, or lower costs, to reach the target.`}</p>
-      </div>
+        <strong>{money(scenario.net_proceeds, 'USD')} net in year {years}</strong>
+        <p>{signedMoney(scenario.net_change, 'USD')} against the scenario cost basis.{' '}
+          {clearsTarget
+            ? `Clears your ${targetAnnualReturn.toFixed(1)}% annual net target.`
+            : `To reach your ${targetAnnualReturn.toFixed(1)}% target, this scenario needs ${Math.max(0, rateGap).toFixed(1)} points more annual growth or lower costs.`}</p>
+      </div>}
       <div className="pom-decision-grid">
         <div>
           <span className="mono">SELL AT STARTING VALUE</span>
           <strong>{money(today.net_proceeds, 'USD')}</strong>
-          <small>{signedMoney(today.net_change, 'USD')} VS YOUR COST BASIS · VERIFIED FEE</small>
+          <small>{signedMoney(today.net_change, 'USD')} VS SCENARIO COST BASIS · MODELED FEE</small>
         </div>
         <div>
           <span className="mono">BREAK-EVEN IN {years}Y</span>
@@ -312,13 +315,13 @@ function DecisionSheet({ baseline, basisLabel, costBasis, annualRate, annualOwne
         </div>
         <div>
           <span className="mono">YOUR NET TARGET IN {years}Y</span>
-          <strong>{money(required.target_net_value, 'USD')}</strong>
-          <small>{targetAnnualReturn.toFixed(1)}%/YR ON {money(costBasis, 'USD')} · USER TARGET</small>
+          <strong>{enteredTarget == null ? '—' : money(required.target_net_value, 'USD')}</strong>
+          <small>{enteredTarget == null ? 'NO VALID TARGET' : `${targetAnnualReturn.toFixed(1)}%/YR ON ${money(costBasis, 'USD')} · USER TARGET`}</small>
         </div>
         <div>
           <span className="mono">SALE PRICE NEEDED</span>
-          <strong>{money(required.target_gross_value, 'USD')}</strong>
-          <small>{Number.isFinite(required.target_annual_rate) ? `${required.target_annual_rate.toFixed(1)}% ANNUAL GROWTH REQUIRED` : 'RATE CANNOT BE COMPUTED'}</small>
+          <strong>{enteredTarget == null ? '—' : money(required.target_gross_value, 'USD')}</strong>
+          <small>{enteredTarget != null && Number.isFinite(required.target_annual_rate) ? `${required.target_annual_rate.toFixed(1)}% ANNUAL GROWTH REQUIRED` : 'RATE CANNOT BE COMPUTED'}</small>
         </div>
       </div>
       <div className="pom-decision-foot mono">
@@ -407,7 +410,8 @@ function ValueLab() {
   const [searchParams, setSearchParams] = useSearchParams()
   const [tab, setTab] = useState<'collection' | 'saved' | 'watch'>('collection')
   const [annualRate, setAnnualRate] = useState(NEUTRAL_ANNUAL_RATE)
-  const [pomBaseline, setPomBaseline] = useState(String(POM_AGGREGATE.article_value_mid_thb))
+  const [pomBaseline, setPomBaseline] = useState('')
+  const [useArticleAnchor, setUseArticleAnchor] = useState(false)
   const [savedInput, setSavedInput] = useState({ key: '', value: '' })
   const [acceptedSavedKey, setAcceptedSavedKey] = useState<string | null>(null)
   const [selectedId, setSelectedId] = useState('rolex-116500ln')
@@ -416,12 +420,24 @@ function ValueLab() {
   const [manualWatchValue, setManualWatchValue] = useState('')
   const [historicalWatchId, setHistoricalWatchId] = useState<string | null>(null)
   const [purchaseCostBasis, setPurchaseCostBasis] = useState('')
-  const [exitVenueId, setExitVenueId] = useState('chrono24')
+  const [exitVenueId, setExitVenueId] = useState('')
+  const [assumedFee, setAssumedFee] = useState('')
+  const [unlistedName, setUnlistedName] = useState('')
   const [annualOwnershipCost, setAnnualOwnershipCost] = useState('')
 
   const requestedWatchId = searchParams.get('watch')
+  const savedMode = searchParams.get('mode') === 'saved'
+  const unlisted = requestedWatchId === 'unlisted'
   useEffect(() => {
-    if (!data || !requestedWatchId) return
+    if (!data) return
+    if (!requestedWatchId) {
+      setTab(savedMode ? 'saved' : 'collection')
+      if (savedMode && window.location.hash === '#value-lab') {
+        const frame = requestAnimationFrame(() => document.getElementById('value-lab')?.scrollIntoView())
+        return () => cancelAnimationFrame(frame)
+      }
+      return
+    }
     if (data.cards.some((card) => card.id === requestedWatchId)) {
       setSelectedId(requestedWatchId)
       setManualWatchValue('')
@@ -432,15 +448,15 @@ function ValueLab() {
       if (window.location.hash === '#value-lab') document.getElementById('value-lab')?.scrollIntoView()
     })
     return () => window.cancelAnimationFrame(frame)
-  }, [data, requestedWatchId])
+  }, [data, requestedWatchId, savedMode])
 
   if (!data) return null
 
   const byId = new Map(data.cards.map((card) => [card.id, card]))
-  const exactPomCards = POM_COLLECTION
-    .map((watch) => watch.dossierId ? byId.get(watch.dossierId) : null)
-    .filter((card): card is Card => Boolean(card))
-  const exactPomEstimates = exactPomCards.filter((card) => card.computed.estimate.value != null).length
+  const pomSummary = summarizeCollectionEstimates(POM_IDENTIFICATIONS.map(row => ({
+    id: String(row.position),
+    estimate: row.exactDossierId ? byId.get(row.exactDossierId)?.computed.estimate : null,
+  })).map(({ id, estimate }) => ({ id, estimate: estimate?.as_of && !estimate.stale ? estimate.value : null })))
   const estimateReady = data.cards.filter((card) => card.computed.estimate.value != null).length
   const priceAnchor = (card: Card) => card.computed.estimate.value
     ?? card.retail.current_msrp_usd
@@ -463,7 +479,7 @@ function ValueLab() {
     card.identity.collection ?? '',
   ].join(' ').toLocaleLowerCase().includes(normalizedWatchSearch))
   const visibleSelection = visibleCards.some((card) => card.id === selectedCard.id) ? selectedCard.id : ''
-  const invalidRequestedWatch = requestedWatchId != null && !byId.has(requestedWatchId)
+  const invalidRequestedWatch = requestedWatchId != null && !unlisted && !byId.has(requestedWatchId)
   const savedCards = saved.ids
     .map((id) => byId.get(id))
     .filter((card): card is Card => Boolean(card))
@@ -502,41 +518,39 @@ function ValueLab() {
     ? enteredSavedBaseline
     : savedNeedsConsent && !usingSavedHistorical ? null : savedSummary.evidence_total
   const estimate = selectedCard.computed.estimate
-  const enteredWatchValue = Number(manualWatchValue)
-  const hasManualValue = Number.isFinite(enteredWatchValue) && enteredWatchValue > 0
+  const enteredWatchValue = enteredNumber(manualWatchValue, 1, 1e9)
+  const hasManualValue = enteredWatchValue != null
   const historicalAllowed = historicalWatchId === selectedCard.id
-  const usingHistorical = !hasManualValue && Boolean(estimate.stale) && historicalAllowed
-  const watchBaseline = hasManualValue
-    ? enteredWatchValue
-    : estimate.stale && !historicalAllowed ? null : estimate.value
-  const enteredCostBasis = Number(purchaseCostBasis)
-  const watchCostBasis = enteredCostBasis > 0
-    ? enteredCostBasis
-    : watchBaseline
-  const basketBaseline = Number(pomBaseline) > 0
-    ? Number(pomBaseline)
-    : POM_AGGREGATE.article_value_mid_thb
+  const usingHistorical = !unlisted && !hasManualValue && Boolean(estimate.stale) && historicalAllowed
+  const watchBaseline = enteredWatchValue ?? (unlisted || manualWatchValue !== '' || (estimate.stale && !historicalAllowed) ? null : estimate.value)
+  const enteredCostBasis = enteredNumber(purchaseCostBasis, 1, 1e9)
+  const watchCostBasis = purchaseCostBasis === '' ? watchBaseline : enteredCostBasis
+  const basketBaseline = enteredNumber(pomBaseline, 1, 1e12)
+    ?? (useArticleAnchor && pomBaseline === '' ? POM_AGGREGATE.article_value_mid_thb : null)
   const overallIndex = data.market_context.indices.find((item) => item.id === 'watchcharts_overall')!
   const watchIndex = data.market_context.indices.find((item) =>
     item.id === (selectedCard.identity.brand === 'Rolex' ? 'rolex_index'
       : selectedCard.identity.brand === 'Patek Philippe' ? 'patek_index' : 'watchcharts_overall')) ?? overallIndex
   const read = investmentRead(selectedCard)
-  const verifiedExitScenarios = getVenueScenarios(selectedCard).filter((scenario) =>
-    scenario.fee_rule && (scenario.fee_rule.seller_fee_pct != null || scenario.fee_rule.seller_flat_fee_usd != null))
+  const verifiedExitScenarios = unlisted ? [] : getVenueScenarios(selectedCard).filter((scenario) => hasSellerFee(scenario.fee_rule))
   const selectedExitScenario = verifiedExitScenarios.find((scenario) => scenario.venue.id === exitVenueId)
-    ?? verifiedExitScenarios[0]
-  const ownershipCost = Number(annualOwnershipCost) > 0 ? Number(annualOwnershipCost) : 0
+  const userFeeRate = enteredNumber(assumedFee, 0, 99)
+  const exitFee = exitVenueId === 'owner' && userFeeRate != null
+    ? { seller_fee_pct: userFeeRate, seller_flat_fee_usd: 0 } : selectedExitScenario?.fee_rule
+  const ownershipCost = enteredNumber(annualOwnershipCost, 0, 1e9)
 
-  const setWatchQuery = (watchId: string | null) => {
+  const setWatchQuery = (watchId: string | null, mode?: 'saved') => {
     const next = new URLSearchParams(searchParams)
     if (watchId) next.set('watch', watchId)
     else next.delete('watch')
-    setSearchParams(next, { replace: true })
+    if (mode) next.set('mode', mode)
+    else next.delete('mode')
+    if (next.toString() !== searchParams.toString()) setSearchParams(next, { preventScrollReset: true })
   }
 
   const openMode = (mode: 'collection' | 'saved' | 'watch') => {
     setTab(mode)
-    setWatchQuery(mode === 'watch' ? selectedCard.id : null)
+    setWatchQuery(mode === 'watch' ? requestedWatchId ?? selectedCard.id : null, mode === 'saved' ? 'saved' : undefined)
   }
 
   const chooseWatch = (watchId: string) => {
@@ -544,6 +558,7 @@ function ValueLab() {
     setHistoricalWatchId(null)
     setManualWatchValue('')
     setPurchaseCostBasis('')
+    setExitVenueId('')
     setTab('watch')
     setWatchQuery(watchId)
   }
@@ -579,9 +594,11 @@ function ValueLab() {
               <p>All 14 article-stated prices, with reported ranges preserved.</p>
             </div>
             <div className="pom-value-refusal">
-              <span className="mono">CURRENT APPRAISED TOTAL</span>
-              <strong>—</strong>
-              <p>{exactPomEstimates}/{POM_AGGREGATE.count} exact references clear today’s estimate gate. The system will not pretend the 2018 price list is a 2026 valuation.</p>
+              <span className="mono">CURRENT EVIDENCE · BUILD {data.built}</span>
+              <strong>{pomSummary.priced_count}/{pomSummary.count} priced</strong>
+              <p>{pomSummary.priced_count ? `Known subtotal: ${money(pomSummary.known_subtotal, 'USD')}.` : 'No priced subtotal.'}{' '}
+                {pomSummary.evidence_total == null ? 'No current total: the basket lacks qualifying exact-reference evidence.' : 'Complete sum of compatible dossier estimates, not an appraisal.'}{' '}
+                <a href="#ledger">Inspect the 14 identifications ↓</a></p>
             </div>
           </div>
 
@@ -590,15 +607,21 @@ function ValueLab() {
               <span>Scenario starting value · THB</span>
               <input id="pom-collection-start" type="number" min="1" step="100000" inputMode="numeric" value={pomBaseline}
                 onChange={(event) => setPomBaseline(event.target.value)} />
-              <small>Prefilled with the midpoint of the 2018 article range. Replace it with a current appraisal if you have one.</small>
+              <small>Enter a value you want to model. It does not change the evidence above.</small>
             </label>
-            <RateControl id="pom-collection-rate" value={annualRate} onChange={setAnnualRate} context={overallIndex} />
+            {basketBaseline != null && <RateControl id="pom-collection-rate" value={annualRate} onChange={setAnnualRate} context={overallIndex} />}
           </div>
 
-          <ProjectionTable baseline={basketBaseline} annualRate={annualRate} currency="THB" />
-          <p className="pom-formula mono">
-            VALUE AFTER t YEARS = STARTING VALUE × (1 + ANNUAL RATE)<sup>t</sup> · {money(basketBaseline, 'THB')} × (1 + {(annualRate / 100).toFixed(3)})<sup>t</sup>
-          </p>
+          <button type="button" className="btn secondary pom-history-toggle" aria-pressed={useArticleAnchor}
+            onClick={() => { setPomBaseline(''); setUseArticleAnchor(!useArticleAnchor) }}>
+            {useArticleAnchor ? 'Stop using the 2018 midpoint' : 'Illustrate with the 2018 midpoint'}
+          </button>
+          {basketBaseline != null && <>
+            <p className="pom-formula mono">
+              {pomBaseline ? 'USER-ENTERED START' : '2018 ARTICLE MIDPOINT · NOT A CURRENT VALUATION'} · {money(basketBaseline, 'THB')} × (1 + {(annualRate / 100).toFixed(3)})<sup>t</sup>
+            </p>
+            <ProjectionTable baseline={basketBaseline} annualRate={annualRate} currency="THB" />
+          </>}
         </div>
       ) : tab === 'saved' ? (
         <div className="pom-lab-panel" id="pom-saved-panel" role="tabpanel">
@@ -718,7 +741,7 @@ function ValueLab() {
               {watchScope === 'anchored' ? ' · OVER $1K' : watchScope === 'ready' ? ' · ESTIMATE READY' : ''}
               {normalizedWatchSearch ? ` · MATCHING “${watchSearch.trim()}”` : ''} · BUILD {data.built}
             </p>
-            <select id="pom-watch-select" value={visibleSelection} disabled={visibleCards.length === 0}
+            <select id="pom-watch-select" value={unlisted ? 'unlisted' : visibleSelection}
               onChange={(event) => chooseWatch(event.target.value)}>
               {visibleSelection === '' && (
                 <option value="" disabled>{visibleCards.length === 0 ? 'No references match' : `Choose from ${visibleCards.length} matching references`}</option>
@@ -730,10 +753,11 @@ function ValueLab() {
                     : (priceAnchor(card) ?? 0) > 1_000 ? ' · PRICE ANCHOR' : ''}
                 </option>
               ))}
+              <option value="unlisted">My watch isn’t listed</option>
             </select>
             {visibleCards.length === 0 && normalizedWatchSearch && (
               <p className="pom-watch-empty mono" role="status">
-                NO REFERENCE MATCHES “{watchSearch.trim()}”. THE SELECTED WATCH, ITS EVIDENCE, AND THE URL ARE UNCHANGED. CLEAR THE SEARCH OR PICK A WIDER SCOPE.
+                NO REFERENCE MATCHES “{watchSearch.trim()}”. CLEAR THE SEARCH, WIDEN THE SCOPE, OR PICK “MY WATCH ISN’T LISTED”.
               </p>
             )}
             {invalidRequestedWatch && (
@@ -741,10 +765,19 @@ function ValueLab() {
                 “{requestedWatchId}” IS NOT IN THIS BUILD · SHOWING {selectedCard.identity.brand.toUpperCase()} {selectedCard.identity.reference}
               </p>
             )}
-            <p className="mono">TODAY: {data.count} REFERENCES · {aboveThousand} WITH A PRICE ANCHOR ABOVE $1,000 · {estimateReady} WITH PUBLISHABLE MARKET ESTIMATES · {withoutPriceAnchor} STILL NEED A PUBLIC PRICE ANCHOR · TARGET: EVERY CITED REFERENCE ABOVE $1,000</p>
+            <p className="mono">REGISTER COVERAGE · {aboveThousand}/{data.count} WITH A RETAIL OR SALE-BASED ANCHOR ABOVE $1,000 · {withoutPriceAnchor} WITHOUT AN ANCHOR</p>
           </div>
 
-          <div className="pom-watch-evidence">
+          {unlisted ? (
+            <div className="pom-watch-evidence pom-unlisted">
+              <label className="pom-baseline-field">
+                <span>Describe your watch (optional)</span>
+                <input value={unlistedName} onChange={event => setUnlistedName(event.target.value)} maxLength={120}
+                  placeholder="Brand and reference, if known" />
+              </label>
+              <p>Private to this page session. No dossier evidence is used. Do not enter a serial number.</p>
+            </div>
+          ) : <div className="pom-watch-evidence">
             <div className="pom-watch-title">
               <span className="mono">{selectedCard.identity.brand} · {selectedCard.identity.reference}</span>
               <h3>{selectedCard.identity.name}</h3>
@@ -764,13 +797,13 @@ function ValueLab() {
               <div><dt>1y real change</dt><dd>{selectedCard.computed.change_1y.real_pct != null ? `${selectedCard.computed.change_1y.real_pct > 0 ? '+' : ''}${selectedCard.computed.change_1y.real_pct}%` : '—'}</dd></div>
               <div><dt>Resellability</dt><dd>{selectedCard.computed.resellability.tier}</dd></div>
             </dl>
-          </div>
+          </div>}
 
-          <div className="pom-investment-read" data-tone={read.tone}>
-            <span className="mono">GOOD OR BAD INVESTMENT?</span>
+          {!unlisted && <div className="pom-investment-read" data-tone={read.tone}>
+            <span className="mono">WHAT THE SALES EVIDENCE SUPPORTS</span>
             <strong>{read.label}</strong>
             <p>{read.body}</p>
-          </div>
+          </div>}
 
           <div className="pom-lab-controls">
             <div className="pom-baseline-field pom-watch-basis-fields">
@@ -779,11 +812,11 @@ function ValueLab() {
                 <input id="pom-watch-start" type="number" min="1" step="100" inputMode="numeric" value={manualWatchValue}
                   placeholder="Enter your value"
                   onChange={(event) => setManualWatchValue(event.target.value)} />
-                <small>{hasManualValue ? 'USER INPUT · not a verified appraisal.' : estimate.value != null
+                <small>{hasManualValue ? 'USER INPUT · not a verified appraisal.' : unlisted ? 'Enter a starting value. An unlisted watch has no dossier estimate.' : estimate.value != null
                   ? `${estimate.stale ? 'HISTORICAL' : 'DOSSIER'} ESTIMATE · ${estimate.n} sales · tier ${selectedCard.computed.confidence.tier ?? '—'} · newest ${estimate.as_of ?? '—'}.`
                   : 'No estimate exists. Enter a current appraisal to run arithmetic without claiming a market valuation.'}</small>
               </label>
-              {estimate.stale && estimate.value != null && !hasManualValue && <button type="button"
+              {!unlisted && estimate.stale && estimate.value != null && !hasManualValue && <button type="button"
                 className="btn secondary pom-history-toggle" aria-pressed={historicalAllowed}
                 onClick={() => setHistoricalWatchId(historicalAllowed ? null : selectedCard.id)}>
                 {historicalAllowed ? 'Stop using historical estimate' : `Use historical ${money(estimate.value, 'USD')} for illustration`}
@@ -793,18 +826,18 @@ function ValueLab() {
                 <input type="number" min="1" step="100" inputMode="numeric" value={purchaseCostBasis}
                   placeholder={watchBaseline?.toString() ?? 'Enter purchase price'}
                   onChange={(event) => setPurchaseCostBasis(event.target.value)} />
-                <small>{enteredCostBasis > 0
+                <small>{enteredCostBasis != null
                   ? 'USER COST BASIS · used for net gain and break-even.'
                   : 'Blank uses the scenario starting value as a neutral cost basis.'}</small>
               </label>
-              {selectedExitScenario?.fee_rule && watchBaseline != null && watchBaseline > 0 && watchCostBasis != null && watchCostBasis > 0 && (
+              {watchBaseline != null && watchCostBasis != null && (
                 <nav className="pom-basis-jumps" aria-label="Scenario results">
                   <a href="#pom-exit-costs">Exit costs ↓</a>
-                  <a href="#pom-decision">Decision sheet ↓</a>
+                  {exitFee && ownershipCost != null && <a href="#pom-decision">Decision sheet ↓</a>}
                 </nav>
               )}
             </div>
-            <RateControl id="pom-watch-rate" value={annualRate} onChange={setAnnualRate} context={watchIndex} />
+            <RateControl id="pom-watch-rate" value={annualRate} onChange={setAnnualRate} context={unlisted ? overallIndex : watchIndex} />
           </div>
 
           {watchBaseline != null && watchBaseline > 0 && watchCostBasis != null && watchCostBasis > 0 ? (
@@ -820,7 +853,7 @@ function ValueLab() {
                 <div>
                   <span className="mono">YOUR COST BASIS</span>
                   <strong>{money(watchCostBasis, 'USD')}</strong>
-                  <small>{enteredCostBasis > 0 ? 'USER INPUT' : 'NEUTRAL DEFAULT · STARTING VALUE'}</small>
+                  <small>{enteredCostBasis != null ? 'USER INPUT' : 'HYPOTHETICAL · STARTING VALUE, NOT PURCHASE PRICE'}</small>
                 </div>
                 <div data-positive={watchBaseline >= watchCostBasis}>
                   <span className="mono">STARTING VALUE VS COST</span>
@@ -834,7 +867,7 @@ function ValueLab() {
               </p>
             </>
           ) : (
-            <p className="pom-projection-refusal">{estimate.stale
+            <p className="pom-projection-refusal">{watchBaseline != null ? 'Enter a valid purchase cost or leave it blank for a hypothetical baseline.' : !unlisted && estimate.stale
               ? 'Enter your own starting value or choose the historical estimate above. Neither is a current quote.'
               : 'Enter a starting value to run the scenario. This reference does not yet have enough comparable sales for a market estimate.'}</p>
           )}
@@ -845,13 +878,15 @@ function ValueLab() {
                 <span className="mono">THE REALITY CHECK · NET, NOT GROSS</span>
                 <h3>What could be left after owning and selling it?</h3>
               </div>
-              <p>Gross appreciation is not profit. Choose one checked seller-fee schedule and declare an annual ownership-cost reserve. The system then shows the exit result and the growth needed just to break even.</p>
+              <p>Choose a cited fee or enter your own. Set an annual reserve, including zero if you choose to model no carrying costs.</p>
             </div>
 
             <div className="pom-net-controls">
               <label>
                 <span>Exit route · verified seller fee</span>
-                <select aria-label="Exit route · verified seller fee" value={selectedExitScenario?.venue.id ?? ''} onChange={(event) => setExitVenueId(event.target.value)}>
+                <select aria-label="Exit route · verified seller fee" value={selectedExitScenario?.venue.id ?? (exitVenueId === 'owner' ? 'owner' : '')} onChange={(event) => setExitVenueId(event.target.value)}>
+                  <option value="">Choose a fee basis</option>
+                  <option value="owner">Enter my own seller fee</option>
                   {verifiedExitScenarios.map((scenario) => (
                     <option value={scenario.venue.id} key={scenario.venue.id}>
                       {scenario.venue.name} · {sellerFeeLabel(scenario.fee_rule!)}
@@ -859,36 +894,43 @@ function ValueLab() {
                   ))}
                 </select>
               </label>
+              {exitVenueId === 'owner' && <label>
+                <span>Assumed seller fee (%)</span>
+                <input type="number" min="0" max="99" step="0.1" value={assumedFee} onChange={event => setAssumedFee(event.target.value)} />
+                <small>Owner assumption; no flat fee included.</small>
+              </label>}
               <label>
                 <span>Annual ownership-cost reserve · USD</span>
                 <input aria-label="Annual ownership-cost reserve · USD" type="number" min="0" step="100" inputMode="numeric" value={annualOwnershipCost}
-                  placeholder="0" onChange={(event) => setAnnualOwnershipCost(event.target.value)} />
+                  placeholder="Enter amount" onChange={(event) => setAnnualOwnershipCost(event.target.value)} />
                 <small>USER ASSUMPTION · service, insurance, shipping and storage vary. Enter the annual reserve you want the model to deduct.</small>
               </label>
             </div>
 
-            {selectedExitScenario?.fee_rule && watchBaseline != null && watchBaseline > 0 && watchCostBasis != null && watchCostBasis > 0 ? (
+            {exitFee && ownershipCost != null && watchBaseline != null && watchCostBasis != null ? (
               <>
                 <div className="pom-net-source">
                   {usingHistorical && <strong>Historical starting value · {money(watchBaseline, 'USD')} · newest sale {estimate.as_of ?? 'not recorded'}</strong>}
-                  <strong className="mono">{selectedExitScenario.venue.name.toUpperCase()} · {sellerFeeLabel(selectedExitScenario.fee_rule)}</strong>
-                  <span className="mono">SOURCE: OFFICIAL FEE PAGE · TIER VERIFIED · CHECKED {selectedExitScenario.fee_rule.checked_date} · COST BASIS: {enteredCostBasis > 0 ? `USER INPUT ${money(watchCostBasis, 'USD')}` : `NEUTRAL DEFAULT ${money(watchCostBasis, 'USD')}`} · OWNERSHIP COST: USER ASSUMPTION {money(ownershipCost, 'USD')}/YR</span>
+                  <strong className="mono">{selectedExitScenario?.venue.name.toUpperCase() ?? 'OWNER-ENTERED FEE'} · {sellerFeeLabel(exitFee)}</strong>
+                  <span className="mono">{selectedExitScenario?.fee_rule
+                    ? `SOURCE: OFFICIAL FEE PAGE · TIER VERIFIED · CHECKED ${selectedExitScenario.fee_rule.checked_date}`
+                    : 'SOURCE: USER ASSUMPTION · NOT A QUOTE'} · COST BASIS: {enteredCostBasis != null ? 'USER INPUT' : 'HYPOTHETICAL'} {money(watchCostBasis, 'USD')} · OWNERSHIP COST: USER ASSUMPTION {money(ownershipCost, 'USD')}/YR</span>
                   <span className="mono">ONLY THE SELLER FEE ENTERS THIS NET-OUTCOME MODEL · ANY BUYER FEE SHOWN ON THE VENUE PAGE IS NOT DEDUCTED HERE</span>
-                  <span>{selectedExitScenario.fee_rule.sources.map((source, index) => <span key={source.url}>
+                  <span>{selectedExitScenario?.fee_rule?.sources.map((source, index) => <span key={source.url}>
                     {index > 0 ? ' · ' : ''}<a href={source.url} target="_blank" rel="noreferrer">{source.label} ↗</a>
                   </span>)}</span>
                 </div>
                 <DecisionSheet baseline={watchBaseline} costBasis={watchCostBasis} annualRate={annualRate}
                   basisLabel={hasManualValue ? 'user input' : `${usingHistorical ? 'historical estimate' : 'dossier estimate'} · newest sale ${estimate.as_of ?? 'not recorded'}`}
-                  annualOwnershipCost={ownershipCost} fee={selectedExitScenario.fee_rule} />
+                  annualOwnershipCost={ownershipCost} fee={exitFee} />
                 <NetProjectionTable baseline={watchBaseline} costBasis={watchCostBasis} annualRate={annualRate}
-                  annualOwnershipCost={ownershipCost} fee={selectedExitScenario.fee_rule} />
+                  annualOwnershipCost={ownershipCost} fee={exitFee} />
                 <p className="pom-formula mono">
-                  NET SALE OUTCOME = GROSS SCENARIO − VERIFIED SELLER FEE − ({money(ownershipCost, 'USD')} × YEARS HELD) · NET VS COST BASIS = NET SALE OUTCOME − {money(watchCostBasis, 'USD')} · TAX, INFLATION, PURCHASE FEES, CONDITION AND NEGOTIATED PRICE STILL EXCLUDED
+                  NET SALE OUTCOME = GROSS SCENARIO − MODELED SELLER FEE − ({money(ownershipCost, 'USD')} × YEARS HELD) · NET VS COST BASIS = NET SALE OUTCOME − {money(watchCostBasis, 'USD')} · TAX, INFLATION, PURCHASE FEES, CONDITION AND NEGOTIATED PRICE STILL EXCLUDED
                 </p>
               </>
             ) : (
-              <p className="pom-projection-refusal">A net outcome needs both a starting value and a verified seller-fee schedule. The system will not substitute an unsourced marketplace fee.</p>
+              <p className="pom-projection-refusal">No net result until the starting value, seller fee and annual reserve are specified. Empty costs are not zero.</p>
             )}
           </div>
         </div>
@@ -959,11 +1001,12 @@ function DistributionChart() {
 
 function WatchCard({ watch }: { watch: PomWatch }) {
   const photo = watch.image.startsWith('/img/pom-real/')
+  const identification = POM_IDENTIFICATIONS.find(row => row.position === watch.position)
   return (
     <article className="pom-card" id={`pom-${watch.position}`}>
       <div className="pom-card-lead">
         <div className="pom-card-image">
-          <img src={watch.image} alt={`${photo ? 'Collection photograph' : 'Editorial illustration'} for ${watch.brand} ${watch.reference}`} loading="lazy" decoding="async" width={400} height={300} />
+          <img src={watch.image} alt={`${photo ? 'Reference photograph' : 'Editorial illustration'} for ${watch.brand} ${watch.reference}`} loading="lazy" decoding="async" width={400} height={300} />
           <span className="pom-card-pos">{String(watch.position).padStart(2, '0')}</span>
         </div>
         <div className="pom-card-identity">
@@ -976,6 +1019,9 @@ function WatchCard({ watch }: { watch: PomWatch }) {
         </div>
       </div>
       <div className="pom-card-body">
+        {identification && <p className="pom-card-note">
+          <a href={POM_BIO.reviewed_url}>Reported #{watch.position}: {identification.sourceLabel}</a>. {identification.gap}
+        </p>}
         <p className="pom-card-note">{watch.note}</p>
         {watch.tip && (
           <p className="pom-card-tip">
@@ -993,7 +1039,7 @@ function WatchCard({ watch }: { watch: PomWatch }) {
         </div>
         <div className="pom-card-actions">
           {watch.dossierId
-            ? <Link to={`/w/${watch.dossierId}`}>SEE THE DOSSIER →</Link>
+            ? <Link to={`/w/${watch.dossierId}`}>RELATED DOSSIER →</Link>
             : <Link to={`/register?brand=${encodeURIComponent(watch.brand)}`}>SEE IN REGISTER →</Link>}
         </div>
       </div>
@@ -1015,9 +1061,8 @@ export default function Pom() {
         title={<>Uncle Pom's Collection.</>}
         subtitle={
           <>
-            {POM_AGGREGATE.count} watches attributed to {POM_BIO.full_name}, scored on the same four axes
-            every other reference on this site is scored on. We do not ask how the watches were
-            paid for. We score what is in the public record.
+            {POM_AGGREGATE.count} watches reported in a 2018 Voice TV list. The ledger records what
+            was reported, where the identification is uncertain, and what we cannot price today.
           </>
         }
         primary={{ to: '#value-lab', label: 'TRY THE VALUE LAB' }}
@@ -1029,11 +1074,11 @@ export default function Pom() {
       <section className="pom-bio" aria-labelledby="pom-collection-source">
         <h2 id="pom-collection-source" className="sect-h">The collection at a glance</h2>
         <dl className="pom-bio-facts">
-          <div><dt>Reported source</dt><dd><a href={POM_BIO.article_url} target="_blank" rel="noreferrer">Voice TV / CSI LA</a>{' · '}<time dateTime={POM_BIO.article_date}>{POM_BIO.article_date}</time></dd></div>
+          <div><dt>Reported source</dt><dd><a href={POM_BIO.reviewed_url}>Voice TV / CSI LA follow-up</a>{' · '}<time dateTime={POM_BIO.article_date}>{POM_BIO.article_date}</time> snapshot</dd></div>
           <div><dt>Watches</dt><dd>{POM_AGGREGATE.count}</dd></div>
           <div><dt>Brands</dt><dd>{POM_AGGREGATE.brands}</dd></div>
-          <div><dt>Strong rarity or demand</dt><dd>{strongCount} of {POM_AGGREGATE.count}</dd></div>
-          <div><dt>Dossiers in the register</dt><dd>{POM_AGGREGATE.has_dossier}</dd></div>
+          <div><dt>Editorial: strong rarity or demand</dt><dd>{strongCount} of {POM_AGGREGATE.count}</dd></div>
+          <div><dt>Related dossiers</dt><dd>{POM_AGGREGATE.has_dossier}</dd></div>
         </dl>
         <details className="pom-bio-text">
           <summary>About Uncle Pom and the collection</summary>
@@ -1042,7 +1087,7 @@ export default function Pom() {
             Deputy Prime Minister of Thailand, and former Minister of Defence. The
             collection below is the {POM_AGGREGATE.count} watches attributed to him by the
             CSI LA Facebook page and reported by Voice TV on {POM_BIO.article_date}.
-            It is public record. The system's job is to score what is public.
+            This is a record of reporting, not an authentication or ownership finding.
           </p>
           <p>
             The happiness that you can get is the one that is in your heart. Choosing
@@ -1050,7 +1095,7 @@ export default function Pom() {
             wearing an expensive watch that people think is not you. We extend that
             to the dossier as well: a watch is a feeling, not a trophy. Whatever
             these {POM_AGGREGATE.count} watches mean to their owner, the four axes below
-            tell a reader what the watch on the wrist can do — and what it cannot.
+            preserve the original editorial reading. They do not determine a price.
           </p>
         </details>
       </section>
@@ -1062,14 +1107,14 @@ export default function Pom() {
       <section className="pom-ledger" id="ledger">
         <div className="pom-ledger-head">
           <h2>The 14 watches.</h2>
-          <span className="sticker-inline mono">SCORED ON RARITY · DEMAND · STORY · RESELLABILITY</span>
+          <span className="sticker-inline mono">EDITORIAL RATINGS · RARITY · DEMAND · STORY · RESELLABILITY</span>
         </div>
         <div className="pom-grid">
           {POM_COLLECTION.map((w) => <WatchCard key={`${w.position}-${w.brand}-${w.reference}`} watch={w} />)}
         </div>
         <p className="pom-meth-foot mono">
-          SCORES DERIVED FROM THE 4-AXIS FRAMEWORK ON <Link to="/methodology">/METHODOLOGY</Link>.
-          PRICES ARE THE ARTICLE-STATED BAHT VALUES, NOT 2026 EQUIVALENTS.
+          RATINGS ARE EDITORIAL, NOT COMPUTED DOSSIER SCORES. SEE <Link to="/methodology">/METHODOLOGY</Link> FOR THE DIFFERENCE.
+          BAHT VALUES ARE REPORTED FIGURES, NOT VERIFIED PURCHASE PRICES OR CURRENT VALUES.
           ANY WRIST THIS WATCH IS ON CAN BE WORN; WE SCORE THE REFERENCE, NOT THE WRIST.
         </p>
       </section>

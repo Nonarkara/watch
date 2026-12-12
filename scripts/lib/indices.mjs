@@ -117,7 +117,7 @@ export function premiumToRetail(estimate, retail, discontinued) {
     vs: msrpEntry.vs,
     msrp_usd: msrpEntry.price, stale_baseline: msrpEntry.stale, reason: null,
     limitation: msrpEntry.stale
-      ? `Measured against the ${msrpEntry.year} list price — this reference is still in production and its current list price is not on record, so the real premium is smaller.`
+      ? `Measured against the ${msrpEntry.year} list price. Current retail is not on record, so the premium to today's list price is unknown.`
       : "MSRP as published by brand; excludes taxes and dealer discounts.",
   };
 }
@@ -134,7 +134,7 @@ export function priceChange(comps, buildDate, years, cpi) {
     // Keep current observations after the historical endpoint, even when
     // widening. Reusing a sale in both cohorts cannot measure a market move.
     now = compsInWindow(comps, buildDate, Math.min(m, thenOffset));
-    if (now.length >= 3) { nowMonths = m; break; }
+    if (now.length >= 3) { nowMonths = Math.min(m, thenOffset); break; }
   }
   // The "then" window is `years` ago, but we widen if needed.
   for (const m of nowWindows) {
@@ -149,8 +149,7 @@ export function priceChange(comps, buildDate, years, cpi) {
   const mNow = median(now.map((c) => c.price_usd));
   const mThen = median(then.map((c) => c.price_usd));
   const nominal = round1((mNow / mThen - 1) * 100);
-  const end = new Date(buildDate); const past = new Date(buildDate);
-  past.setMonth(past.getMonth() - years * 12);
+  const end = new Date(buildDate); const past = new Date(monthsBefore(buildDate, thenOffset));
   const cNow = cpiAt(cpi, monthKey(end.toISOString()));
   const cThen = cpiAt(cpi, monthKey(past.toISOString()));
   const real = cNow && cThen ? round1(((mNow / mThen) * (cThen / cNow) - 1) * 100) : null;
@@ -191,18 +190,20 @@ export function scarcityIndex(card, brandProduction, buildDate) {
     signals.push({ key: "brand_tightness", max: 15, value: 15 - t * 13 });
   }
   const obs = (card.market_evidence.listing_observations || []).filter(
-    (o) => daysBetween(buildDate, o.date) <= 183);
+    (o) => Date.parse(o.date) <= Date.parse(buildDate) && daysBetween(buildDate, o.date) <= 183);
   if (obs.length) {
     const med = median(obs.map((o) => o.active_count));
     signals.push({ key: "availability", max: 20, value: Math.max(0, 20 - Math.log2(1 + med) * 3) });
   }
-  if (s.waitlist_evidence?.length) signals.push({ key: "waitlist", max: 15, value: 15 });
+  if (s.waitlist_evidence?.some((entry) => Date.parse(entry.date) <= Date.parse(buildDate))) {
+    signals.push({ key: "waitlist", max: 15, value: 15 });
+  }
   const maxSum = signals.reduce((a, x) => a + x.max, 0);
   const valSum = signals.reduce((a, x) => a + x.value, 0);
   const value = Math.round(Math.min(100, Math.max(0, (valSum / maxSum) * 100)));
   const tier = value >= 75 ? "Grail" : value >= 50 ? "Scarce" : value >= 25 ? "Limited" : "Common";
-  return { value, tier, k_of: [signals.length, 5], reason: null,
-    limitation: "Proxy index — no brand publishes per-reference production figures." };
+  return { value, tier, k_of: [signals.length, 5], components: signals, reason: null,
+    limitation: "Proxy index. Brand output is not production for this reference." };
 }
 
 // (e) Collectibility Index 0–100 — composite; renormalizes; degrades to k/5 disclosure.

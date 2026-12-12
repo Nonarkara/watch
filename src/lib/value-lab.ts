@@ -26,6 +26,20 @@ export interface SellerFeeAssumption {
   seller_flat_fee_usd: number | null
 }
 
+/** Null/null is unknown. One specified component means the schedule models that
+ * component only; an explicit zero is a valid owner assumption. */
+export function hasSellerFee(fee: SellerFeeAssumption | null | undefined): fee is SellerFeeAssumption {
+  if (!fee || (fee.seller_fee_pct == null && fee.seller_flat_fee_usd == null)) return false
+  const { seller_fee_pct: pct, seller_flat_fee_usd: flat } = fee
+  return (pct == null || (Number.isFinite(pct) && pct >= 0 && pct < 100))
+    && (flat == null || (Number.isFinite(flat) && flat >= 0))
+}
+
+export function enteredNumber(input: string, min: number, max: number): number | null {
+  const value = Number(input)
+  return input.trim() !== '' && Number.isFinite(value) && value >= min && value <= max ? value : null
+}
+
 export interface NetProjectionRow extends ProjectionRow {
   exit_fee: number
   ownership_cost: number
@@ -97,6 +111,7 @@ export function netSaleOutcome(
   ownershipCost: number,
   fee: SellerFeeAssumption,
 ): NetSaleOutcome {
+  if (!hasSellerFee(fee)) throw new RangeError('A known or explicitly assumed seller fee is required')
   const gross = Math.max(0, Math.round(Number.isFinite(grossValue) ? grossValue : 0))
   const startingCost = Math.max(0, Math.round(Number.isFinite(costBasis) ? costBasis : 0))
   const heldCost = Math.max(0, Math.round(Number.isFinite(ownershipCost) ? ownershipCost : 0))
@@ -118,6 +133,7 @@ export function requiredGrossValueForNetTarget(
   ownershipCost: number,
   fee: SellerFeeAssumption,
 ): number {
+  if (!hasSellerFee(fee)) throw new RangeError('A known or explicitly assumed seller fee is required')
   const target = Math.max(0, Math.round(Number.isFinite(targetNetValue) ? targetNetValue : 0))
   const heldCost = Math.max(0, Math.round(Number.isFinite(ownershipCost) ? ownershipCost : 0))
   const sellerFeeRate = Math.max(0, Number.isFinite(fee.seller_fee_pct) ? Number(fee.seller_fee_pct) / 100 : 0)

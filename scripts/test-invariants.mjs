@@ -176,7 +176,8 @@ inProd.retail.current_msrp_usd = null;
 const cInProd = computeAll(inProd, shared, BUILD);
 assert.equal(cInProd.premium.stale_baseline, true, "in-production + old MSRP must mark a stale baseline");
 assert.match(cInProd.premium.vs, /^\d{4} retail$/, "stale baseline must not claim 'final retail'");
-assert.match(cInProd.premium.limitation, /still in production/, "stale baseline must say so");
+assert.match(cInProd.premium.limitation, /current retail is not on record.*unknown/i);
+assert.doesNotMatch(cInProd.premium.limitation, /smaller|larger/, "unknown current MSRP provides no direction");
 // while the discontinued fixture calls the same number final retail
 assert.match(c1.premium.vs, /^final retail \(\d{4}\)$/);
 assert.notEqual(c1.premium.stale_baseline, true);
@@ -243,6 +244,16 @@ assert.deepEqual(validateCard(related, registerOptions), [], "a related dossier 
 
 // 10. Windowing: comp dated after buildDate is ignored, not counted
 const future = structuredClone(fixture);
+future.market_evidence.listing_observations = [
+  ...(future.market_evidence.listing_observations || []),
+  { date: "2027-01-01", active_count: 0, source_url: "https://example.com/future" },
+];
+future.scarcity_inputs.waitlist_evidence = [
+  ...(future.scarcity_inputs.waitlist_evidence || []),
+  { date: "2027-01-01", source_url: "https://example.com/future" },
+];
+assert.deepEqual(computeAll(future, shared, BUILD).scarcity, c1.scarcity,
+  "future availability and waitlist observations cannot change an earlier index");
 future.market_evidence.comps.push({ date: "2027-01-01", price_usd: 999999, venue: "ebay", url: "https://example.com/f", condition: null, box_papers: null });
 assert.equal(marketEstimate(future.market_evidence.comps, BUILD).n, 8, "future comps excluded");
 const thinFuture = structuredClone(future);

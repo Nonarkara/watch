@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { useDataset } from '../lib/dataset-context.ts'
 import { BIBLE_STATS } from '../lib/bible'
 import EvidenceField from '../components/EvidenceField.tsx'
+import { hasExactReferenceMedia } from '../lib/media-coverage.ts'
 
 type DataState = {
   last_attempt: string
@@ -138,7 +139,7 @@ export default function Data() {
   ] as const
 
   const cardStats = {
-    withImage: data.cards.filter(c => c.media.some(photo => photo.match === 'exact_reference')).length,
+    withImage: data.cards.filter(hasExactReferenceMedia).length,
     withComps: data.cards.filter((c) => c.comp_summary).length,
     withEstimate: data.cards.filter((c) => c.computed.estimate.value != null).length,
     withProvenance: data.cards.filter((c) => c.provenance_events.length > 0).length,

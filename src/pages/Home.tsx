@@ -5,6 +5,7 @@ import { useDataset } from '../lib/dataset-context.ts'
 import { loadRolexCatalog, loadScreenSightings, loadMarketTrends, type RolexCatalog, type ScreenSnapshot, type MarketTrendsSnapshot } from '../lib/catalog.ts'
 import { BRAND_REGION, type Card } from '../lib/data.ts'
 import { attentionAgeDays } from '../lib/attention-pulse.ts'
+import { hasExactReferenceMedia } from '../lib/media-coverage.ts'
 import ArtBand from '../components/ArtBand.tsx'
 import Spotlight from '../components/Spotlight.tsx'
 import { ARTICLES } from './GuideArticles.tsx'
@@ -140,6 +141,7 @@ export default function Home() {
   const trendStale = trendAge != null && trendAge >= 2
   const withComps = cards.filter((card) => card.comp_summary).length
   const withMedia = cards.filter((card) => card.media.length).length
+  const exactMedia = cards.filter(hasExactReferenceMedia).length
   const brandCount = useMemo(() => new Set(cards.map((c) => c.identity.brand)).size, [cards])
   const compCount = useMemo(() => cards.reduce((n, c) => n + (c.comp_summary?.n ?? 0), 0), [cards])
   const eventCount = useMemo(() => cards.reduce((n, c) => n + c.provenance_events.length, 0), [cards])
@@ -268,7 +270,7 @@ export default function Home() {
             <div title={`${compCount} verified sales on file`}><dt>Verified sales</dt><dd>{compCount}</dd></div>
             <div title={`${eventCount} sourced story events`}><dt>Story</dt><dd>{eventCount}</dd></div>
             <div title={stills === null ? 'loading' : `${stills} credited screen stills`}><dt>On screen</dt><dd>{stills ?? '—'}</dd></div>
-            <div title={`${withMedia} references with curated photography`}><dt>Photographed</dt><dd>{withMedia}</dd></div>
+            <div title={`${withMedia} references with media, including related configurations`}><dt>With media</dt><dd>{withMedia}</dd></div>
             <div className="hero-ledger-zero" title="No invented prices. The register refuses to estimate without evidence."><dt>Invented</dt><dd>0</dd></div>
           </dl>
           <p className="mono micro hero-art-credit">
@@ -644,7 +646,7 @@ export default function Home() {
         </div>
         <div className="ledger-lines mono">
           <p><span>Verified comp coverage</span><strong>{withComps} / {data.count}</strong></p>
-          <p><span>Reference-matched catalog media</span><strong>{withMedia} / {data.count}</strong></p>
+          <p><span>Reference-matched catalog media</span><strong>{exactMedia} / {data.count}</strong></p>
           <p><span>Story events</span><strong>{eventCount} / —</strong></p>
           <p><span>On-screen stills with credits</span><strong>{stills ?? '—'} / {screen?.count ?? '—'}</strong></p>
           <p className="crossed"><span>Hype premium</span><strong>AWAITING A VALID COHORT</strong></p>

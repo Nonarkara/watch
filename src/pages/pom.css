@@ -1,0 +1,22 @@
+/* Modular reading band: title → source scope → lab/ledger actions.
+   No extra height is reserved above an already useful title. */
+.pom-page {
+  padding-block-start: 0;
+}
+.pom-page .hero-banner-grid {
+  min-height: 0;
+  padding-block: 16px;
+}
+.pom-page .pom-lab-head {
+  padding: 12px 16px;
+  gap: 8px;
+}
+.pom-page .pom-lab-head h2 {
+  font-size: clamp(1.5rem, 4vw, 2.25rem);
+}
+.pom-page .pom-unlisted {
+  display: block;
+}
+.pom-page .pom-unlisted p {
+  margin: 8px 0 0;
+}

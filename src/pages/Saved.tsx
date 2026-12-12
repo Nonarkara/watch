@@ -106,7 +106,10 @@ export default function Saved() {
           </p>
         </div>
         {count > 0 && (
-          <button type="button" className="btn btn-ghost mono" onClick={clear}>CLEAR ALL</button>
+          <div className="pom-watch-actions">
+            <Link to="/pom?mode=saved#value-lab">MODEL SAVED WATCHES →</Link>
+            <button type="button" className="btn btn-ghost mono" onClick={clear}>CLEAR ALL</button>
+          </div>
         )}
       </div>
 

@@ -135,7 +135,7 @@ for (const f of files) {
     scarcity_public: {
       limited_edition: card.scarcity_inputs.limited_edition,
       discontinued: card.identity.produced.discontinued,
-      waitlist_evidence_n: (card.scarcity_inputs.waitlist_evidence || []).length,
+      waitlist_evidence_n: (card.scarcity_inputs.waitlist_evidence || []).filter(entry => Date.parse(entry.date) <= Date.parse(buildDate)).length,
     },
     provenance_events: card.provenance_events,
     screen_events: shared.screen_sightings.sightings.filter((event) =>

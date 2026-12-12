@@ -4,6 +4,8 @@ import {
   HOLDING_PERIODS,
   NEUTRAL_ANNUAL_RATE,
   compoundValue,
+  enteredNumber,
+  hasSellerFee,
   netSaleOutcome,
   projectHoldingPeriods,
   projectNetHoldingPeriods,
@@ -17,6 +19,18 @@ assert.deepEqual([null, 12, 24, 120, 1200].map(saleWindowLabel),
   ['Window unknown', '1 year', '2 years', '10 years', 'All records'])
 assert.equal(reasonText('no_comps'), 'No comparable sales on file')
 assert.equal(NEUTRAL_ANNUAL_RATE, 0, 'an unchosen growth assumption must not imply appreciation')
+assert.equal(enteredNumber('', 0, 100), null, 'blank does not mean zero')
+assert.equal(enteredNumber('0', 0, 100), 0)
+assert.equal(enteredNumber('Infinity', 0, 100), null)
+const unknownFee = { seller_fee_pct: null, seller_flat_fee_usd: null }
+assert.equal(hasSellerFee(unknownFee), false)
+assert.throws(() => netSaleOutcome(10_000, 10_000, 0, unknownFee), /fee is required/)
+const ownerFee = { seller_fee_pct: 5, seller_flat_fee_usd: 0 }
+const twoYears = projectNetHoldingPeriods(10_000, 10_000, 0, 100, ownerFee, [2])[0]
+assert.equal(twoYears.value, 10_000)
+assert.equal(twoYears.net_proceeds, 9_300)
+assert.equal(twoYears.net_change, -700)
+assert.equal(projectNetHoldingPeriods(10_000, 10_000, -10, 100, ownerFee, [2])[0].net_proceeds, 7_495)
 
 const complete = summarizeCollectionEstimates([
   { id: 'a', estimate: 10_000 },

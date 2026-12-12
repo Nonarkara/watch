@@ -37,7 +37,10 @@ export interface Premium {
   reason: string | null; limitation: string;
 }
 export interface Change { nominal_pct: number | null; real_pct: number | null; n_now?: number; n_then?: number; reason: string | null; limitation: string }
-export interface IndexMetric { value: number; tier?: string; k_of: [number, number]; reason: string | null; limitation: string }
+export interface IndexMetric {
+  value: number; tier?: string; k_of: [number, number]; reason: string | null; limitation: string
+  components?: { key: string; value: number; max: number }[]
+}
 export interface Liquidity { sales_per_year: number; tier: string; reason: string | null; limitation: string }
 export interface Confidence { tier: string | null; n: number; venues: number; newest: string | null; reason: string | null }
 export interface PriceResponse { value: number | null; reason: string; n_before: number; n_after: number; limitation: string }
