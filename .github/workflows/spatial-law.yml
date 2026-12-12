@@ -172,6 +172,9 @@ jobs:
           path: ${{ runner.temp }}/spatial-measurements.json
           if-no-files-found: warn
           retention-days: 7
+      - name: Verify the unattended directory update reached production
+        if: ${{ !cancelled() && github.event_name == 'schedule' }}
+        run: node scripts/verify-live-directory.mjs
       - name: Say plainly what this job did and did not check
         if: always()
         env:

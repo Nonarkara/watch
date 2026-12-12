@@ -2601,8 +2601,10 @@ main.shell { padding-top: var(--space-md); }
 .starter-list { margin-top: 8px; }
 
 /* Error boundary fallback — honest message, not a blank shell. */
+main.shell:has(.err-boundary) { min-height: 0; }
+main.shell:has(.err-boundary) + .ftr { background: var(--paper); }
 .err-boundary {
-  padding: var(--space-xl) 0;
+  padding: var(--space-md);
   max-width: 640px;
 }
 .err-boundary .pagetitle { margin-top: var(--space-sm); }

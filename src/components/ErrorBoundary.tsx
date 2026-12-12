@@ -32,19 +32,16 @@ export default class ErrorBoundary extends Component<Props, State> {
           <p className="eyebrow">SOMETHING BROKE ON THIS PAGE</p>
           <h1 className="pagetitle">That page hit an error.</h1>
           <p className="lede">
-            The rest of the site is unaffected. This is a rendering bug, not bad
-            data — the numbers behind every dossier are computed before this page
-            runs, so the register itself is intact.
-          </p>
-          <p className="mono micro dim" style={{ marginTop: 'var(--space-md)' }}>
-            {this.state.error.message}
+            Reload this page to try again. If it still fails, you can return to the register.
           </p>
           <div className="hero-actions" style={{ marginTop: 'var(--space-md)' }}>
-            <Link className="btn" to="/" onClick={() => this.setState({ error: null })}>
-              BACK TO HOME →
-            </Link>
+            <button type="button" className="btn" onClick={() => window.location.reload()}>RELOAD THIS PAGE</button>
             <Link className="btn secondary" to="/register">BROWSE THE REGISTER</Link>
           </div>
+          <details className="mono micro dim" style={{ marginTop: 'var(--space-md)', overflowWrap: 'anywhere' }}>
+            <summary>Technical details</summary>
+            <p>{this.state.error.message}</p>
+          </details>
         </div>
       )
     }
