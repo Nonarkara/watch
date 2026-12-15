@@ -9,9 +9,11 @@
 #
 #   The build and unit tests run in the separate gate workflow. This check
 #   measures the bytes a visitor receives. A push to main and the daily cron
-#   observe production. A manual dispatch on main can still name an immutable
-#   Pages preview. Any other ref starts no runners. Pull requests keep the
-#   gate workflow, and a skipped dispatch is not a measurement pass.
+#   observe production. A manual dispatch runs on the ref you select, against
+#   production or an immutable preview, so a fix to this instrument can be
+#   measured before it is on main. Push and schedule still start runners only
+#   on main. Pull requests keep the gate workflow. A skipped job is not a
+#   measurement pass.
 #
 #   The build-time gate still runs before every deploy, locally:
 #     npm run spatial:gate      build -> measure copy -> prerender -> gate
@@ -60,8 +62,10 @@ concurrency:
 
 jobs:
   target:
-    # Runners start only on main: a push, the daily cron, or a manual dispatch.
-    if: ${{ github.ref == 'refs/heads/main' }}
+    # Push and schedule start runners only on main. A manual dispatch runs on
+    # the ref that was selected, which is how a branch can prove the instrument
+    # before it lands.
+    if: ${{ github.ref == 'refs/heads/main' || github.event_name == 'workflow_dispatch' }}
     runs-on: ubuntu-latest
     outputs:
       base: ${{ steps.target.outputs.base }}
@@ -82,9 +86,9 @@ jobs:
           echo "base=$target" >> "$GITHUB_OUTPUT"
   measure:
     needs: target
-    # Same main-only guard as target. success() still applies, so a failed
-    # or skipped target does not start the shard runners.
-    if: ${{ github.ref == 'refs/heads/main' }}
+    # Same guard as target. success() still applies, so a failed or skipped
+    # target does not start the shard runners.
+    if: ${{ github.ref == 'refs/heads/main' || github.event_name == 'workflow_dispatch' }}
     runs-on: ubuntu-latest
     # Each runner freshly loads its own routes at every required width.
     #
@@ -137,7 +141,7 @@ jobs:
           retention-days: 7
   gate:
     needs: [target, measure]
-    if: ${{ github.ref == 'refs/heads/main' && !cancelled() && needs.target.result == 'success' }}
+    if: ${{ (github.ref == 'refs/heads/main' || github.event_name == 'workflow_dispatch') && !cancelled() && needs.target.result == 'success' }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:

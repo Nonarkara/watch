@@ -522,39 +522,78 @@ function isFresh(d, navStart, token) {
 // so for those the main element's own box is the readiness signal. Without
 // a main landmark, static pages may use the body. Time Pop's SPA shell has
 // a sized body before React mounts; require its main landmark in that case.
+//
+// What blocked the page is part of the result. "Never rendered" with no
+// reason is how a slow font and a blank page become the same sentence, and
+// the next failure then cannot be told from this one.
+function renderFacts(d) {
+  var main = d.querySelector('main') || (d.getElementById('root') ? null : d.body);
+  var title = main && main.querySelector('h1');
+  var study = !main || main.getAttribute('data-study-ready') !== 'false';
+  var booting = stillLoading(d);
+  var fonts = true;
+  var fontStatus = 'none';
+  try {
+    fontStatus = (d.fonts && d.fonts.status) || 'none';
+    fonts = !d.fonts || d.fonts.status === 'loaded';
+  } catch (e) { fonts = true; fontStatus = 'unreadable'; }
+  var shown = false;
+  var box = 'no main';
+  try {
+    if (title) {
+      var r = title.getBoundingClientRect();
+      shown = r.width > 0 && r.height > 0;
+      box = 'title ' + Math.round(r.width) + 'x' + Math.round(r.height);
+    } else if (main) {
+      var m = main.getBoundingClientRect();
+      shown = m.height > 0;
+      box = 'main ' + Math.round(m.width) + 'x' + Math.round(m.height);
+    }
+  } catch (e) { shown = false; box = 'unreadable'; }
+  var why = 'not ready';
+  if (!study) why = 'data-study-ready=false';
+  else if (booting) why = 'still showing LOADING';
+  else if (!fonts) why = 'fonts ' + fontStatus;
+  else if (!shown) why = box;
+  else why = 'ready';
+  return {
+    ok: !!(study && fonts && shown && !booting),
+    booting: !!booting,
+    why: why,
+    readyState: d.readyState || ''
+  };
+}
+
 function rendered(d, cb) {
   var start = Date.now();
+  // Set the moment the placeholder leaves. Until then the clock is the
+  // dataset arriving, and a shell that is still up at 12s has not rendered
+  // — the same cap as before. Once the shell is gone, the title and the
+  // fonts get their own 12s. A shell that clears at 11s used to leave the
+  // real page one second to paint, and that one second is how a page that
+  // does render gets recorded as a page that never did.
+  //
+  // The whole wait still ends at 20s. A page that never paints still fails,
+  // and one cell cannot spend a minute of the sweep.
+  var contentStart = 0;
   (function step() {
-    var main = d.querySelector('main') || (d.getElementById('root') ? null : d.body);
-    var title = main && main.querySelector('h1');
-    var ready = !main || main.getAttribute('data-study-ready') !== 'false';
-    // The route fallback says LOADING. It has a box, so a main that is
-    // still the fallback looks rendered, and the gate records the
-    // placeholder under the name of the page: the header is already there,
-    // the work is not, and every hole in the work is reported GONE. The
-    // prerender refuses that state. The live sweep has to refuse it too.
-    var booting = stillLoading(d);
-    var fonts = true;
-    try { fonts = !d.fonts || d.fonts.status === 'loaded'; } catch (e) { fonts = true; }
-    var shown = false;
-    try {
-      if (title) {
-        var r = title.getBoundingClientRect();
-        shown = r.width > 0 && r.height > 0;
-      } else if (main) {
-        var m = main.getBoundingClientRect();
-        shown = m.height > 0;
-      } else {
-        shown = false;
-      }
-    } catch (e) { shown = false; }
-    if (ready && fonts && shown && !booting) return cb(true);
-    if (Date.now() - start > 12000) return cb(false);
+    var now = renderFacts(d);
+    if (now.ok) return cb(true, '');
+    var elapsed = Date.now() - start;
+    if (!now.booting && !contentStart) contentStart = Date.now();
+    var contentElapsed = contentStart ? Date.now() - contentStart : 0;
+    var stuckBoot = now.booting && elapsed > 12000;
+    var contentLate = contentStart && contentElapsed > 12000;
+    var hard = elapsed > 20000;
+    if (stuckBoot || contentLate || hard) {
+      return cb(false, now.why + ' after ' + elapsed + 'ms, readyState=' + now.readyState);
+    }
     setTimeout(step, 25);
   })();
 }
 
-function loadPage(route, w, h, cb) {
+function loadPage(route, w, h, cb, attempt) {
+  attempt = attempt || 1;
   var token = ++TOKEN;
   var done = false;
   function finish(rec) {
@@ -642,13 +681,31 @@ function loadPage(route, w, h, cb) {
         // that has not painted has no title box and no first action, and a
         // cell that records neither is a cell that proves nothing while
         // looking exactly like a cell that measured a hole.
-        return rendered(d, function (isRendered) {
+        return rendered(d, function (isRendered, why) {
           if (token !== TOKEN) return;
           if (!isRendered) {
+            // One fresh load, and only for this miss. A spatial finding is
+            // not retried: a hole that is really there must still fail.
+            // Three retries in the whole sweep, one per cell. A route that
+            // never paints burns one extra wait and then fails; a sweep
+            // where dozens of cells are blank still fails, and it does not
+            // triple the minutes doing it.
+            if (attempt < 2 && RENDER_RETRIES < RENDER_RETRY_BUDGET) {
+              RENDER_RETRIES++;
+              try {
+                fetch('/__spatial-results', {
+                  method: 'POST',
+                  headers: { 'content-type': 'application/json' },
+                  body: JSON.stringify({ progress: 'retry ' + route + ' @' + w + 'px — ' + why })
+                });
+              } catch (e) { /* the retry still happens if the note does not */ }
+              return loadPage(route, w, h, cb, attempt + 1);
+            }
+            var tried = attempt < 2 ? '1 attempt, retry budget spent' : '2 attempts, retried once';
             return finish({
               route: route,
               w: w,
-              error: 'the page never rendered measurable content',
+              error: 'the page never rendered measurable content (' + tried + '; ' + why + ')',
             });
           }
           return settle(d, function () {
@@ -685,6 +742,12 @@ function heightFor(w) {
 }
 
 var TOKEN = 0;
+// How many "never rendered" misses this sweep has already loaded again.
+// The cap is the sweep's, not the cell's: one cell may try twice, and the
+// sweep may do that three times. A site that is blank does not get a second
+// pass of every width.
+var RENDER_RETRIES = 0;
+var RENDER_RETRY_BUDGET = 3;
 
 function post(payload) {
   out.textContent = TAG_OK + JSON.stringify(payload);
