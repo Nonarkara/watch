@@ -28,8 +28,8 @@
     "msrp_history": [
       {
         "effective_year": 2021,
-        "price_usd": 7000,
-        "source_url": "https://www.omegawatches.com/watches/speedmaster/moonwatch/310-30-42-50-01-001"
+        "price_usd": 6300,
+        "source_url": "https://watchesbysjx.com/2021/01/omega-speedmaster-moonwatch-master-chronometer-3861.html"
       }
     ],
     "current_msrp_usd": 7000
@@ -57,15 +57,16 @@
     }
   ],
   "narrative": {
-    "story": "The 310.30.42.50.01.001 is the 2021 Speedmaster Professional that replaced the 145.022 with the Master Chronometer caliber 3861. The 3861 is a hand-wind chronograph with a co-axial escapement, a silicon escape wheel, and a 50-hour reserve. The 42mm stainless steel case, the sapphire crystal (with hesalite option), the 50m water resistance, and the Master Chronometer certification are the 2021 specification. The new Moonwatch is the most-cited modern Omega and the watch a collector cites when they want the Speedmaster Professional with the modern Master Chronometer certification.",
-    "collector_notes": "The 3861 caliber is the first Speedmaster caliber with a co-axial escapement and a Master Chronometer certification. The 3861 replaced the 1861 (a derivative of the 863 used since 1996).",
+    "story": "The 310.30.42.50.01.001 is the 2021 Speedmaster Professional that replaced the previous Moonwatch and its caliber 1861 with the Master Chronometer caliber 3861: a hand-wound chronograph with a co-axial escapement, a silicon escape wheel and a 50-hour power reserve. This reference has a 42mm stainless steel case, a hesalite (acrylic) crystal and 50m water resistance. The sapphire-crystal version has a different reference.",
+    "collector_notes": "The 3861 replaced the 1861. Both the 1861 and the earlier 863 are variants of caliber 861.",
     "starter_alternative": "tissot-prx-t137-410"
   },
   "meta": {
     "curated_by": "agent-popular-100",
     "curated_date": "2026-08-03",
     "sources": [
-      "https://www.omegawatches.com/watches/speedmaster/moonwatch/310-30-42-50-01-001"
+      "https://www.omegawatches.com/watches/speedmaster/moonwatch/310-30-42-50-01-001",
+      "https://watchesbysjx.com/2021/01/omega-speedmaster-moonwatch-master-chronometer-3861.html"
     ]
   }
 }

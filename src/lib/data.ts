@@ -1,7 +1,7 @@
 // Types mirror scripts/build_indices.mjs output. The UI is a dumb renderer of reason codes —
 // it never invents fallbacks (anti-fabrication ladder, see context.md).
 
-export interface MsrpEntry { effective_year: number; price_usd: number; source_url: string }
+export interface MsrpEntry { effective_year: number; price_usd: number; source_url: string; source_gone?: boolean }
 export interface Sale { date: string; price_usd: number; venue: string; url: string; box_papers: string | null }
 /** Currency conversion provenance. The ECB rate date and the date used
  *  to choose the rate are separate facts. */
@@ -22,7 +22,7 @@ export interface FxConversion {
  *  Shown as evidence, never fed to the estimator. */
 export interface VariantSale { date: string; date_basis?: 'lot_date' | 'auction_start' | 'unverified'; price_usd: number; venue: string; url: string; condition: string; fx_conversion?: FxConversion }
 export interface LotObservation { date: string; date_source_url: string; amount: number; currency: string; venue: string; url: string; configuration: string }
-export interface ProvenanceEvent { date: string; person_or_event: string; description: string; source_url: string }
+export interface ProvenanceEvent { date: string; person_or_event: string; description: string; source_url: string; source_gone?: boolean }
 
 export interface Estimate {
   value: number | null; band?: [number, number]; method: string | null;

@@ -10,6 +10,8 @@
     "test:security": "node scripts/test-security.mjs",
     "posttest": "npm run test:security",
     "preview": "vite preview",
+    "links:check": "node scripts/check_links.mjs",
+    "lessons:verify": "node scripts/verify_lessons.mjs",
     "verify:experience": "node scripts/verify-experience.mjs",
     "verify:home": "node scripts/verify-home-geometry.mjs",
     "data:build": "node scripts/build_indices.mjs",

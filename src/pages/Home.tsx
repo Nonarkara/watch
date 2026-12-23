@@ -1,4 +1,5 @@
 import { sourceLine } from '../lib/live-trends.ts'
+import QuestionIndex from '../components/QuestionIndex.tsx'
 import { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useDataset } from '../lib/dataset-context.ts'
@@ -257,8 +258,8 @@ export default function Home() {
             and the honesty ladder that shows where we refuse to estimate.
           </p>
           <div className="hero-actions">
-            <Link className="btn" to="/register">BROWSE THE {data.count} OBJECTS →</Link>
-            <Link className="btn secondary" to="/screen">SEE IT ON SCREEN</Link>
+            <Link className="btn" to="/learn">START WITH A QUESTION ABOUT TIME →</Link>
+            <Link className="btn secondary" to="/register">BROWSE THE {data.count} OBJECTS</Link>
           </div>
         </div>
         <aside className="hero-ledger" aria-label="The register at a glance">
@@ -280,6 +281,11 @@ export default function Home() {
         </aside>
         </section>
       </div>
+
+      <section className="home-questions" aria-label="Twelve questions about time">
+        <h2 className="sect-h"><span>Twelve questions about time</span><Link to="/learn" className="mono">ALL TWELVE →</Link></h2>
+        <QuestionIndex cards={data.cards} />
+      </section>
 
       {/* State the subject first; keep all four evidence commitments nearby. */}
       <details className="home-commitments">

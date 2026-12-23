@@ -10,6 +10,8 @@ import Sparkline from '../components/Sparkline.tsx'
 import TransactionGraphic from '../components/TransactionGraphic.tsx'
 import CitedIn from '../components/CitedIn.tsx'
 import Cite from '../components/Cite.tsx'
+import LessonBlock from '../components/LessonBlock.tsx'
+import { lessonIndex } from '../lib/lessons.ts'
 
 import { feeRuleLabel, getVenueScenarios } from '../lib/venues.ts'
 
@@ -64,97 +66,9 @@ export default function Dossier() {
   const verifiedVenueScenarios = venueScenarios.filter((scenario) => scenario.fee_rule)
   const pendingVenueScenarios = venueScenarios.filter((scenario) => !scenario.fee_rule)
 
-  return (
+  const lesson = lessonIndex(c.id)
+  const ledger = (
     <>
-      <Link to="/register" className="crumb">← REGISTER</Link>
-
-      <div className={c.media[0] ? 'dsr-top' : 'dsr-top dsr-top--no-portrait'}>
-      {c.media[0] ? (
-        <figure className="dossier-object">
-          <img src={c.media[0].url} alt={`${c.media[0].match === 'exact_reference' ? '' : 'Related configuration for '}${c.identity.brand} ${c.identity.reference} — ${c.identity.name}`} decoding="async" fetchPriority="high" width={600} height={450} />
-          <figcaption className="mono micro">
-            {c.media[0].match === 'exact_reference' ? 'THIS REFERENCE' : 'RELATED CONFIGURATION'}
-            {c.media[0].configuration_reference ? ` · ${c.media[0].configuration_reference}` : ''}
-            <br />
-            {c.media[0].credit ? `PHOTO: ${c.media[0].credit.toUpperCase()}` : c.media[0].rights_status}
-            {c.media[0].license ? ` · ${c.media[0].license.toUpperCase()}` : ''} · <a href={c.media[0].source_url} target="_blank" rel="noreferrer" aria-label="Photo source">SOURCE ↗</a>
-            {c.media[0].caption && <details className="dossier-photo-note"><summary>Photo notes</summary><span>{c.media[0].caption}</span></details>}
-          </figcaption>
-        </figure>
-      ) : null}
-
-      <div className="masthead">
-        <div className="dsr-identity">
-        <p className="eyebrow">{c.identity.brand} · {c.identity.collection} · {TIER_LABEL[c.identity.tier]}</p>
-        <h1 className="pagetitle">{c.identity.name} <span className="mono">{c.identity.reference}</span></h1>
-        {c.identity.nickname && <p className="mast-nick">“{c.identity.nickname}”</p>}
-        <p className="mast-line">{c.identity.one_liner}</p>
-        {!c.media[0] && (
-          <p className="dsr-photo-status mono micro">
-            <strong>PHOTO UNVERIFIED</strong> · Awaiting a source and reuse rights.
-          </p>
-        )}
-
-      {trendHit && (
-        <p className="dsr-trending mono" title="Public attention (Wikipedia pageviews; Google Trends when connected), not price">
-          <span className="dsr-trending-pulse" aria-hidden="true">●</span>{' '}
-          <strong>RANK {trendHit.rank} · {trendHit.snapshotDate}</strong>{' '}
-          <span className="dim"> · in public attention, not price</span>
-          {trendHit.wikipedia.dod_pct != null && (
-            <span className="dim">{' · wiki '}{trendHit.wikipedia.dod_pct > 0 ? '+' : ''}{trendHit.wikipedia.dod_pct}%</span>
-          )}
-        </p>
-      )}
-        <div className="dsr-actions">
-          <div className="dsr-action-group" role="group" aria-label="Collection actions">
-          <button
-            type="button"
-            className={'dsr-action mono' + (inCompare ? ' on' : '')}
-            onClick={() => compare.toggle(c.id)}
-            aria-pressed={inCompare}
-            disabled={!inCompare && compare.full}
-            title={inCompare ? 'Remove from compare set' : compare.full ? 'Compare set is full (4 max)' : 'Add to compare set'}
-          >
-            {inCompare ? '✓ COMPARING' : compare.full ? 'COMPARE FULL' : '+ COMPARE'}
-          </button>
-          <button
-            type="button"
-            className={'dsr-action dsr-action-save mono' + (isSaved ? ' on' : '')}
-            onClick={() => saved.toggle(c.id)}
-            aria-pressed={isSaved}
-            title={isSaved ? 'Remove from your saved set' : 'Save to your watchlist'}
-          >
-            {isSaved ? '★ SAVED' : '☆ SAVE'}
-          </button>
-          <button
-            type="button"
-            className="dsr-action dsr-action-ghost mono"
-            aria-live="polite"
-            onClick={() => {
-              const url = `${window.location.origin}/w/${c.id}`
-              navigator.clipboard?.writeText(url).then(
-                () => { setCopied(true); setTimeout(() => setCopied(false), 2000) },
-                () => { setCopied(false) }
-              )
-            }}
-            title="Copy link to this dossier"
-          >
-            {copied ? '✓ COPIED' : '⎘ COPY LINK'}
-          </button>
-          <span role="status" aria-live="polite" className="mono" style={{ position: 'absolute', width: 1, height: 1, overflow: 'hidden', clip: 'rect(0 0 0 0)', clipPath: 'inset(50%)', whiteSpace: 'nowrap' }}>{copied ? 'Link copied to clipboard' : ''}</span>
-          </div>
-          <div className="dsr-action-group dsr-action-group--models" role="group" aria-label="Modeling tools">
-            {!!c.lot_observations?.length && estimate.value == null
-              ? <button type="button" className="dsr-action mono" onClick={() => {
-                  setView('evidence')
-                  requestAnimationFrame(() => document.getElementById('observed-lots-heading')?.focus())
-                }}>SEE {c.lot_observations.length} AUCTION RESULTS{'\u00a0'}↓</button>
-              : <Link to={`/pom?watch=${encodeURIComponent(c.id)}#value-lab`} className="dsr-action mono">MODEL HOLDING PERIODS{'\u00a0'}→</Link>}
-            <Link to={`/marketplaces?watch=${encodeURIComponent(c.id)}`} className="dsr-action mono">MODEL SELLING COSTS{'\u00a0'}→</Link>
-          </div>
-        </div>
-        </div>
-
       <div className="dsr-verdict" aria-label="Five-second verdict">
         <span className="dsr-verdict-eyebrow mono">FIVE-SECOND VERDICT</span>
         <ol className="dsr-verdict-list">
@@ -223,9 +137,110 @@ export default function Dossier() {
           {c.scarcity_public.limited_edition.is_limited && <div className="spec-row"><dt>Edition</dt>
             <dd className="mono">{c.scarcity_public.limited_edition.stated_size ? `LIMITED · ${c.scarcity_public.limited_edition.stated_size.toLocaleString()} PIECES` : 'LIMITED · SIZE NOT STATED'}</dd></div>}
         </dl>
+    </>
+  )
+
+  return (
+    <>
+      <Link to="/register" className="crumb">← REGISTER</Link>
+
+      <div className={c.media[0] ? 'dsr-top' : 'dsr-top dsr-top--no-portrait'}>
+      {c.media[0] ? (
+        <figure className="dossier-object">
+          <img src={c.media[0].url} alt={`${c.media[0].match === 'exact_reference' ? '' : 'Related configuration for '}${c.identity.brand} ${c.identity.reference} — ${c.identity.name}`} decoding="async" fetchPriority="high" width={600} height={450} />
+          <figcaption className="mono micro">
+            {c.media[0].match === 'exact_reference' ? 'THIS REFERENCE' : 'RELATED CONFIGURATION'}
+            {c.media[0].configuration_reference ? ` · ${c.media[0].configuration_reference}` : ''}
+            <br />
+            {c.media[0].credit ? `PHOTO: ${c.media[0].credit.toUpperCase()}` : c.media[0].rights_status}
+            {c.media[0].license ? ` · ${c.media[0].license.toUpperCase()}` : ''} · <a href={c.media[0].source_url} target="_blank" rel="noreferrer" aria-label="Photo source">SOURCE ↗</a>
+            {c.media[0].caption && <details className="dossier-photo-note"><summary>Photo notes</summary><span>{c.media[0].caption}</span></details>}
+          </figcaption>
+        </figure>
+      ) : null}
+
+      <div className="masthead">
+        <div className="dsr-identity">
+        <p className="eyebrow">{c.identity.brand} · {c.identity.collection} · {TIER_LABEL[c.identity.tier]}</p>
+        <h1 className="pagetitle">
+          {/* a model code never breaks at its hyphen */}
+          {c.identity.name.split(' ').map((w, i) => <Fragment key={i + w}><span style={{ whiteSpace: 'nowrap' }}>{w}</span>{' '}</Fragment>)}
+          <span className="mono" style={{ whiteSpace: 'nowrap' }}>{c.identity.reference}</span>
+        </h1>
+        {c.identity.nickname && <p className="mast-nick">“{c.identity.nickname}”</p>}
+        <p className="mast-line">{c.identity.one_liner}</p>
+        {!c.media[0] && (
+          <p className="dsr-photo-status mono micro">
+            <strong>PHOTO UNVERIFIED</strong> · Awaiting a source and reuse rights.
+          </p>
+        )}
+
+      {trendHit && (
+        <p className="dsr-trending mono" title="Public attention (Wikipedia pageviews; Google Trends when connected), not price">
+          <span className="dsr-trending-pulse" aria-hidden="true">●</span>{' '}
+          <strong>RANK {trendHit.rank} · {trendHit.snapshotDate}</strong>{' '}
+          <span className="dim"> · in public attention, not price</span>
+          {trendHit.wikipedia.dod_pct != null && (
+            <span className="dim">{' · wiki '}{trendHit.wikipedia.dod_pct > 0 ? '+' : ''}{trendHit.wikipedia.dod_pct}%</span>
+          )}
+        </p>
+      )}
+        <div className="dsr-actions">
+          <div className="dsr-action-group" role="group" aria-label="Collection actions">
+          <button
+            type="button"
+            className={'dsr-action mono' + (inCompare ? ' on' : '')}
+            onClick={() => compare.toggle(c.id)}
+            aria-pressed={inCompare}
+            disabled={!inCompare && compare.full}
+            title={inCompare ? 'Remove from compare set' : compare.full ? 'Compare set is full (4 max)' : 'Add to compare set'}
+          >
+            {inCompare ? '✓ COMPARING' : compare.full ? 'COMPARE FULL' : '+ COMPARE'}
+          </button>
+          <button
+            type="button"
+            className={'dsr-action dsr-action-save mono' + (isSaved ? ' on' : '')}
+            onClick={() => saved.toggle(c.id)}
+            aria-pressed={isSaved}
+            title={isSaved ? 'Remove from your saved set' : 'Save to your watchlist'}
+          >
+            {isSaved ? '★ SAVED' : '☆ SAVE'}
+          </button>
+          <button
+            type="button"
+            className="dsr-action dsr-action-ghost mono"
+            aria-live="polite"
+            onClick={() => {
+              const url = `${window.location.origin}/w/${c.id}`
+              navigator.clipboard?.writeText(url).then(
+                () => { setCopied(true); setTimeout(() => setCopied(false), 2000) },
+                () => { setCopied(false) }
+              )
+            }}
+            title="Copy link to this dossier"
+          >
+            {copied ? '✓ COPIED' : '⎘ COPY LINK'}
+          </button>
+          <span role="status" aria-live="polite" className="mono" style={{ position: 'absolute', width: 1, height: 1, overflow: 'hidden', clip: 'rect(0 0 0 0)', clipPath: 'inset(50%)', whiteSpace: 'nowrap' }}>{copied ? 'Link copied to clipboard' : ''}</span>
+          </div>
+          <div className="dsr-action-group dsr-action-group--models" role="group" aria-label="Modeling tools">
+            {!!c.lot_observations?.length && estimate.value == null
+              ? <button type="button" className="dsr-action mono" onClick={() => {
+                  setView('evidence')
+                  requestAnimationFrame(() => document.getElementById('observed-lots-heading')?.focus())
+                }}>SEE {c.lot_observations.length} AUCTION RESULTS{'\u00a0'}↓</button>
+              : <Link to={`/pom?watch=${encodeURIComponent(c.id)}#value-lab`} className="dsr-action mono">MODEL HOLDING PERIODS{'\u00a0'}→</Link>}
+            <Link to={`/marketplaces?watch=${encodeURIComponent(c.id)}`} className="dsr-action mono">MODEL SELLING COSTS{'\u00a0'}→</Link>
+          </div>
+        </div>
+        </div>
+
+      {lesson < 0 && ledger}
         
       </div>
       </div>
+
+      {lesson >= 0 && <><LessonBlock index={lesson} />{ledger}</>}
 
       <div className="dsr-tabs" role="tablist" aria-label="Dossier view" onKeyDown={(e) => {
         const tabs = ['evidence', 'venues', 'story'] as const
@@ -549,7 +564,7 @@ export default function Dossier() {
               <div className="tl-item" key={i}>
                 <p className="tl-date">{e.date}</p>
                 <p className="tl-what">{e.person_or_event}</p>
-                <p className="tl-desc">{e.description} <a className="src-a" href={e.source_url} target="_blank" rel="noopener noreferrer">source ↗</a></p>
+                <p className="tl-desc">{e.description} <a className="src-a" href={e.source_url} target="_blank" rel="noopener noreferrer">source ↗</a>{e.source_gone && <span className="micro dim"> (that page no longer loads)</span>}</p>
               </div>
             ))}
           </div>

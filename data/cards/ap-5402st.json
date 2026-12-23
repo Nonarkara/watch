@@ -22,7 +22,7 @@
       "material": "stainless steel",
       "bezel": "octagonal with eight hexagonal screws"
     },
-    "one_liner": "The 1972 original: Genta's octagonal steel watch at a gold price, the design that saved Audemars Piguet."
+    "one_liner": "The 1972 original: Genta's octagonal steel watch, priced like a gold one."
   },
   "retail": {
     "msrp_history": [],
@@ -54,13 +54,13 @@
   "provenance_events": [
     {
       "date": "1972-04-15",
-      "person_or_event": "Royal Oak designed",
-      "description": "At the 1972 Basel fair, Audemars Piguet launches the 5402ST — designed by Gérald Genta, manufactured by George Watches in les Acacias, with a 39mm steel case and 33 jewels. The press calls it \"expensive steel\"; collector demand outstrips the 1,000-piece first run within a year.",
+      "person_or_event": "Royal Oak launched",
+      "description": "At the 1972 Basel fair, Audemars Piguet launches the 5402ST — designed by Gérald Genta, manufactured by George Watches in les Acacias, with a 39mm steel case and 33 jewels. The press calls it \"expensive steel\"; 490 sell in 1972 and sales pass 1,000 by the end of 1973.",
       "source_url": "https://en.wikipedia.org/wiki/Audemars_Piguet_Royal_Oak"
     }
   ],
   "narrative": {
-    "story": "In 1971 AP asked Gerald Genta for a steel sports watch overnight; the story goes that he delivered the Royal Oak by morning — an octagonal bezel held by eight visible hexagonal screws, inspired by a diver's helmet, on an integrated bracelet. Launched at Basel 1972 at CHF 3,300, roughly ten times a contemporary steel watch, it was ridiculed, then it rescued a company being strangled by the quartz crisis. Production of the 5402 ran to about 1990 across A, B, C and D series, only a few thousand pieces in total, all on the ultra-thin caliber 2121.",
+    "story": "In April 1970 AP asked Gerald Genta for a steel sports watch overnight; the story goes that he delivered the Royal Oak by morning — an octagonal bezel held by eight visible hexagonal screws, inspired by a diver's helmet, on an integrated bracelet. Launched at Basel in 1972 at CHF 3,300, about four times the dearest steel watch of the time by Genta's own account, it sold 490 pieces that year and passed 1,000 by the end of 1973. Production of the 5402 ran to about 1990 across A, B, C and D series, only a few thousand pieces in total, all on the ultra-thin caliber 2121.",
     "collector_notes": "A-series examples (AP monogram at 6, earliest casebacks) are the blue chips; series identification via case numbers is the first authentication step. Dial replacements during AP service were common for decades — original 'petite tapisserie' with correct printing drives the price gap.",
     "starter_alternative": "tissot-prx-t137-407"
   },
@@ -69,7 +69,8 @@
     "curated_date": "2026-07-31",
     "sources": [
       "https://monochrome-watches.com/complete-history-of-the-audemars-piguet-royal-oak-jumbo-series-5402-14802-15002-15202-16202-review/",
-      "https://www.phillips.com/detail/audemars-piguet/NY080424/41"
+      "https://www.phillips.com/detail/audemars-piguet/NY080424/41",
+      "https://apchronicles.audemarspiguet.com/en/article/birth-of-an-icon"
     ]
   }
 }

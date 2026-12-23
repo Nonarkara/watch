@@ -339,3 +339,8 @@
   the tests depend on, `server.fs.allow` pointing above the repo, a workflow `uses:` ending
   in a tag. Guards: `scripts/test-security.mjs` (SHA pins, COOP) and `scripts/test-routes.mjs`
   (vendored tokens), each proven by mutation.
+
+## 2026-12-24 · Seeded records, links and photos were never opened
+- **What went wrong:** earlier seeding published watches no source supports (two "gold" Grand Seikos, one duplicate Casio), photos of the wrong object or non-existent files, and 113 price/history pages that no longer load. Green tests saw none of it.
+- **Correct behaviour:** open the source and look at the photo before publishing. Withdraw or label, keep the file and the reason (`data/shared/withdrawn_cards.json`, `photo_rejections.json`, `dead_links.json`).
+- **How to recognise:** run `npm run links:check` and `npm run lessons:verify`; view photos in a contact sheet, not by file name.

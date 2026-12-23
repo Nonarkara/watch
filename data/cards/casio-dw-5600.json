@@ -9,12 +9,12 @@
     "collection": "5000/5600 Origin Series",
     "tier": "attainable",
     "produced": {
-      "start_year": 1983,
+      "start_year": 1996,
       "end_year": null,
       "discontinued": false
     },
     "movement": {
-      "caliber": "battery quartz digital module (current module 3525/3529, updated 2023)",
+      "caliber": "3229 (battery quartz digital module)",
       "type": "quartz"
     },
     "case": {
@@ -50,15 +50,15 @@
   },
   "provenance_events": [
     {
-      "date": "1983-01-01",
-      "person_or_event": "G-Shock DW-5600 launch",
-      "description": "Casio releases the DW-5600 in 1983, two years after the original G-Shock DW-5000. The squared 5600 becomes the most-cited modern G-Shock and the watch most associated with the line's 1980s minimalist design.",
-      "source_url": "https://www.casio.com/products/watches/g-shock/dw-5600ue-1"
+      "date": "1987-01-01",
+      "person_or_event": "First 5600 square",
+      "description": "Casio releases the DW-5600C, the first 5600 square, in 1987. The original G-Shock, the DW-5000C, came out in 1983.",
+      "source_url": "https://www.fratellowatches.com/evolution-of-the-casio-g-shock-watches/"
     }
   ],
   "narrative": {
-    "story": "Casio's original G-Shock square, the DW-5000C, debuted in April 1983 after engineer Kikuo Ibe's team built and dropped-tested over 200 prototypes to meet a self-imposed 'triple 10' brief: survive a 10-meter fall, resist 10 bar of water pressure, and run 10 years on one battery. The DW-5600 variant carried that shape forward in resin, and Casio has kept the case, screw-back, and three-button layout essentially unchanged for four decades while updating the internal module — the current DW-5600E runs module 3525/3529, introduced in 2023.",
-    "collector_notes": "The module number stamped inside the caseback identifies the production era (3229 from 2010, 3525/3529 from 2023); collectors track module changes more closely than case cosmetics, since the shell itself has barely changed.",
+    "story": "Casio's original G-Shock square, the DW-5000C, debuted in April 1983 after engineer Kikuo Ibe's team built and dropped-tested over 200 prototypes to meet a self-imposed 'triple 10' brief: survive a 10-meter fall, resist 10 bar of water pressure, and run 10 years on one battery. The 5600 series, from 1987, carried that square shape forward. The DW-5600E keeps the screw back and four buttons and runs module 3229; module 3525 belongs to the later LED model, the DW-5600UE.",
+    "collector_notes": "The module number on the caseback tells the models apart: 3229 for the DW-5600E, 3525 for the DW-5600UE. The shell itself has barely changed.",
     "starter_alternative": null
   },
   "meta": {
@@ -66,7 +66,8 @@
     "curated_date": "2026-07-31",
     "sources": [
       "https://the-gadgeteer.com/2026/05/08/casio-g-shock-dw-5600/",
-      "https://en.wikipedia.org/wiki/G-Shock"
+      "https://en.wikipedia.org/wiki/G-Shock",
+      "https://www.fratellowatches.com/evolution-of-the-casio-g-shock-watches/"
     ]
   }
 }

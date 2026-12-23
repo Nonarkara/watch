@@ -1,0 +1,773 @@
+{
+ "built": "2026-12-24",
+ "policy": "Every fact names a source and a short quote found on that page (npm run lessons:verify).",
+ "lessons": [
+  {
+   "id": "radio-time",
+   "chapter": "Where time comes from",
+   "question": "Where does the correct time come from?",
+   "watch": "casio-gw-5000u",
+   "answer": "From atomic clocks, which measure time by counting a signal from atoms. Radio stations broadcast that time. This G-Shock listens at night and sets itself. Between signals it runs on quartz, a small vibrating crystal, like most electronic watches.",
+   "look": [
+    "RCVD on the screen means received: it appears after the watch has successfully taken the time from a radio signal.",
+    "The 12 o'clock side of the watch is the side Casio says to point at a window when receiving."
+   ],
+   "facts": [
+    {
+     "text": "The second is defined using cesium, a metal. An atomic clock counts 9,192,631,770 microwave vibrations from its atoms and calls that one second.",
+     "source": {
+      "name": "NIST: Second, Introduction",
+      "url": "https://www.nist.gov/si-redefinition/second-introduction",
+      "quote": "Atomic clocks count 9,192,631,770 of those microwave oscillations"
+     }
+    },
+    {
+     "text": "Casio lists signal stations for this watch in Japan, China, the United States, Britain and Germany. Each Japanese station reaches about 1,000 km, the American one about 3,000 km.",
+     "source": {
+      "name": "Casio manual, module 3495: Time Signal Reception Ranges",
+      "url": "https://support.casio.com/global/en/wat/manual/3495_en/UQIDSYuhrtplhk.html",
+      "quote": "radio stations are located on Mt. Otakadoya in Fukushima"
+     }
+    },
+    {
+     "text": "The watch tries to receive between midnight and 5 a.m. After one success it stops for that day. RCVD flashes during reception and stays shown when it works.",
+     "source": {
+      "name": "Casio manual, module 3495: Auto Receive",
+      "url": "https://support.casio.com/global/en/wat/manual/3495_en/UQIDSYvmzlnwch.html",
+      "quote": "settings are adjusted between midnight and 5:00 a.m."
+     }
+    },
+    {
+     "text": "Casio says to put the watch near a window with its 12 o'clock side facing out. This helps it pick up the signal.",
+     "source": {
+      "name": "Casio manual, module 3495: Appropriate Signal Reception Location",
+      "url": "https://support.casio.com/global/en/wat/manual/3495_en/UQIDSYcvioubst.html",
+      "quote": "Position the watch so its 12 o'clock side is facing the window."
+     }
+    },
+    {
+     "text": "With no signal, the watch keeps its own time. Casio gives its average accuracy then as within 15 seconds per month.",
+     "source": {
+      "name": "Casio manual, module 3495: Signal Reception Precautions",
+      "url": "https://support.casio.com/global/en/wat/manual/3495_en/UQIDSYgihqqoas.html",
+      "quote": "average timekeeping accuracy is within ±15 seconds per month"
+     }
+    }
+   ],
+   "myth": {
+    "claim": "A radio-controlled watch has an atomic clock inside.",
+    "record": "It is a quartz watch that is set by radio. The atomic clock is far away, linked to the transmitter.",
+    "source": {
+     "name": "Wikipedia: Radio clock",
+     "url": "https://en.wikipedia.org/wiki/Radio_clock",
+     "quote": "colloquially (and incorrectly) referred to as an \"atomic clock\""
+    }
+   },
+   "think": "Your watch trusts a distant station. Whose clock do you trust, and how would you know if it were wrong?"
+  },
+  {
+   "id": "whose-noon",
+   "chapter": "Where time comes from",
+   "question": "Whose noon is it?",
+   "watch": "rolex-1675",
+   "answer": "It depends where you stand. Towns once kept time by their own Sun, and railways later grouped places into shared zones. The GMT-Master shows two zones: ordinary hands for one, and an extra 24-hour hand, read against the turning bezel (outer ring), for another.",
+   "look": [
+    "The extra hand goes round the dial once in 24 hours, half the speed of the hour hand.",
+    "The bezel, the ring around the glass, carries 24-hour numbers and turns. Turning it changes which zone the extra hand reads.",
+    "On a red-and-blue bezel, red marks the day hours and blue the night hours."
+   ],
+   "facts": [
+    {
+     "text": "Until 1883, each United States railroad chose its own time. On November 18, 1883, railroads in the United States and Canada reset their clocks to a shared zone system.",
+     "source": {
+      "name": "Wikipedia: Standard time",
+      "url": "https://en.wikipedia.org/wiki/Standard_time",
+      "quote": "Until 1883, each United States railroad chose its own time standards."
+     }
+    },
+    {
+     "text": "Today zones are counted from UTC, the world's reference time, close to Greenwich time. Most differ by whole hours. A few, such as India and Nepal, differ by an extra 30 or 45 minutes.",
+     "source": {
+      "name": "Wikipedia: Time zone",
+      "url": "https://en.wikipedia.org/wiki/Time_zone",
+      "quote": "a few zones are offset by an additional 30 or 45 minutes"
+     }
+    },
+    {
+     "text": "Rolex designed the first GMT-Master with the airline Pan Am for pilots and navigators. It had a 24-hour hand and a turning bezel, red for day and blue for night.",
+     "source": {
+      "name": "Wikipedia: Rolex GMT Master II",
+      "url": "https://en.wikipedia.org/wiki/Rolex_GMT_Master_II",
+      "quote": "color-coded for day (red) and night (blue)"
+     }
+    },
+    {
+     "text": "Pilots could set the extra hand to Greenwich Mean Time (GMT), the time at Greenwich in London, and turn the bezel to suit.",
+     "source": {
+      "name": "Sotheby's: History of the Rolex GMT",
+      "url": "https://www.sothebys.com/en/articles/g-o-a-t-the-rolex-gmt-master",
+      "quote": "pilots could set the fourth hand to Greenwich Mean Time"
+     }
+    },
+    {
+     "text": "On the 1675, the hour hand and 24-hour hand are linked. Separately adjustable hands came with the GMT-Master II in 1982.",
+     "source": {
+      "name": "Wikipedia: Rolex GMT Master II",
+      "url": "https://en.wikipedia.org/wiki/Rolex_GMT_Master_II",
+      "quote": "caliber 3085 that decouples the 12-hour and 24-hour hands"
+     }
+    }
+   ],
+   "myth": {
+    "claim": "A conference in 1884 divided the world into today's time zones.",
+    "record": "The Washington conference recommended Greenwich as the zero line of longitude and a universal day, without replacing local or standard time.",
+    "source": {
+     "name": "Wikipedia: International Meridian Conference",
+     "url": "https://en.wikipedia.org/wiki/International_Meridian_Conference",
+     "quote": "shall not interfere with the use of local or standard time"
+    }
+   },
+   "think": "Clock noon and the Sun's highest point often differ. Which one would you call noon where you live?"
+  },
+  {
+   "id": "how-long-is-a-year",
+   "chapter": "Where time comes from",
+   "question": "How long is a year?",
+   "watch": "patek-philippe-3940g-025",
+   "answer": "About 365.2422 days from one round of seasons to the next. Calendars need whole days, so they add leap days, with exceptions. This Patek's perpetual calendar tracks month lengths and four-year leap cycles mechanically, but it must be corrected by hand in 2100.",
+   "look": [
+    "At 3 o'clock: the month and the leap-year indicator, which shows where you are in the four-year cycle.",
+    "At 6 o'clock: the date, together with the moon phase, the shape of the Moon.",
+    "At 9 o'clock: the day of the week and a 24-hour indicator."
+   ],
+   "facts": [
+    {
+     "text": "The cycle of the seasons, called the tropical year, is about 365.2422 days. A calendar of only 365 days would drift by about 24 days in a century.",
+     "source": {
+      "name": "US Naval Observatory: Leap Years",
+      "url": "https://aa.usno.navy.mil/faq/leap_years",
+      "quote": "technically known as the tropical year, is approximately 365.2422 days"
+     }
+    },
+    {
+     "text": "The Gregorian calendar, our civil calendar, adds a leap day every fourth year. Century years get one only if they divide by 400: 2000 did, 2100 will not.",
+     "source": {
+      "name": "US Naval Observatory: Leap Years",
+      "url": "https://aa.usno.navy.mil/faq/leap_years",
+      "quote": "the years 1700, 1800, 1900 and 2100 are not leap years"
+     }
+    },
+    {
+     "text": "The Gregorian reform of 1582 also removed ten days to bring the calendar back in step. Thursday, October 4 was followed by Friday, October 15.",
+     "source": {
+      "name": "Wikipedia: Gregorian calendar",
+      "url": "https://en.wikipedia.org/wiki/Gregorian_calendar",
+      "quote": "Thursday 4 October 1582 was followed by Friday 15 October 1582."
+     }
+    },
+    {
+     "text": "On the 3940, the small dial at 3 o'clock shows month and leap year, the one at 6 shows date and moon phase, and the one at 9 shows weekday and 24 hours.",
+     "source": {
+      "name": "European Watch Co.: Patek Philippe 3940",
+      "url": "https://www.europeanwatch.com/blog/patek-philippe-3940-perpetual-calendar-review",
+      "quote": "At three o'clock, you have the month and leap year indicator."
+     }
+    },
+    {
+     "text": "Patek says its perpetual calendars must be adjusted by hand between February 28 and March 1, 2100. A rarer mechanism, the centennial calendar, handles that year.",
+     "source": {
+      "name": "Patek Philippe: Calendar watches",
+      "url": "https://patek.com/en/manufacture/quality-and-fine-workmanship/calendar-watches",
+      "quote": "the movement must be manually adjusted between February 28 and March 1st"
+     }
+    }
+   ],
+   "myth": {
+    "claim": "A perpetual calendar watch stays right forever without correction.",
+    "record": "A standard perpetual calendar cannot handle a century year that skips its leap day. The next one is 2100.",
+    "source": {
+     "name": "Patek Philippe: Calendar watches",
+     "url": "https://patek.com/en/manufacture/quality-and-fine-workmanship/calendar-watches",
+     "quote": "inability to handle centennials non-leap years"
+    }
+   },
+   "think": "Who might wear this watch in 2100, and how will they know it needs correcting?"
+  },
+  {
+   "id": "tick-or-flow",
+   "chapter": "Holding a second",
+   "question": "Does time tick, or does it flow?",
+   "watch": "grandseiko-sbga413-shunbun",
+   "answer": "A watch can show either. Quartz hands usually tick, and traditional mechanical hands move in small beats. This Grand Seiko's Spring Drive hand glides: a spring keeps a wheel turning, while a quartz signal tells a magnetic brake when to slow it.",
+   "look": [
+    "Watch the seconds hand for a while. It glides silently from mark to mark, without stopping on any of them.",
+    "Find the power reserve indicator. It shows how much running time is left in the wound spring.",
+    "The pink dial suggests cherry blossoms floating on a river, a spring scene. Shunbun is the Japanese name for the spring equinox."
+   ],
+   "facts": [
+    {
+     "text": "Spring Drive is powered by a mainspring, a coiled spring that stores energy. A quartz oscillator and an integrated circuit (a tiny chip) control its speed.",
+     "source": {
+      "name": "Grand Seiko: Spring Drive",
+      "url": "https://www.grand-seiko.com/au-en/about/movement/springdrive",
+      "quote": "Powered by a traditional mainspring yet controlled by a quartz oscillator"
+     }
+    },
+    {
+     "text": "The spring turns a train of gears ending in the glide wheel. This wheel spins eight times a second and makes the small electric current that powers the chip and crystal.",
+     "source": {
+      "name": "Grand Seiko: Spring Drive",
+      "url": "https://www.grand-seiko.com/au-en/about/movement/springdrive",
+      "quote": "makes eight full revolutions every second, generating a slight electric current"
+     }
+    },
+    {
+     "text": "The quartz oscillator gives a signal at 32,768 hertz (cycles per second). The chip compares the wheel with it and applies a magnetic brake when the wheel runs too fast.",
+     "source": {
+      "name": "Grand Seiko: Spring Drive",
+      "url": "https://www.grand-seiko.com/au-en/about/movement/springdrive",
+      "quote": "applies a magnetic brake when it detects that the glide wheel"
+     }
+    },
+    {
+     "text": "Grand Seiko says the seconds hand moves in a smooth, silent glide, unlike the ticking of quartz or the beat of traditional mechanical watches.",
+     "source": {
+      "name": "Grand Seiko: Spring Drive",
+      "url": "https://www.grand-seiko.com/au-en/about/movement/springdrive",
+      "quote": "moves in a uniquely smooth and silent glide motion"
+     }
+    },
+    {
+     "text": "The SBGA413 has Spring Drive caliber (movement) 9R65 and a power reserve indicator. Its pink dial is inspired by hana-ikada, cherry blossoms floating on a river around the spring equinox.",
+     "source": {
+      "name": "Grand Seiko: SBGA413",
+      "url": "https://www.grand-seiko.com/us-en/collections/sbga413g",
+      "quote": "dial inspired by Hana-Ikada, spring cherry blossoms floating on a river"
+     }
+    }
+   ],
+   "myth": {
+    "claim": "A fine mechanical watch has a seconds hand that sweeps with no steps at all.",
+    "record": "A traditional mechanical watch moves in beats, from a balance wheel swinging back and forth. Spring Drive replaces that wheel and its escapement, and its hand sweeps continuously.",
+    "source": {
+     "name": "Wikipedia: Spring Drive",
+     "url": "https://en.wikipedia.org/wiki/Spring_Drive",
+     "quote": "the beats per time motion resulting from the back-and-forth movement of traditional mechanical watches"
+    }
+   },
+   "think": "If a hand never stops between two seconds, which point on its path would you call now?"
+  },
+  {
+   "id": "cutting-a-second",
+   "chapter": "Holding a second",
+   "question": "How finely can you cut a second?",
+   "watch": "zenith-a386-revival",
+   "answer": "This Zenith's El Primero movement cuts a second into ten. Its balance wheel, the swinging part that sets the pace, makes 36,000 one-way swings an hour. The chronograph (stopwatch) can therefore time to a tenth of a second.",
+   "look": [
+    "Three small dials in silver, grey and blue. One shows running seconds; the other two count the stopwatch's minutes and hours.",
+    "The date window between 4 and 5 o'clock, instead of the more familiar spot at 3 o'clock.",
+    "The long central hand belongs to the stopwatch. Started, it moves in steps of a tenth of a second, too quick to count by eye."
+   ],
+   "facts": [
+    {
+     "text": "One vibration is a one-way swing of the balance wheel. At 36,000 an hour, that is ten each second, or 5 hertz (five complete back-and-forth cycles).",
+     "source": {
+      "name": "Wikipedia: Zenith (watchmaker)",
+      "url": "https://en.wikipedia.org/wiki/Zenith_(watchmaker)",
+      "quote": "a vibration is one half-oscillation of the balance wheel"
+     }
+    },
+    {
+     "text": "The El Primero's seconds hand makes ten small jumps every second, so the chronograph can measure a tenth of a second.",
+     "source": {
+      "name": "Monochrome Watches: Zenith El Primero history",
+      "url": "https://monochrome-watches.com/the-zenith-el-primero-revisiting-one-of-the-most-iconic-movements-ever/",
+      "quote": "the seconds hand of El Primero performs 10 jumps per second"
+     }
+    },
+    {
+     "text": "Zenith announced the El Primero on 10 January 1969. A rival group including Heuer and Breitling presented its Caliber 11 on 3 March, and Seiko's automatic chronograph followed in May.",
+     "source": {
+      "name": "WorldTempus: 30 facts about the El Primero",
+      "url": "https://en.worldtempus.com/article/watches/trends-and-style/zenith-30-facts-about-the-zenith-el-primero-chronograph-27196.html",
+      "quote": "announced as the world's first automatic chronograph in a press release"
+     }
+    },
+    {
+     "text": "Speed has a cost. With parts running this fast, the lubricant can dry up sooner and the parts can wear more.",
+     "source": {
+      "name": "Quill & Pad: Zenith El Primero",
+      "url": "https://quillandpad.com/2018/09/26/exceptional-movements-in-history-zenith-el-primero/",
+      "quote": "the lubricant can dry up more quickly, and the parts themselves can suffer"
+     }
+    },
+    {
+     "text": "The A386 design has silver, grey and blue sub-dials: running seconds, a 30-minute counter and a 12-hour counter. Its date sits at 4:30. The revival case follows the original's 38 mm proportions.",
+     "source": {
+      "name": "Monochrome Watches: A386 Manufacture Edition",
+      "url": "https://monochrome-watches.com/zenith-chronomaster-revival-manufacture-edition-a386-review-price/",
+      "quote": "tri-colour layout of its dial, with silver, grey and blue sub-counters"
+     }
+    }
+   ],
+   "myth": {
+    "claim": "El Primero was the first automatic chronograph you could buy.",
+    "record": "Zenith was first to unveil one, in January 1969, but it was not first to reach the market. Announcing a watch and selling it are different events.",
+    "source": {
+     "name": "Monochrome Watches: Zenith El Primero history",
+     "url": "https://monochrome-watches.com/the-zenith-el-primero-revisiting-one-of-the-most-iconic-movements-ever/",
+     "quote": "El Primero was not the first to hit the market"
+    }
+   },
+   "think": "This watch can mark a tenth of a second. Can your thumb press the button that precisely?"
+  },
+  {
+   "id": "when-the-computer-is-off",
+   "chapter": "Holding a second",
+   "question": "What do you trust when the computer is off?",
+   "watch": "omega-105-012",
+   "answer": "Something simple that you can check. A hand-wound chronograph runs on its own spring. Apollo 11's Buzz Aldrin wore a 105.012 on the Moon. On Apollo 13, with the guidance computer off, Jack Swigert's Speedmaster is credited with timing a 14-second engine burn.",
+   "look": [
+    "The long central hand is the stopwatch hand. Ordinary running seconds are on one of the small dials.",
+    "Three small dials: running seconds, plus counters for the stopwatch's minutes and hours.",
+    "The fixed outer ring carries a tachymeter scale, which turns the time over a measured distance into speed."
+   ],
+   "facts": [
+    {
+     "text": "NASA issued Apollo astronauts a hand-wound Speedmaster Professional. It has a central stopwatch hand, small dials for running seconds, minutes and hours, and a fixed tachymeter (speed-reading) bezel.",
+     "source": {
+      "name": "Apollo Lunar Surface Journal: Omega Speedmaster watches",
+      "url": "https://apollojournals.org/alsj/omega.html",
+      "quote": "standard issue Omega Speedmaster Professional manual-wind wristwatch"
+     }
+    },
+    {
+     "text": "The reference NASA tested and qualified was the 105.003, not the 105.012. Omega later shipped the newer 105.012 to NASA for Apollo, and it was not tested again.",
+     "source": {
+      "name": "Fratello: Three Speedmaster references worn on the Moon",
+      "url": "https://www.fratellowatches.com/three-omega-speedmaster-references-that-were-worn-on-the-moon/",
+      "quote": "qualified for all crewed space missions is reference 105.003"
+     }
+    },
+    {
+     "text": "On Apollo 11, Buzz Aldrin wore his 105.012 on the Moon. Neil Armstrong left his inside the lunar module as a backup, because the module's electronic timer had malfunctioned.",
+     "source": {
+      "name": "Wikipedia: Omega Speedmaster",
+      "url": "https://en.wikipedia.org/wiki/Omega_Speedmaster",
+      "quote": "left his 105.012 Speedmaster inside the lunar module as a backup"
+     }
+    },
+    {
+     "text": "Apollo 13's crew corrected course with the lunar module's guidance computer powered down. Mission Control told them to shut the engine off by hand at 14 seconds.",
+     "source": {
+      "name": "Apollo Flight Journal: The manual course correction",
+      "url": "https://apollojournals.org/afj/ap13fj/19day5-themanualcoursecorrection.html",
+      "quote": "without the use of the guidance computer in the powered-down Lunar Module"
+     }
+    },
+    {
+     "text": "Command module pilot Jack Swigert's Speedmaster is reported to have timed that 14-second burn. The source does not give its reference number, so do not assume it was a 105.012.",
+     "source": {
+      "name": "Wikipedia: Omega Speedmaster",
+      "url": "https://en.wikipedia.org/wiki/Omega_Speedmaster",
+      "quote": "Speedmaster was used to time the critical 14-second burn"
+     }
+    }
+   ],
+   "myth": {
+    "claim": "With Apollo 13's computer off, a wristwatch was the only timer the crew had.",
+    "record": "The radio transcript shows the crew also setting the lunar module's event timer before this burn, and Fred Haise calling out the time remaining.",
+    "source": {
+     "name": "Apollo Flight Journal: The manual course correction",
+     "url": "https://apollojournals.org/afj/ap13fj/19day5-themanualcoursecorrection.html",
+     "quote": "you'd give us a hack so we could set our event timer"
+    }
+   },
+   "think": "If every screen around you went dark, what would you still trust, and how would you check it?"
+  },
+  {
+   "id": "gravity",
+   "chapter": "What tries to stop it",
+   "question": "Does a clock feel gravity?",
+   "watch": "journe-tourbillon-souverain",
+   "answer": "Yes. Gravity pulls on the balance wheel, the small swinging wheel that sets the pace, so a mechanical watch can run differently in different positions. The tourbillon on this F.P. Journe keeps turning that wheel to average out the differences. How much that helps on a moving wrist is debated.",
+   "look": [
+    "The opening at 9 o'clock shows the tourbillon, a turning cage that carries the balance wheel.",
+    "The small seconds dial at 6 o'clock on reference TN. Its hand jumps once a second instead of sweeping.",
+    "Hours and minutes have their own small dial at 3 o'clock, leaving room for the mechanism."
+   ],
+   "facts": [
+    {
+     "text": "Abraham-Louis Breguet patented the tourbillon in 1801. He described it as a way to reduce gravity's effect on the parts that regulate a watch.",
+     "source": {
+      "name": "Quill & Pad, Tourbillons: Pros and Cons",
+      "url": "https://quillandpad.com/2025/03/22/tourbillons-pros-and-cons-2/",
+      "quote": "mechanism capable of minimizing the effects of gravity on the regulating organ"
+     }
+    },
+    {
+     "text": "A pocket watch often stayed upright for hours. Any gain or loss caused by that position had time to add up. Watchmakers call this positional error.",
+     "source": {
+      "name": "Escapement, What Is a Tourbillon?",
+      "url": "https://escapement.watch/journal/what-is-a-tourbillon",
+      "quote": "the watch sat in them long enough for that error to accumulate"
+     }
+    },
+    {
+     "text": "A tourbillon mounts the balance wheel and escapement (the part that lets the gears move one tick at a time) in a rotating cage.",
+     "source": {
+      "name": "Wikipedia, Tourbillon",
+      "url": "https://en.wikipedia.org/wiki/Tourbillon",
+      "quote": "the escapement and balance wheel are mounted in a rotating cage"
+     }
+    },
+    {
+     "text": "On the Tourbillon Souverain reference TN, the tourbillon sits at 9 o'clock, hours and minutes at 3, and a jumping seconds hand at 6.",
+     "source": {
+      "name": "F.P. Journe, Tourbillon Souverain",
+      "url": "https://www.fpjourne.com/en/collection/souveraine-collection/tourbillon-souverain",
+      "quote": "framing the tourbillon opening at 9 o'clock, the hours and minutes sub-dial"
+     }
+    },
+    {
+     "text": "It also has a remontoir d'égalité: a small extra spring, rewound every second, that feeds the escapement steady energy as the mainspring runs down.",
+     "source": {
+      "name": "F.P. Journe, Tourbillon Souverain",
+      "url": "https://www.fpjourne.com/en/collection/souveraine-collection/tourbillon-souverain",
+      "quote": "Re-armed every second, it delivers constant energy to the escapement"
+     }
+    }
+   ],
+   "myth": {
+    "claim": "A tourbillon makes any wristwatch noticeably more accurate.",
+    "record": "This is disputed. One specialist guide says a daily-worn tourbillon rarely beats a good ordinary movement by much, because a moving wrist already changes the watch's position.",
+    "source": {
+     "name": "Escapement, What Is a Tourbillon?",
+     "url": "https://escapement.watch/journal/what-is-a-tourbillon",
+     "quote": "a tourbillon rarely delivers a meaningful accuracy advantage over a good conventional movement"
+    }
+   },
+   "think": "If your wrist already turns a watch all day, what else could make a tourbillon worth building?"
+  },
+  {
+   "id": "drop",
+   "chapter": "What tries to stop it",
+   "question": "What happens when you drop a clock?",
+   "watch": "casio-dw-5600",
+   "answer": "The case stops suddenly, and the shock travels inward to delicate parts. The G-Shock idea, carried into this DW-5600E, is to cushion the module (the block that keeps time) and hold it at only a few points, so less of the blow reaches it.",
+   "look": [
+    "The thick resin frame around the screen. It stands between the module and many knocks.",
+    "The four buttons are set low into the sides, so a fall is less likely to press them.",
+    "The resin strap. On the first G-Shock, the strap was also designed to protect the module in a fall."
+   ],
+   "facts": [
+    {
+     "text": "Casio engineer Kikuo Ibe's team aimed for 'triple 10': survive a 10-metre fall, resist 10 bar of water pressure, and run 10 years on a battery.",
+     "source": {
+      "name": "Wikipedia, G-Shock",
+      "url": "https://en.wikipedia.org/wiki/G-Shock",
+      "quote": "meaning it would have a battery life of 10 years"
+     }
+    },
+    {
+     "text": "Early armoured test watches disappointed. Watching children play with a rubber ball gave Ibe the idea of suspending the delicate parts inside a shock-absorbing space.",
+     "source": {
+      "name": "Nippon.com, Tough and Timeless",
+      "url": "https://www.nippon.com/en/japan-topics/g01192/",
+      "quote": "suspending them in something similar to a rubber ball that would absorb"
+     }
+    },
+    {
+     "text": "The first G-Shock, the 1983 DW-5000C, had a rubber bumper, a steel case and a foam cradle for its module. Its strap helped protect it too.",
+     "source": {
+      "name": "Wikipedia, G-Shock",
+      "url": "https://en.wikipedia.org/wiki/G-Shock",
+      "quote": "the quartz mechanism floats free in a urethane foam cradle"
+     }
+    },
+    {
+     "text": "The module was supported at only a set number of points. Nippon.com reports that this 'float' design is still the basic structure of G-Shocks.",
+     "source": {
+      "name": "Nippon.com, Tough and Timeless",
+      "url": "https://www.nippon.com/en/japan-topics/g01192/",
+      "quote": "This \"float\" construction remains the fundamental structure of G-Shock watches"
+     }
+    },
+    {
+     "text": "The DW-5600E-1V has four buttons, set into the case so that they are not pressed by accident when the watch is dropped.",
+     "source": {
+      "name": "Primer Peak, Casio DW5600E-1V review",
+      "url": "https://www.primerpeak.com/casio-dw5600e-1v-review-a-classic-g-shock-2024/",
+      "quote": "the four buttons on the DW5600E-1V are quite recessed"
+     }
+    }
+   ],
+   "myth": {
+    "claim": "The 5600 square is the first G-Shock, from 1983.",
+    "record": "The first G-Shock, in 1983, was the DW-5000C. The first 5600 version, the DW-5600C, came out in 1987.",
+    "source": {
+     "name": "Fratello, Evolution of the Casio G-Shock Origin",
+     "url": "https://www.fratellowatches.com/evolution-of-the-casio-g-shock-watches/",
+     "quote": "we start with the DW-5600C that came out in 1987"
+    }
+   },
+   "think": "When you protect something fragile, is it better to make the shell harder or to let the inside move?"
+  },
+  {
+   "id": "time-left",
+   "chapter": "What tries to stop it",
+   "question": "How much time do you have left?",
+   "watch": "rolex-5513",
+   "answer": "The watch cannot tell you. On this Submariner 5513, you set the bezel's zero to the minute hand as a dive begins, then read the minutes gone. Your dive plan gives the limit. Take care: this old bezel turns both ways, so a knock can mislead.",
+   "look": [
+    "The dot at 12 on the bezel, the outer ring. It marks zero, ready to be set beside the minute hand.",
+    "The minute hand. During a dive, read where it points on the bezel to see how long you have been down.",
+    "The black bezel insert. An old original may have faded toward charcoal or grey."
+   ],
+   "facts": [
+    {
+     "text": "At the start of a dive, the diver lines up the bezel's zero with the minute hand. The bezel then shows how many minutes have passed.",
+     "source": {
+      "name": "Wikipedia, Diving watch",
+      "url": "https://en.wikipedia.org/wiki/Diving_watch",
+      "quote": "the diver aligns the zero on the bezel with the minute"
+     }
+    },
+    {
+     "text": "The no-decompression limit is how long a diver may stay at a given depth and still come up without required pauses to release absorbed gas.",
+     "source": {
+      "name": "Wikipedia, Decompression practice",
+      "url": "https://en.wikipedia.org/wiki/Decompression_practice",
+      "quote": "the time interval that a diver may theoretically spend at a given depth"
+     }
+    },
+    {
+     "text": "Air is a separate limit. A diver uses it faster or slower depending on depth and conditions, so the cylinder must be checked. The bezel measures neither.",
+     "source": {
+      "name": "Wikipedia, Scuba gas planning",
+      "url": "https://en.wikipedia.org/wiki/Scuba_gas_planning",
+      "quote": "variation in consumption due to depth variation"
+     }
+    },
+    {
+     "text": "The 5513 bezel turns in both directions and does not click. Friction holds it. It has a black aluminium insert with a luminous dot at 12.",
+     "source": {
+      "name": "WatchGuys, Rolex Submariner 5513 guide",
+      "url": "https://www.watchguys.com/pages/rolex-submariner-5513-review",
+      "quote": "The bezel is a bidirectional friction ring with a black aluminum insert"
+     }
+    },
+    {
+     "text": "A one-way dive bezel turns only anti-clockwise. If knocked, it can only make the dive look longer, which pushes the diver to surface early rather than late.",
+     "source": {
+      "name": "Wikipedia, Diving watch",
+      "url": "https://en.wikipedia.org/wiki/Diving_watch",
+      "quote": "so it can only be turned anti-clockwise to \"increase\" the apparent elapsed time"
+     }
+    }
+   ],
+   "myth": {
+    "claim": "A Rolex Submariner bezel only ever turns one way.",
+    "record": "Not on the 5513, whose friction bezel turns both ways. Its successor, the 14060, has a one-way bezel that clicks.",
+    "source": {
+     "name": "WatchGuys, Rolex Submariner 5513 guide",
+     "url": "https://www.watchguys.com/pages/rolex-submariner-5513-review",
+     "quote": "The 14060 brings sapphire, a unidirectional click bezel"
+    }
+   },
+   "think": "A watch can count the minutes gone. What would it need to know to count the minutes left?"
+  },
+  {
+   "id": "to-the-wrist",
+   "chapter": "Why wear it",
+   "question": "Why did time move to the wrist?",
+   "watch": "cartier-santos-wssa0018",
+   "answer": "Reading a pocket watch takes a free hand. Women already wore watches on the wrist, and some army officers strapped them there. In 1904 Cartier designed one for the aviator Alberto Santos-Dumont to use in flight. The First World War then made wristwatches ordinary for men.",
+   "look": [
+    "Find the screws left on show around the glass, and the horns (the arms that hold the strap) curving smoothly out of the case.",
+    "Read the time from two sword-shaped steel hands over a silvered dial.",
+    "On the side, the crown (the winding knob) has seven sides and holds a cut synthetic spinel, a lab-made gemstone."
+   ],
+   "facts": [
+    {
+     "text": "British army officers began using wristwatches in colonial campaigns in the 1880s. A pocket watch was awkward in the heat of battle or on horseback.",
+     "source": {
+      "name": "Wikipedia: History of watches",
+      "url": "https://en.wikipedia.org/wiki/History_of_watches",
+      "quote": "officers in the british army began using wristwatches during colonial military campaigns"
+     }
+    },
+    {
+     "text": "In 1904 Santos-Dumont complained to his friend Louis Cartier that pocket watches were unreliable and impractical in flight. Cartier designed a flat wristwatch with a square bezel, the rim around the glass.",
+     "source": {
+      "name": "Wikipedia: Cartier Santos",
+      "url": "https://en.wikipedia.org/wiki/Cartier_Santos",
+      "quote": "cartier designed a flat wristwatch with a distinctive square bezel"
+     }
+    },
+    {
+     "text": "The First World War changed what people thought of men wearing wristwatches. The British War Department began issuing them to soldiers and other combatants from 1917.",
+     "source": {
+      "name": "Wikipedia: History of watches",
+      "url": "https://en.wikipedia.org/wiki/History_of_watches",
+      "quote": "the british war department began issuing wristwatches to combatants from 1917"
+     }
+    },
+    {
+     "text": "Cartier ties today's model to the 1904 story. It points to the smooth curve of the horns and the screws left on show.",
+     "source": {
+      "name": "Cartier: Santos de Cartier WSSA0018",
+      "url": "https://www.cartier.com/en-us/watches/collections/santos-de-cartier/santos-de-cartier-watch-CRWSSA0018.html",
+      "quote": "the seamless curve of the horns, and the exposed screws"
+     }
+    },
+    {
+     "text": "Cartier lists a seven-sided crown with a synthetic spinel, a silvered dial and sword-shaped steel hands for this large steel model.",
+     "source": {
+      "name": "Cartier: Santos de Cartier WSSA0018",
+      "url": "https://www.cartier.com/en-us/watches/collections/santos-de-cartier/santos-de-cartier-watch-CRWSSA0018.html",
+      "quote": "faceted synthetic spinel silvered opaline dial steel sword-shaped hands"
+     }
+    }
+   ],
+   "myth": {
+    "claim": "The Santos was the first wristwatch.",
+    "record": "Wristwatches came earlier. The oldest one that survives was made in 1806 and given to Joséphine de Beauharnais. Cartier's own page calls the Santos one of the first.",
+    "source": {
+     "name": "Wikipedia: Watch",
+     "url": "https://en.wikipedia.org/wiki/Watch",
+     "quote": "is one made in 1806, and given to joséphine de beauharnais"
+    }
+   },
+   "think": "What do you now expect to do with your hands free, and what made you expect it?"
+  },
+  {
+   "id": "turn-its-back",
+   "chapter": "Why wear it",
+   "question": "Can a watch turn its back on you?",
+   "watch": "jlc-reverso-classic-q3858520",
+   "answer": "This one can. The Reverso's case slides in its frame and flips over, putting plain metal outward and the glass against the wrist. The idea, patented in 1931, was to protect the glass during polo, a mallet game played on horseback.",
+   "look": [
+    "Find the gadroons, the raised parallel lines above and below the dial.",
+    "The silvered dial has guilloché, a fine engraved pattern, and Arabic numerals (the everyday 1, 2, 3).",
+    "A small separate dial counts the seconds. Watchmakers call this small seconds."
+   ],
+   "facts": [
+    {
+     "text": "In 1930 César de Trey was challenged to protect the glass of watches during polo matches. His answer was a case that could be flipped over.",
+     "source": {
+      "name": "Jaeger-LeCoultre: Reverso Classic",
+      "url": "https://www.jaeger-lecoultre.com/us-en/watches/reverso/reverso-classic/reverso-classic-monoface-small-seconds-q3858524",
+      "quote": "de trey's idea was inspired; a case that could be flipped over"
+     }
+    },
+    {
+     "text": "On 4 March 1931 the Paris patent office received an application for a watch able to slide in its support and turn completely over. The design was René-Alfred Chauvot's.",
+     "source": {
+      "name": "Jaeger-LeCoultre: Reverso history",
+      "url": "https://www.jaeger-lecoultre.com/us-en/jaeger-lecoultre-reverso-history",
+      "quote": "capable of sliding in its support and being completely turned over"
+     }
+    },
+    {
+     "text": "The blank metal back was there to protect the dial and glass. It also made a good place for monograms, emblems and messages, engraved or enamelled (coloured glass fused onto metal).",
+     "source": {
+      "name": "Jaeger-LeCoultre: Reverso history",
+      "url": "https://www.jaeger-lecoultre.com/us-en/jaeger-lecoultre-reverso-history",
+      "quote": "its blank metal flip side, originally designed as a purely functional solution"
+     }
+    },
+    {
+     "text": "The name comes from Latin for \"I turn around\".",
+     "source": {
+      "name": "Wikipedia: Jaeger-LeCoultre",
+      "url": "https://en.wikipedia.org/wiki/Jaeger-LeCoultre",
+      "quote": "name inspired by the latin \"i turn around\""
+     }
+    },
+    {
+     "text": "Reference Q3858520, the Reverso Classic Large Small Seconds, has Art Deco gadroons and a silvered guilloché dial with Arabic numerals. It is wound by hand.",
+     "source": {
+      "name": "European Watch Company: Q3858520",
+      "url": "https://www.europeanwatch.com/watch/jaeger-lecoultre-q3858520-q3858520-reverso-classic-large-small-se-67240",
+      "quote": "art deco gadroons and a refined silvered guilloche dial"
+     }
+    }
+   ],
+   "myth": {
+    "claim": "The Reverso has been a steady seller ever since 1931.",
+    "record": "It fell out of fashion by the early 1950s, when round watches were in vogue. In 1972 Giorgio Corvo, the Italian distributor, bought the last 200 cases and helped bring it back.",
+    "source": {
+     "name": "SJX Watches: history of the Reverso",
+     "url": "https://watchesbysjx.com/2021/12/history-jaeger-lecoultre-reverso.html",
+     "quote": "by the early 1950s, the reverso has fallen out of fashion"
+    }
+   },
+   "think": "If your watch had a hidden side, what would you put there for only you to see?"
+  },
+  {
+   "id": "after-losing",
+   "chapter": "Why wear it",
+   "question": "What is a mechanical watch for, now that quartz keeps better time?",
+   "watch": "ap-5402st",
+   "answer": "Quartz watches, first sold in December 1969, keep better time. A mechanical watch can still offer design and skilled work. The Royal Oak, sketched in 1970 and shown in 1972, put both into steel and asked a gold-watch price for it.",
+   "look": [
+    "Count the eight six-sided screws set into the eight-sided bezel, the rim around the glass.",
+    "Look closely at the dial: its texture is made of many tiny flattened pyramids, a pattern called tapisserie.",
+    "Follow the bracelet, shaped in flat angled faces (facets) like those on a cut stone."
+   ],
+   "facts": [
+    {
+     "text": "Seiko's Astron, the first quartz watch in production, went on sale on 25 December 1969. It was then the most accurate wristwatch in the world.",
+     "source": {
+      "name": "Wikipedia: History of watches",
+      "url": "https://en.wikipedia.org/wiki/History_of_watches",
+      "quote": "on 25 december 1969, which was the world's most accurate wristwatch"
+     }
+    },
+    {
+     "text": "Audemars Piguet's history records that Gérald Genta drew the first Royal Oak sketch overnight in April 1970, after the firm asked for a new kind of steel sports watch.",
+     "source": {
+      "name": "AP Chronicles: Royal Oak, birth of an icon",
+      "url": "https://apchronicles.audemarspiguet.com/en/article/birth-of-an-icon",
+      "quote": "designer gérald genta during the night of 10-11 april 1970"
+     }
+    },
+    {
+     "text": "The Royal Oak was shown at the Basel watch fair in 1972, priced at 3,300 Swiss francs. An ultra-thin yellow gold Audemars Piguet, model 5043, cost 2,990.",
+     "source": {
+      "name": "AP Chronicles: Royal Oak, birth of an icon",
+      "url": "https://apchronicles.audemarspiguet.com/en/article/birth-of-an-icon",
+      "quote": "ultra-thin calibre 2003 was listed at chf 2,990"
+     }
+    },
+    {
+     "text": "Quartz had not yet taken over in 1972. By 1978 quartz watches had overtaken mechanical ones in popularity, and the Swiss industry was in crisis.",
+     "source": {
+      "name": "Wikipedia: Quartz crisis",
+      "url": "https://en.wikipedia.org/wiki/Quartz_crisis",
+      "quote": "by 1978, quartz watches overtook mechanical watches in popularity"
+     }
+    },
+    {
+     "text": "The design joins an eight-sided case, eight visible screws, a visible water seal, a dial of thousands of flattened pyramids and a faceted bracelet.",
+     "source": {
+      "name": "AP Chronicles: Royal Oak, birth of an icon",
+      "url": "https://apchronicles.audemarspiguet.com/en/article/birth-of-an-icon",
+      "quote": "a dial punctuated by thousands of flattened pyramids, a bracelet evoking"
+     }
+    }
+   ],
+   "myth": {
+    "claim": "Audemars Piguet was already sinking under quartz when it ordered the Royal Oak.",
+    "record": "The firm's history says distributors asked for a sporty, elegant steel watch. It also says the director, Georges Golay, could have argued that the company was doing better than ever.",
+    "source": {
+     "name": "AP Chronicles: Royal Oak, birth of an icon",
+     "url": "https://apchronicles.audemarspiguet.com/en/article/birth-of-an-icon",
+     "quote": "could have argued that audemars piguet was doing better than ever"
+    }
+   },
+   "think": "Your phone tells the time well. What would you still ask a watch to do for you?"
+  }
+ ]
+}

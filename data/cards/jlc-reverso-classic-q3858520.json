@@ -4,7 +4,7 @@
   "identity": {
     "brand": "Jaeger-LeCoultre",
     "reference": "Q3858520",
-    "name": "Reverso Classic Medium Small Seconds",
+    "name": "Reverso Classic Large Small Seconds",
     "nickname": null,
     "collection": "Reverso",
     "tier": "haute",
@@ -18,8 +18,8 @@
       "type": "manual"
     },
     "case": {
-      "diameter_mm": 45.5,
-      "material": "stainless steel",
+      "diameter_mm": null,
+      "material": "stainless steel, rectangular 45.6 x 27.4 mm",
       "bezel": "no bezel — polished flanks on a rectangular reversible case"
     },
     "one_liner": "The rectangular reversible dress watch designed for 1930s polo players, still built around a hand-wound small-seconds movement."
@@ -46,12 +46,12 @@
     {
       "date": "1931-03-04",
       "person_or_event": "Reverso patent",
-      "description": "César de Trey commissions a watch that could survive polo matches; engineer Alfred Chauvot designs the sliding case. The Reverso is patented in 1931 and becomes one of the most recognizable case shapes in horology, redesigned in 2024 for the line's 90th anniversary.",
+      "description": "César de Trey commissions a watch that could survive polo matches; engineer Alfred Chauvot designs the sliding case. The Reverso is patented in 1931 and becomes one of the most recognizable case shapes in horology.",
       "source_url": "https://www.jaeger-lecoultre.com/us-en/watches/reverso"
     }
   ],
   "narrative": {
-    "story": "The Reverso was created in 1931 after polo players in India asked Paris watch dealer César de Trey for a wristwatch that could survive the sport. De Trey brought the problem to Jacques-David LeCoultre, whose engineer René-Alfred Chauvot patented a case that slides and flips within a metal carrier, turning the crystal to face the wrist during play. The reversible case outlived its original purpose and became one of the defining Art Deco watch shapes of the twentieth century; Jaeger-LeCoultre has kept some version of the Reverso in the catalog almost continuously since.",
+    "story": "The Reverso was created in 1931 after polo players in India asked the Swiss businessman César de Trey for a wristwatch that could survive the sport. De Trey brought the problem to Jacques-David LeCoultre, whose engineer René-Alfred Chauvot patented a case that slides and flips within a metal carrier, turning the crystal to face the wrist during play. The reversible case outlived its original purpose and became one of the defining Art Deco watch shapes of the twentieth century. The model later left the catalogue for decades and came back in the 1970s.",
     "collector_notes": "The flat caseback is a common surface for engraving, which most collectors treat as a value reducer unless the engraving has personal or historical significance. JLC has changed the Reverso Classic line's case proportions and calibers across several relaunches, so confirm which generation and movement a given piece carries rather than assuming continuity across years.",
     "starter_alternative": null
   },
@@ -59,7 +59,8 @@
     "curated_by": "agent-cjzi",
     "curated_date": "2026-07-31",
     "sources": [
-      "https://en.wikipedia.org/wiki/Reverso_(watch)"
+      "https://en.wikipedia.org/wiki/Reverso_(watch)",
+      "https://watchesbysjx.com/2021/12/history-jaeger-lecoultre-reverso.html"
     ]
   }
 }

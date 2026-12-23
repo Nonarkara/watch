@@ -207,7 +207,7 @@
     "credit": "Tiberido",
     "license": "CC BY-SA 4.0",
     "source_url": "https://commons.wikimedia.org/wiki/File:Jaeger-LeCoultre-Reverso.jpg",
-    "caption": "Wikimedia Commons — closest verified CC-licensed photo for the Jaeger-LeCoultre Reverso Classic Medium Small Seconds. Title: File:Jaeger-LeCoultre-Reverso.jpg."
+    "caption": "Wikimedia Commons — closest verified CC-licensed photo for the Jaeger-LeCoultre Reverso Classic Large Small Seconds. Title: File:Jaeger-LeCoultre-Reverso.jpg."
   },
   "jlc-reverso-tribute-duoface": {
     "file": "https://upload.wikimedia.org/wikipedia/commons/7/70/Jaeger-LeCoultre-Reverso.jpg",
@@ -294,8 +294,8 @@
     "caption": "Speedmaster Professional Moonwatch photographed in 2005, before the calibre 3861 update — same case, bezel and dial layout, earlier movement."
   },
   "patek-3700-1a": {
-    "file": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Patek-Philippe-Nautilus-3700-1A.jpg",
-    "credit": "Wikimedia Commons / Mechanicalnerd",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Patek-Philippe-Nautilus-3700-1A.jpg",
+    "credit": "Patek Philippe SA",
     "license": "CC BY-SA 4.0",
     "source_url": "https://commons.wikimedia.org/wiki/File:Patek-Philippe-Nautilus-3700-1A.jpg",
     "caption": "Jumbo Nautilus ref. 3700/1A — the original 1976 Genta porthole, not the 5711. The 3700 is what the 5711 inherited the silhouette from."
@@ -557,11 +557,12 @@
     "caption": "Rolex GMT-Master II ref. 16710. The Commons file identifies the photographed reference; this photograph is not a screen still."
   },
   "rolex-1675": {
-    "file": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Rolex_GMT_Master_II_-_16710_in_it_sitting_on_top_of_the_box.jpg",
-    "credit": "OpaleHorse",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/5/54/30-Rolex-GMT-Master-Pepsi-mostra-store-aix-1675.jpg",
+    "credit": "Thierry Mostra-store",
     "license": "CC BY-SA 4.0",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Rolex_GMT_Master_II_-_16710_in_it_sitting_on_top_of_the_box.jpg",
-    "caption": "Rolex GMT-Master II ref. 16710 — the immediate successor of the 1675. The 1675 ran 1959–1980 in steel with Pepsi bezel; the 16710 (1989–2007) is the closest licensed photograph on Commons."
+    "source_url": "https://commons.wikimedia.org/wiki/File:30-Rolex-GMT-Master-Pepsi-mostra-store-aix-1675.jpg",
+    "caption": "A Rolex GMT-Master ref. 1675 with the red-and-blue bezel.",
+    "match": "exact_reference"
   },
   "rolex-1680-red": {
     "file": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Il_primo_Rolex_Submariner_del_1953.jpg",
@@ -851,11 +852,12 @@
     "caption": "Wikimedia Commons — closest verified CC-licensed photo for the Casio Casio Royale. Title: File:Counterfeit Casio F-91W digital watch.jpg."
   },
   "casio-dw-5600": {
-    "file": "https://upload.wikimedia.org/wikipedia/commons/6/64/CASIO_G-Shock_GW-M5610U.jpg",
-    "credit": "Md. Rifat Hasan Jihan",
-    "license": "CC BY-SA 4.0",
-    "source_url": "https://commons.wikimedia.org/wiki/File:CASIO_G-Shock_GW-M5610U.jpg",
-    "caption": "Wikimedia Commons — closest verified CC-licensed photo for the Casio G-Shock DW-5600. Title: File:CASIO G-Shock GW-M5610U.jpg."
+    "file": "https://upload.wikimedia.org/wikipedia/commons/3/3f/DW5600UEI_03.jpg",
+    "credit": "עמית לונן",
+    "license": "CC0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:DW5600UEI_03.jpg",
+    "caption": "A DW-5600UE, the current LED version of this square. Not the 5600E itself.",
+    "match": "reference_family"
   },
   "casio-ef-527d": {
     "file": "https://upload.wikimedia.org/wikipedia/commons/7/76/Casio_Edifice_chronograph_watch_blue.jpg",
@@ -908,7 +910,7 @@
   },
   "chopard-alpine-eagle-298600": {
     "file": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Chopard_Alpine_Eagle.jpg",
-    "credit": "ChopardFan",
+    "credit": "Clyde94",
     "license": "CC BY-SA 4.0",
     "source_url": "https://commons.wikimedia.org/wiki/File:Chopard_Alpine_Eagle.jpg",
     "caption": "Chopard Alpine Eagle (298600-3001). Chopard Alpine Eagle. Verified CC-licensed photograph representing Chopard Lucent Steel and sports luxury finishing."
@@ -1409,5 +1411,13 @@
     "license": "Public domain",
     "source_url": "https://commons.wikimedia.org/wiki/File:The_balloon_Zenith_piloted_by_Gaston_and_Albert_Tissandier.jpg",
     "caption": "Wikimedia Commons — closest verified CC-licensed photo for the Zenith Pilot Type 20. Title: File:The balloon Zenith piloted by Gaston and Albert Tissandier.jpg."
+  },
+  "patek-philippe-3940g-025": {
+    "file": "https://upload.wikimedia.org/wikipedia/commons/6/65/La_3940_%C3%A8_stata_la_prima_referenza_di_Patek_Philippe_ad_introdurre_su_un_calendario_perpetuo_la_visualizzazione_con_tre_subdials.jpg",
+    "credit": "EMore98",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:La_3940_%C3%A8_stata_la_prima_referenza_di_Patek_Philippe_ad_introdurre_su_un_calendario_perpetuo_la_visualizzazione_con_tre_subdials.jpg",
+    "caption": "A Patek Philippe 3940 in yellow gold. This dossier is the white-gold 3940G.",
+    "match": "reference_family"
   }
 }

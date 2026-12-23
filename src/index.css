@@ -356,7 +356,7 @@ h1, h2, h3 { text-wrap: balance; font-weight: 600; letter-spacing: -0.02em; }
    (rectangles are never equal) and also the only way every label fits. */
 .nav {
   display: grid;
-  grid-template-columns: 1.15fr 0.75fr 1.2fr 0.9fr;
+  grid-template-columns: 0.7fr 1.2fr 0.95fr 1.2fr;
   gap: var(--mg-rule-fine);
   background: var(--ink);
   border-top: var(--mg-rule-fine) solid var(--ink);
@@ -2620,7 +2620,7 @@ main.shell:has(.err-boundary) + .ftr { background: var(--paper); }
 /* sub-tab nav */
 .wmp-tabs {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   border: 1px solid var(--ink);
   border-bottom: 0;
   background: var(--paper);
@@ -2672,9 +2672,8 @@ main.shell:has(.err-boundary) + .ftr { background: var(--paper); }
 }
 .wmp-tab.is-active .wmp-tab-sub { color: var(--bg); opacity: 0.65; }
 @media (max-width: 720px) {
-  .wmp-tabs { grid-template-columns: repeat(2, 1fr); }
-  .wmp-tab:nth-child(2) { border-right: 0; }
-  .wmp-tab:nth-child(1), .wmp-tab:nth-child(2) { border-bottom: 1px solid var(--ink); }
+  .wmp-tab { padding: 8px 6px; min-height: 44px; }
+  .wmp-tab-sub { display: none; }
 }
 
 /* panel */
@@ -3448,6 +3447,14 @@ main.shell:has(.err-boundary) + .ftr { background: var(--paper); }
 
 /* When the meta slot is empty, the copy can stretch to full width. */
 .hero-banner-grid > .hero-banner-copy:only-child { max-width: 920px; grid-column: 1 / -1; }
+/* Wide screens: headline left, standfirst and actions right, so the second half
+   of the band carries the text instead of standing empty. */
+@media (min-width: 960px) {
+  .hero-banner-grid > .hero-banner-copy:only-child { max-width: none; width: 100%; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: auto auto auto 1fr; column-gap: 24px; }
+  .hero-banner-copy:only-child > * { grid-column: 2; justify-self: start; }
+  .hero-banner-copy:only-child > .hero-banner-eyebrow { grid-column: 1 / -1; }
+  .hero-banner-copy:only-child > .hero-banner-title { grid-column: 1; grid-row: 2 / span 3; }
+}
 
 /* ── POM PAGE ──────────────────────────────────────────────────────────────
    Uncle Pom's collection: 14 watches with 4-axis scoring on a single

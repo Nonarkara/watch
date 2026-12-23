@@ -584,6 +584,29 @@ assert.ok(portraitOutput.cards.find(card => card.id === 'ap-15202st')?.media
   .some(media => media.url === images['ap-15202st'].file), 'keep the sourced 15202ST portrait');
 console.log('✓ rejected portrait assets stay out of the public dataset');
 
+// Lessons: twelve questions, each on a real dossier, every fact with a source
+// and a quote. (npm run lessons:verify checks the quotes against the pages.)
+const lessons = JSON.parse(readFileSync(new URL('../data/shared/lessons.json', import.meta.url), 'utf8')).lessons;
+assert.equal(lessons.length, 12, 'the course is twelve questions');
+assert.equal(new Set(lessons.map(l => l.id)).size, 12);
+assert.equal(new Set(lessons.map(l => l.watch)).size, 12, 'one watch per question');
+for (const l of lessons) {
+  assert.ok(portraitOutput.cards.some(card => card.id === l.watch), `${l.id}: no dossier ${l.watch}`);
+  assert.ok(l.question.endsWith('?') && l.answer && l.think && l.look.length >= 2 && l.facts.length >= 4, `${l.id}: incomplete`);
+  for (const item of [...l.facts, l.myth].filter(Boolean)) {
+    assert.match(item.source.url, /^https:\/\//, `${l.id}: source url`);
+    assert.ok(item.source.name && item.source.quote.length >= 12, `${l.id}: a fact needs a named source and a quote`);
+  }
+}
+console.log('✓ twelve lessons, every fact sourced');
+
+// A photo recorded as showing the wrong object must not come back.
+const rejections = JSON.parse(readFileSync(new URL('../data/shared/photo_rejections.json', import.meta.url), 'utf8'));
+const wrongPhotos = portraitOutput.cards.filter(card => card.media
+  .some(media => media.url === rejections[card.id]?.file)).map(card => card.id);
+assert.deepEqual(wrongPhotos, [], 'a photo of the wrong object must not publish');
+console.log(`✓ ${Object.keys(rejections).length} wrong or missing photographs stay off their dossiers`);
+
 // 15. Model-name channel guard — a published model name may not be a LINE.
 // The auction census matches a lot on brand + published model name when the
 // reference channel cannot, because the haute-horlogerie tier publishes names

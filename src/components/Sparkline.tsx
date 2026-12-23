@@ -52,7 +52,7 @@ export default function Sparkline({ msrp, sales }: { msrp: MsrpEntry[]; sales: S
           <ul>
             {retail.map(({ entry }, i) => <li key={i}><a className="src-a" href={entry.source_url} target="_blank" rel="noopener noreferrer">
               {entry.effective_year} · {usd(entry.price_usd)} <span aria-hidden="true">↗</span>
-            </a></li>)}
+            </a>{entry.source_gone && <span className="micro dim"> source page no longer loads</span>}</li>)}
           </ul>
         </details>
       )}

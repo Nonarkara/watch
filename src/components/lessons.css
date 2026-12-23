@@ -1,0 +1,57 @@
+/* Lessons: the ruled ledger. Three text sizes: display, body, micro. */
+
+.ls { border: 1px solid var(--ink); background: var(--paper); margin-bottom: var(--space-lg); scroll-margin-top: 80px; }
+.ls p, .ls li { font-size: var(--text-body); line-height: 1.55; max-width: 65ch; }
+.ls-kicker, .ls-q, .ls-answer { padding: 0 16px; }
+.ls-kicker { padding-top: 16px; }
+.ls p.ls-kicker { font-size: var(--text-micro); letter-spacing: 0.08em; color: var(--coral-text); }
+.ls-kicker a { color: inherit; }
+.ls-q { font-size: var(--text-display); line-height: 1.1; letter-spacing: -0.02em; margin: 8px 0 12px; }
+.ls-answer { padding-bottom: 16px; }
+.ls-cols { display: grid; border-top: 1px solid var(--ink); }
+.ls-cols > div { padding: 16px; }
+.ls-cols > div + div { border-top: 1px solid var(--ink); }
+.ls-h { display: block; font-size: var(--text-micro); letter-spacing: 0.12em; text-transform: uppercase; color: var(--dim); font-weight: 600; margin-bottom: 8px; }
+.ls-look { list-style: none; padding: 0; counter-reset: look; }
+.ls-look li { counter-increment: look; display: grid; grid-template-columns: 24px minmax(0, 1fr); gap: 8px; margin-bottom: 8px; }
+.ls-look li::before { content: counter(look); font-weight: 700; color: var(--coral-text); }
+.ls-facts { list-style: none; padding: 0; }
+.ls-facts li { padding-bottom: 12px; margin-bottom: 12px; border-bottom: 1px solid var(--rule); }
+.ls-facts li:last-child { border-bottom: 0; margin-bottom: 0; padding-bottom: 0; }
+.ls .ls-src { display: inline-block; font-size: var(--text-micro); color: var(--dim); text-decoration: underline; text-underline-offset: 2px; overflow-wrap: anywhere; }
+.ls-myth { border-top: 1px solid var(--rule); padding-top: 16px; margin-top: 16px; }
+.ls-myth p { margin-bottom: 12px; }
+.ls p.ls-think { border-top: 1px solid var(--ink); padding: 16px; max-width: none; }
+.ls-think .ls-h { color: var(--coral-text); }
+.ls-nav { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--ink); }
+.ls-nav a { display: flex; flex-direction: column; gap: 4px; min-height: 44px; padding: 12px 16px; font-size: var(--text-body); color: var(--fg); text-decoration: none; }
+.ls-nav a + a { border-left: 1px solid var(--ink); text-align: right; align-items: flex-end; }
+.ls-nav a .mono { font-size: var(--text-micro); color: var(--dim); }
+.ls-nav a:hover, .qx-cell:hover { background: var(--ink); color: var(--paper); }
+.ls-nav a:hover .mono, .qx-cell:hover span { color: var(--paper); }
+
+@media (min-width: 900px) {
+  .ls-cols { grid-template-columns: 1fr 1fr; }
+  .ls-cols > div + div { border-top: 0; border-left: 1px solid var(--ink); }
+}
+
+/* Question index: one row per chapter, three questions to a row. */
+.qx { border: 1px solid var(--ink); border-bottom: 0; background: var(--paper); }
+.qx .qx-row { margin: 0; }
+.qx-row { display: grid; border-bottom: 1px solid var(--ink); }
+.qx h2.qx-chapter { font-size: var(--text-micro); letter-spacing: 0.12em; text-transform: uppercase; padding: 12px 16px; margin: 0; }
+.qx-cell { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; min-height: 44px; padding: 12px 16px; border-top: 1px solid var(--rule); color: var(--fg); text-decoration: none; }
+.qx-text { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.qx-cell img { flex: none; width: 72px; height: 88px; object-fit: contain; }
+.qx-num { font-size: var(--text-micro); color: var(--coral-text); }
+.qx-q { font-size: var(--text-body); font-weight: 700; line-height: 1.35; }
+.qx-watch { font-size: var(--text-micro); color: var(--dim); }
+
+@media (min-width: 900px) {
+  .qx-row { grid-template-columns: 160px repeat(3, minmax(0, 1fr)); }
+  .qx-cell { border-top: 0; border-left: 1px solid var(--rule); }
+}
+
+.learn-head { margin-bottom: var(--space-lg); }
+.learn-head p { font-size: var(--text-body); max-width: 65ch; }
+.home-questions { margin-bottom: var(--space-lg); }

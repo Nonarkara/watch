@@ -18,14 +18,14 @@ import { SearchPalette } from './lib/SearchPalette.tsx'
 // items is the most that fits the masthead without scrolling on a 1280px
 // viewport. About, Data, and Uncle Pom live in the footer; nothing is hidden.
 const NAV = [
+  { to: '/learn', label: 'Learn' },
   { to: '/register', label: 'Objects' },
   { to: '/brands', label: 'Brands' },
   { to: '/marketplaces', label: 'Marketplaces' },
-  { to: '/screen', label: 'On Screen' },
-  { to: '/watchmaking', label: 'Watchmaking' },
   { to: '/bible', label: 'Bible' },
+  { to: '/watchmaking', label: 'Watchmaking' },
+  { to: '/screen', label: 'On Screen' },
   { to: '/economy', label: 'Economy' },
-  { to: '/labs', label: 'Labs' },
 ]
 
 const PAGE_TITLES: Record<string, string> = {
@@ -44,6 +44,7 @@ const PAGE_TITLES: Record<string, string> = {
   '/glossary': 'Glossary — Time Pop',
   '/watchmaking': 'Watchmaking — Time Pop',
   '/bible': 'The Bible — Time Pop',
+  '/learn': 'Twelve questions about time — Time Pop',
   '/about': 'About — Time Pop',
   '/discover': 'Discover a Watch — Time Pop',
   '/rehome': 'Rehome a Watch — Time Pop',

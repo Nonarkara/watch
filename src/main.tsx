@@ -34,6 +34,7 @@ const Data = lazy(() => import('./pages/Data.tsx'))
 const Glossary = lazy(() => import('./pages/Glossary.tsx'))
 const Watchmaking = lazy(() => import('./pages/Watchmaking.tsx'))
 const Bible = lazy(() => import('./pages/Bible.tsx'))
+const Learn = lazy(() => import('./pages/Learn.tsx'))
 const Pom = lazy(() => import('./pages/Pom.tsx'))
 const Saved = lazy(() => import('./pages/Saved.tsx'))
 const Labs = lazy(() => import('./pages/Labs.tsx'))
@@ -81,6 +82,7 @@ createRoot(document.getElementById('root')!).render(
           <Route path="data" element={<Suspense fallback={<RouteFallback />}><Data /></Suspense>} />
           <Route path="glossary" element={<Suspense fallback={<RouteFallback />}><Glossary /></Suspense>} />
           <Route path="watchmaking" element={<Suspense fallback={<RouteFallback />}><Watchmaking /></Suspense>} />
+          <Route path="learn" element={<Suspense fallback={<RouteFallback />}><Learn /></Suspense>} />
           <Route path="bible" element={<Suspense fallback={<RouteFallback />}><Bible /></Suspense>} />
           <Route path="pom" element={<Suspense fallback={<RouteFallback />}><Pom /></Suspense>} />
           <Route path="saved" element={<Suspense fallback={<RouteFallback />}><Saved /></Suspense>} />

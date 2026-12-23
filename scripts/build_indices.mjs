@@ -27,6 +27,10 @@ const shared = {
   images: existsSync(join(ROOT, "data/shared/images.json"))
     ? JSON.parse(readFileSync(join(ROOT, "data/shared/images.json"), "utf8"))
     : {},
+  photo_rejections: JSON.parse(readFileSync(join(ROOT, "data/shared/photo_rejections.json"), "utf8")),
+  // Records found to describe a watch no source supports. The files stay; they are not published.
+  withdrawn: JSON.parse(readFileSync(join(ROOT, "data/shared/withdrawn_cards.json"), "utf8")),
+  dead_links: new Set(JSON.parse(readFileSync(join(ROOT, "data/shared/dead_links.json"), "utf8")).urls),
   // Named third-party index figures and structural facts. Context layer only —
   // published verbatim with attribution, never fed to the estimator.
   market_context: JSON.parse(readFileSync(join(ROOT, "data/shared/market_context.json"), "utf8")),
@@ -47,7 +51,10 @@ function mediaFor(card) {
   // A curated, licence-verified photograph wins over a catalogue match: it is the
   // image we can actually attribute.
   const curated = shared.images[card.id];
-  if (curated?.file && !isExcludedPortrait(curated.file, curated.source_url)) {
+  // A photo found to show the wrong object stays on record with its reason,
+  // so a re-run of an image seeder cannot publish it again.
+  if (curated?.file && shared.photo_rejections[card.id]?.file !== curated.file
+    && !isExcludedPortrait(curated.file, curated.source_url)) {
     return [{
       type: "image", url: curated.file, source_url: curated.source_url,
       credit: curated.credit, license: curated.license ?? null,
@@ -75,8 +82,10 @@ function mediaFor(card) {
     }));
 }
 
+const markGone = (e) => (shared.dead_links.has(e.source_url) ? { ...e, source_gone: true } : e);
+
 const cardDir = join(ROOT, "data/cards");
-const files = readdirSync(cardDir).filter((f) => f.endsWith(".json")).sort();
+const files = readdirSync(cardDir).filter((f) => f.endsWith(".json") && !shared.withdrawn[f.slice(0, -5)]).sort();
 const identityFiles = new Map();
 for (const f of files) {
   const card = JSON.parse(readFileSync(join(cardDir, f), "utf8"));
@@ -131,13 +140,13 @@ for (const f of files) {
     identity: card.identity,
     brand_context: brandContext(card.identity.brand),
     media: mediaFor(card),
-    retail: card.retail,
+    retail: { ...card.retail, msrp_history: card.retail.msrp_history.map(markGone) },
     scarcity_public: {
       limited_edition: card.scarcity_inputs.limited_edition,
       discontinued: card.identity.produced.discontinued,
       waitlist_evidence_n: (card.scarcity_inputs.waitlist_evidence || []).filter(entry => Date.parse(entry.date) <= Date.parse(buildDate)).length,
     },
-    provenance_events: card.provenance_events,
+    provenance_events: card.provenance_events.map(markGone),
     screen_events: shared.screen_sightings.sightings.filter((event) =>
       event.match_level === "exact_reference" && event.matched_card_ids.includes(card.id)),
     narrative: card.narrative,
