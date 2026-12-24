@@ -3,15 +3,15 @@
   "id": "h-moser--cie-streamliner-centre-seconds",
   "identity": {
     "brand": "H. Moser & Cie",
-    "reference": "Streamliner Centre Seconds",
+    "reference": "6200-1207",
     "name": "Streamliner Centre Seconds Smoked Salmon",
     "nickname": null,
     "collection": "Streamliner",
     "tier": "haute",
     "produced": {
-      "start_year": 2020,
-      "end_year": null,
-      "discontinued": false
+      "start_year": 2023,
+      "end_year": 2024,
+      "discontinued": true
     },
     "movement": {
       "caliber": "HMC 200",
@@ -22,17 +22,25 @@
       "material": "stainless steel",
       "bezel": "integrated, polished"
     },
-    "one_liner": "The H. Moser Streamliner — 40mm steel integrated bracelet, smoked salmon dial, in-house automatic — the most-cited Asian-friendly independent haute piece of the early 2020s."
+    "one_liner": "The H. Moser Streamliner Centre Seconds Smoked Salmon: 40mm steel case, integrated steel bracelet, smoked salmon fumé dial and in-house automatic calibre HMC 200."
   },
   "retail": {
     "msrp_history": [
       {
-        "effective_year": 2020,
-        "price_usd": 35000,
-        "source_url": "https://www.h-moser.com/en/collection/streamliner"
+        "effective_year": 2023,
+        "price_usd": 21900,
+        "source_url": "https://ablogtowatch.com/moser-cie-unveils-the-streamliner-centre-seconds-smoked-salmon-watch"
       }
     ],
-    "current_msrp_usd": 35000
+    "current_msrp_usd": null,
+    "unsourced_prices": [
+      {
+        "effective_year": 2020,
+        "price_usd": 35000,
+        "source_url": "https://www.h-moser.com/en/collection/streamliner",
+        "reason": "cited page does not load"
+      }
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -50,22 +58,32 @@
   },
   "provenance_events": [
     {
-      "date": "2020-04-01",
+      "date": "2020-08-26",
       "person_or_event": "Streamliner Centre Seconds release",
-      "description": "H. Moser & Cie releases the Streamliner Centre Seconds — a 40mm steel integrated bracelet watch with the in-house HMC 200 automatic movement and a fumé smoked salmon dial.",
-      "source_url": "https://www.h-moser.com/en/collection/streamliner"
+      "description": "H. Moser & Cie introduced the Streamliner Centre Seconds in August 2020, a 40 mm steel watch with an integrated bracelet and a green fumé dial. It uses the automatic calibre HMC 200 with a three-day power reserve.",
+      "source_url": "https://watchesbysjx.com/2020/08/h-moser-streamliner-centre-second.html"
     }
   ],
   "narrative": {
-    "story": "The Streamliner is H. Moser's integrated-bracelet steel watch — the brand's answer to the Royal Oak and Nautilus, at a more accessible price. The HMC 200 is a 3-day automatic with a free-sprung balance, hand-finished to haute horlogerie standards.",
-    "collector_notes": "The Streamliner is one of the most-cited Asian haute pieces of the 2020s. The fumé dial is a Moser signature: each colour (Salmon, Cosmic Green, Purity) is a one-off recipe.",
+    "story": "The Smoked Salmon, reference 6200-1207, arrived in April 2023 as the second dial colour of the three-hand Streamliner Centre Seconds, after the Matrix Green of 2020. The 40mm cushion-shaped steel case has an integrated steel bracelet and is water resistant to 120 metres. The HMC 200 automatic has a 3-day power reserve.",
+    "collector_notes": "It was sold as a one-year special edition, not as a numbered limited edition.",
     "starter_alternative": null
   },
   "meta": {
     "curated_by": "agent-asia-coverage",
     "curated_date": "2026-08-02",
     "sources": [
-      "https://www.h-moser.com/en/collection/streamliner"
+      "https://monochrome-watches.com/h-moser-cie-streamliner-centre-seconds-smoked-salmon-hands-on-specs-price/",
+      "https://ablogtowatch.com/moser-cie-unveils-the-streamliner-centre-seconds-smoked-salmon-watch",
+      "https://watchesbysjx.com/2020/08/h-moser-streamliner-centre-second.html"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2020-04-01",
+      "person_or_event": "Streamliner Centre Seconds release",
+      "description": "H. Moser & Cie releases the Streamliner Centre Seconds — a 40mm steel integrated bracelet watch with the in-house HMC 200 automatic movement and a fumé smoked salmon dial.",
+      "source_url": "https://www.h-moser.com/en/collection/streamliner"
+    }
+  ]
 }

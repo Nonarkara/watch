@@ -25,14 +25,16 @@
     "one_liner": "The Certina DS Action Diver is the best value Swiss dive watch in 2026 — a Powermatic 80 movement, ceramic bezel, and 300m water resistance for $700."
   },
   "retail": {
-    "msrp_history": [
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 2020,
         "price_usd": 700,
-        "source_url": "https://www.certina.com/en-us/watches/ds-action.diver.38mm.c0328071105100.html"
+        "source_url": "https://www.certina.com/en-us/watches/ds-action.diver.38mm.c0328071105100.html",
+        "reason": "cited page does not load"
       }
-    ],
-    "current_msrp_usd": 700
+    ]
   },
   "market_evidence": {
     "comps": [],

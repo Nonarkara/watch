@@ -25,14 +25,16 @@
     "one_liner": "The Captain Cook 42 reissues the 1962 Rado dive watch — high-tech ceramic, 80h movement, and a bracelet that wears like a hot knife through rubber."
   },
   "retail": {
-    "msrp_history": [
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 2021,
         "price_usd": 2200,
-        "source_url": "https://www.rado.com/en_us/captain-cook-r32105313.html"
+        "source_url": "https://www.rado.com/en_us/captain-cook-r32105313.html",
+        "reason": "cited page does not load"
       }
-    ],
-    "current_msrp_usd": 2200
+    ]
   },
   "market_evidence": {
     "comps": [],

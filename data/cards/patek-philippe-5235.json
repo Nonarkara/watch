@@ -3,15 +3,15 @@
   "id": "patek-philippe-5235",
   "identity": {
     "brand": "Patek Philippe",
-    "reference": "5235",
+    "reference": "5235G",
     "name": "Annual Calendar Regulator",
     "nickname": null,
     "collection": "Complications",
     "tier": "trinity",
     "produced": {
       "start_year": 2011,
-      "end_year": null,
-      "discontinued": false
+      "end_year": 2019,
+      "discontinued": true
     },
     "movement": {
       "caliber": "31-260 REG QA",
@@ -19,20 +19,28 @@
     },
     "case": {
       "diameter_mm": 40.5,
-      "material": "rose gold",
+      "material": "18k white gold",
       "bezel": "fixed, polished"
     },
-    "one_liner": "The Patek regulator — the only regulator-style watch in Patek's modern catalogue, with a single hour hand, a separate minute hand, and a sub-seconds subdial. The quietest Patek complications piece."
+    "one_liner": "Patek Philippe's annual calendar with a regulator-style dial, introduced in white gold in 2011."
   },
   "retail": {
     "msrp_history": [
       {
-        "effective_year": 2011,
-        "price_usd": 51000,
-        "source_url": "https://www.patek.com/en/collection/complications/5235R-001"
+        "effective_year": 2012,
+        "price_usd": 54000,
+        "source_url": "https://www.ablogtowatch.com/patek-philippe-5235-annual-calendar-regulator-watch-hands-on/"
       }
     ],
-    "current_msrp_usd": 51000
+    "current_msrp_usd": null,
+    "unsourced_prices": [
+      {
+        "effective_year": 2011,
+        "price_usd": 51000,
+        "source_url": "https://www.patek.com/en/collection/complications/5235R-001",
+        "reason": "cited page does not load"
+      }
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -48,24 +56,28 @@
     "waitlist_evidence": [],
     "auction_appearances_5y": null
   },
-  "provenance_events": [
-    {
-      "date": "2011-01-01",
-      "person_or_event": "5235 release",
-      "description": "Patek Philippe releases the 5235 as the brand's only regulator-style watch — a single hour hand at 6, a central minute hand, an annual calendar with day/date/month in a sub-dial at 6.",
-      "source_url": "https://www.patek.com/en/collection/complications/5235R-001"
-    }
-  ],
+  "provenance_events": [],
   "narrative": {
-    "story": "The 5235 is Patek's only modern regulator — a layout where the hour is on a sub-dial and only the minute is on a central hand. Patek has long resisted the regulator style (which is associated with German watchmaking) but in 2011 they made one for the Asian market's preference for asymmetric dial layouts.",
-    "collector_notes": "The dial is a matte black or silver with applied baton indices. The regulator sub-dial is at 6 with three sub-dials (day, date, month) and a sub-seconds.",
+    "story": "The 5235G is an annual calendar with a regulator-style display: hour and seconds subdials, a sweep minute hand, and day, date and month in apertures. It was announced in mid 2011 with a new movement, but the watches only reached the market in meaningful numbers in 2014. In 2019 the white gold version gave way to the rose gold 5235/50R.",
+    "collector_notes": "The dial is vertically brushed in three tones: white on the outer minute track, dark grey in the centre and white on the recessed subdials.",
     "starter_alternative": null
   },
   "meta": {
     "curated_by": "agent-asia-coverage",
     "curated_date": "2026-08-02",
     "sources": [
-      "https://www.patek.com/en/collection/complications/5235R-001"
+      "https://watchesbysjx.com/2019/03/patek-philippe-annual-calendar-regulator-ref-5235-50r.html",
+      "https://www.patek.com/en/collection/complications/5235-50R-001",
+      "https://watchesbysjx.com/2018/04/why-the-ref-5235g-regulator-is-the-most-interesting-modern-patek-philippe.html",
+      "https://www.ablogtowatch.com/patek-philippe-5235-annual-calendar-regulator-watch-hands-on/"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2011-01-01",
+      "person_or_event": "5235 release",
+      "description": "Patek Philippe releases the 5235 as the brand's only regulator-style watch — a single hour hand at 6, a central minute hand, an annual calendar with day/date/month in a sub-dial at 6.",
+      "source_url": "https://www.patek.com/en/collection/complications/5235R-001"
+    }
+  ]
 }

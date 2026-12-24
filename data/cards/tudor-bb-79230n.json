@@ -54,9 +54,9 @@
   "provenance_events": [
     {
       "date": "2016-01-01",
-      "person_or_event": "Black Bay 41 release",
-      "description": "Tudor releases the 79230N Black Bay 41mm as the standard 41mm Black Bay. The reference is a particular favourite of the Asian ADs, with Hong Kong, Singapore, and Tokyo boutiques running steady demand through the late 2010s.",
-      "source_url": "https://www.tudorwatch.com/en/black-bay"
+      "person_or_event": "Black Bay gets an in-house movement",
+      "description": "At Baselworld 2016 Tudor gave the 41 mm Black Bay its in-house MT5602 movement, with a 70-hour power reserve. The black-bezel version took the reference 79230N.",
+      "source_url": "https://watchesbysjx.com/2016/04/explaining-whats-new-with-the-revamped-tudor-heritage-black-bay.html"
     }
   ],
   "narrative": {
@@ -67,6 +67,16 @@
   "meta": {
     "curated_by": "agent-omega-tudor",
     "curated_date": "2026-07-31",
-    "sources": []
-  }
+    "sources": [
+      "https://watchesbysjx.com/2016/04/explaining-whats-new-with-the-revamped-tudor-heritage-black-bay.html"
+    ]
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2016-01-01",
+      "person_or_event": "Black Bay 41 release",
+      "description": "Tudor releases the 79230N Black Bay 41mm as the standard 41mm Black Bay. The reference is a particular favourite of the Asian ADs, with Hong Kong, Singapore, and Tokyo boutiques running steady demand through the late 2010s.",
+      "source_url": "https://www.tudorwatch.com/en/black-bay"
+    }
+  ]
 }

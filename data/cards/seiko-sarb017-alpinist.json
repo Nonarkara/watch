@@ -46,8 +46,8 @@
     {
       "date": "2006-01-01",
       "person_or_event": "Alpinist SARB017",
-      "description": "The SARB017 runs 2006-2018 as the most-cited modern Seiko Alpinist — 39mm, caliber 6R15, green dial, internal rotating compass bezel. The 2020 SPB121 reissue revives the model with the 6R64 movement.",
-      "source_url": "https://www.hodinkee.com/articles/the-seiko-alpinist-watch-a-history"
+      "description": "Seiko introduced the SARB017 Alpinist in 2006, with a green dial, calibre 6R15 and an internal rotating compass bezel. The later SPB121 moved to calibre 6R35.",
+      "source_url": "https://www.fratellowatches.com/a-look-back-on-the-modern-seiko-alpinist/"
     }
   ],
   "narrative": {
@@ -60,7 +60,18 @@
     "curated_date": "2026-07-31",
     "sources": [
       "https://weknowwatches.com/seiko-alpinist-sarb017-collectors-guide/",
-      "https://www.strapcode.com/pages/history-of-seiko-alpinist-generations-and-2020-new-sbdc091"
+      "https://www.strapcode.com/pages/history-of-seiko-alpinist-generations-and-2020-new-sbdc091",
+      "https://www.fratellowatches.com/a-look-back-on-the-modern-seiko-alpinist/",
+      "https://www.exquisitetimepieces.com/blog/sarb017-vs-spb121/",
+      "https://www.montredo.com/seiko-alpinist-sarb017-becomes-spb121j1/"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2006-01-01",
+      "person_or_event": "Alpinist SARB017",
+      "description": "The SARB017 runs 2006-2018 as the most-cited modern Seiko Alpinist — 39mm, caliber 6R15, green dial, internal rotating compass bezel. The 2020 SPB121 reissue revives the model with the 6R64 movement.",
+      "source_url": "https://www.hodinkee.com/articles/the-seiko-alpinist-watch-a-history"
+    }
+  ]
 }

@@ -28,11 +28,19 @@
     "msrp_history": [
       {
         "effective_year": 2017,
-        "price_usd": 15100,
-        "source_url": "https://www.rolex.com/watches/sky-dweller/m326934-0005"
+        "price_usd": 14400,
+        "source_url": "https://professionalwatches.com/rolex-debuts-sky-dweller-in-stainless-steel/"
       }
     ],
-    "current_msrp_usd": 15100
+    "current_msrp_usd": null,
+    "unsourced_prices": [
+      {
+        "effective_year": 2017,
+        "price_usd": 15100,
+        "source_url": "https://www.rolex.com/watches/sky-dweller/m326934-0005",
+        "reason": "cited page does not load"
+      }
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -50,7 +58,7 @@
   },
   "provenance_events": [],
   "narrative": {
-    "story": "The Sky-Dweller launched in 2012 as a 40mm or 42mm watch in 18k gold or platinum only, with a 32,000 CHF retail. The 2017 release of the 326934 (Oystersteel and white gold fluted bezel) brought the entry Sky-Dweller to $15,100 — a 50% reduction. The complication is a true annual calendar: it \"remembers\" the 30/31 day month, and the off-centre 24-hour disc reads a second time zone. The Ring Command bezel (rotates both ways, four positions) is the only Rolex bezel with active mechanical function — each position selects a different ring in the movement.",
+    "story": "The Sky-Dweller was introduced in 2012 in a 42mm case, at first only in precious metal. In 2017 Rolex added the 326934 in steel with a white gold bezel, at $14,400. It combines a dual time zone and an annual calendar, set with the rotating Ring Command bezel and crown.",
     "collector_notes": "The 326934 in the white-gold fluted bezel is the most-cited 2017-on Sky-Dweller. The 326935 (Everose gold) and 326938 (yellow gold) and 326939 (white gold) round out the family.",
     "starter_alternative": "rolex-126710blro-pepsi"
   },
@@ -58,7 +66,7 @@
     "curated_by": "agent-popular-100",
     "curated_date": "2026-08-03",
     "sources": [
-      "https://www.rolex.com/watches/sky-dweller/m326934-0005"
+      "https://professionalwatches.com/rolex-debuts-sky-dweller-in-stainless-steel/"
     ]
   }
 }

@@ -212,16 +212,10 @@
   },
   "provenance_events": [
     {
-      "date": "1972-04-13",
-      "person_or_event": "Nautilus designed",
-      "description": "Gérald Genta draws the Nautilus in a single night after Basel director René Benabès commissions a steel sports watch that could compete with AP's Royal Oak. The horizontal-grooved dial, porthole bezel, and integrated bracelet define luxury-steel for the next fifty years.",
-      "source_url": "https://en.wikipedia.org/wiki/Patek_Philippe_Nautilus"
-    },
-    {
-      "date": "1976-10-01",
+      "date": "1976-01-01",
       "person_or_event": "Nautilus 3700/1A launch",
-      "description": "Patek Philippe releases the 3700/1A \"Jumbo\" at Basel — the first luxury steel sports watch from the Stern family. The JLC-powered caliber 28-255 is JLC's thinnest automatic with date, but launch reception is muted: \"a watch like a ship's porthole\" was not the praise Patek hoped for.",
-      "source_url": "https://www.hodinkee.com/articles/the-story-behind-the-original-patek-philippe-nautilus"
+      "description": "Patek Philippe introduced the Nautilus in 1976, a steel sports watch designed by Gérald Genta. The ref. 3700 \"Jumbo\" used the ultra-thin calibre 28-255 C, based on the Jaeger-LeCoultre 920.",
+      "source_url": "https://en.wikipedia.org/wiki/Patek_Philippe_Nautilus"
     }
   ],
   "narrative": {
@@ -234,7 +228,23 @@
     "curated_date": "2026-07-31",
     "sources": [
       "https://www.phillips.com/detail/patek-philippe/NY080424/42",
-      "https://robbreport.com/style/watch-collector/patek-philippe-nautilus-2024-watch-market-1236117040/"
+      "https://robbreport.com/style/watch-collector/patek-philippe-nautilus-2024-watch-market-1236117040/",
+      "https://en.wikipedia.org/wiki/Patek_Philippe_Nautilus",
+      "https://revolutionwatch.com/the-history-of-the-patek-philippe-nautilus"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "1976-10-01",
+      "person_or_event": "Nautilus 3700/1A launch",
+      "description": "Patek Philippe releases the 3700/1A \"Jumbo\" at Basel — the first luxury steel sports watch from the Stern family. The JLC-powered caliber 28-255 is JLC's thinnest automatic with date, but launch reception is muted: \"a watch like a ship's porthole\" was not the praise Patek hoped for.",
+      "source_url": "https://www.hodinkee.com/articles/the-story-behind-the-original-patek-philippe-nautilus"
+    },
+    {
+      "date": "1972-04-13",
+      "person_or_event": "Nautilus designed",
+      "description": "Gérald Genta draws the Nautilus in a single night after Basel director René Benabès commissions a steel sports watch that could compete with AP's Royal Oak. The horizontal-grooved dial, porthole bezel, and integrated bracelet define luxury-steel for the next fifty years.",
+      "source_url": "https://en.wikipedia.org/wiki/Patek_Philippe_Nautilus"
+    }
+  ]
 }

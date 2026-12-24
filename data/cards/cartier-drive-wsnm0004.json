@@ -11,10 +11,11 @@
     "produced": {
       "start_year": 2016,
       "end_year": null,
-      "discontinued": false
+      "discontinued": true,
+      "end_year_note": "The sources we found say it is discontinued but give no year."
     },
     "movement": {
-      "caliber": "1904 MC",
+      "caliber": "1904-PS MC",
       "type": "automatic"
     },
     "case": {
@@ -22,17 +23,25 @@
       "material": "stainless steel",
       "bezel": "smooth polished (cushion case)"
     },
-    "one_liner": "The 2016 Drive de Cartier in stainless steel with the cushion case — Cartier's 2016 entry in the men's dress watch segment, designed to compete with the JLC Master Ultra Thin and the Patek Calatrava."
+    "one_liner": "The steel Drive de Cartier, launched at SIHH 2016: a cushion-shaped case, small seconds and date."
   },
   "retail": {
     "msrp_history": [
       {
         "effective_year": 2016,
-        "price_usd": 7100,
-        "source_url": "https://www.cartier.com/en-us/collections/watches/men-s-watches/drive-de-cartier/wsnm0004-drive-de-cartier-watch"
+        "price_usd": 6250,
+        "source_url": "https://www.timeandwatches.com/2016/01/sihh-2016-cartier-drive-de-cartier.html"
       }
     ],
-    "current_msrp_usd": 7100
+    "current_msrp_usd": null,
+    "unsourced_prices": [
+      {
+        "effective_year": 2016,
+        "price_usd": 7100,
+        "source_url": "https://www.cartier.com/en-us/collections/watches/men-s-watches/drive-de-cartier/wsnm0004-drive-de-cartier-watch",
+        "reason": "cited page does not load"
+      }
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -50,7 +59,7 @@
   },
   "provenance_events": [],
   "narrative": {
-    "story": "The Drive de Cartier is the 2016 men's dress watch that Cartier positioned as its \"modern American\" entry (the cushion case references the American car-seat-bolster design language Cartier had used in the 1920s Tank Cintrée). The 40mm stainless steel case, the 1904 MC caliber, and the small seconds at 6 are the modern specification. The Drive is the most-cited Cartier men's dress watch of the 2010s.",
+    "story": "Cartier launched the Drive de Cartier collection at SIHH 2016, with a new cushion-shaped case. The steel WSNM0004 has a white guilloché dial with Roman numerals, small seconds, a date and a crown shaped like a bolt. Its 40mm case holds the automatic manufacture calibre 1904-PS MC, with a 48-hour power reserve.",
     "collector_notes": "",
     "starter_alternative": "grandseiko-sbga413-shunbun"
   },
@@ -58,7 +67,8 @@
     "curated_by": "agent-popular-100",
     "curated_date": "2026-08-03",
     "sources": [
-      "https://www.cartier.com/en-us/collections/watches/men-s-watches/drive-de-cartier/wsnm0004-drive-de-cartier-watch"
+      "https://www.timeandwatches.com/2016/01/sihh-2016-cartier-drive-de-cartier.html",
+      "https://www.watchmaxx.com/cartier-watch-wsnm0004"
     ]
   }
 }

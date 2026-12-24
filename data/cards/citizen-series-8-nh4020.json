@@ -3,13 +3,13 @@
   "id": "citizen-series-8-nh4020",
   "identity": {
     "brand": "Citizen",
-    "reference": "NH4020-54L",
-    "name": "Series 8 Automatic",
+    "reference": "NA1000-88A",
+    "name": "Series 8 870 Automatic",
     "nickname": "Series 8",
     "collection": "Series 8",
     "tier": "core",
     "produced": {
-      "start_year": 2023,
+      "start_year": 2021,
       "end_year": null,
       "discontinued": false
     },
@@ -18,21 +18,29 @@
       "type": "automatic"
     },
     "case": {
-      "diameter_mm": 40,
+      "diameter_mm": 41,
       "material": "stainless steel",
-      "bezel": "smooth polished with fluted variant"
+      "bezel": "two-piece"
     },
-    "one_liner": "The Series 8 automatic with the in-house caliber 0950 — Citizen's mid-range manufacture line, positioned between the Tsuyosa and the high-end Citizen Chronomaster."
+    "one_liner": "The Series 8 870: a steel Citizen automatic with caliber 0950, a two-piece bezel and raised magnetic resistance."
   },
   "retail": {
     "msrp_history": [
       {
-        "effective_year": 2023,
-        "price_usd": 700,
-        "source_url": "https://www.citizenwatch.com/us/en/collections/promaster/"
+        "effective_year": 2021,
+        "price_usd": 1500,
+        "source_url": "https://web.archive.org/web/20211021110019id_/https://www.citizenwatch.com/us/en/product/NA1000-88A.html"
       }
     ],
-    "current_msrp_usd": 700
+    "current_msrp_usd": null,
+    "unsourced_prices": [
+      {
+        "effective_year": 2023,
+        "price_usd": 700,
+        "source_url": "https://www.citizenwatch.com/us/en/collections/promaster/",
+        "reason": "cited page does not load"
+      }
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -50,15 +58,16 @@
   },
   "provenance_events": [],
   "narrative": {
-    "story": "The Series 8 is Citizen's mid-tier mechanical line, launched globally in 2023 (sold in Japan since the 2010s as the \"8\" series). The 0950 caliber is a modern Citizen automatic with a 50-hour reserve and anti-magnetic resistance to 16,000 A/m. The 40mm case comes in smooth, fluted, and integrated-bracelet variants. The Series 8 is the most-cited Citizen mechanical above the entry tier and the watch a collector cites when they want Japanese automatic watchmaking with anti-magnetic specs at the $700 price point.",
-    "collector_notes": "The 0950 caliber is the modern Citizen mechanical platform; it differs from the older 8210 in the Tsuyosa by adding anti-magnetic shielding and a longer reserve.",
+    "story": "In 2021 Citizen relaunched Series 8 as a collection of modern mechanical watches. The 870 has a polished stainless steel case with a two-piece bezel, a silver dial and a sapphire crystal. Its caliber 0950 has enhanced magnetic resistance and the case is water resistant to 100 meters.",
+    "collector_notes": "Citizen lists a 48-hour power reserve; SJX reported 50 hours. SJX gives the magnetic resistance as 16,000 A/m.",
     "starter_alternative": "citizen-tsuyosa-nj0150"
   },
   "meta": {
     "curated_by": "agent-global-coverage",
     "curated_date": "2026-08-04",
     "sources": [
-      "https://www.citizenwatch.com/us/en/collections/promaster/"
+      "https://web.archive.org/web/20211021110019id_/https://www.citizenwatch.com/us/en/product/NA1000-88A.html",
+      "https://watchesbysjx.com/2021/04/citizen-8-automatic.html"
     ]
   }
 }

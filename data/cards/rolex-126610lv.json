@@ -29,8 +29,7 @@
     "current_msrp_usd": null
   },
   "market_evidence": {
-    "comps": [
-    ],
+    "comps": [],
     "listing_observations": []
   },
   "scarcity_inputs": {
@@ -46,9 +45,9 @@
   "provenance_events": [
     {
       "date": "2020-09-01",
-      "person_or_event": "Starbucks Kermit",
-      "description": "The 126610LV \"Starbucks\" or \"Kermit\" replaces the Hulk with a black dial and green ceramic bezel. The naming contest (Starbucks vs. Kermit vs. \"Cermit\") ran through 2020 watch media for months.",
-      "source_url": "https://www.hodinkee.com/articles/rolex-submariner-date-126610lv-starbucks-kermit"
+      "person_or_event": "126610LV replaces the Hulk",
+      "description": "The 126610LV took over from the Hulk in 2020: the bezel stayed green, but the dial became black. Its nicknames include Starbucks and Kermit.",
+      "source_url": "https://watchesbysjx.com/2020/09/rolex-submariner-41-mm.html"
     }
   ],
   "narrative": {
@@ -59,6 +58,17 @@
   "meta": {
     "curated_by": "agent-rolex",
     "curated_date": "2026-07-31",
-    "sources": []
-  }
+    "sources": [
+      "https://watchesbysjx.com/2020/09/rolex-submariner-41-mm.html",
+      "https://www.bobswatches.com/rolex-submariner-126610lv-starbucks.html"
+    ]
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2020-09-01",
+      "person_or_event": "Starbucks Kermit",
+      "description": "The 126610LV \"Starbucks\" or \"Kermit\" replaces the Hulk with a black dial and green ceramic bezel. The naming contest (Starbucks vs. Kermit vs. \"Cermit\") ran through 2020 watch media for months.",
+      "source_url": "https://www.hodinkee.com/articles/rolex-submariner-date-126610lv-starbucks-kermit"
+    }
+  ]
 }

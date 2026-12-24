@@ -14,25 +14,27 @@
       "discontinued": true
     },
     "movement": {
-      "caliber": "CHR 27-535 Q",
+      "caliber": "CHR 27-70 Q",
       "type": "manual"
     },
     "case": {
-      "diameter_mm": 36,
+      "diameter_mm": 36.7,
       "material": "18k white gold",
       "bezel": "smooth polished"
     },
-    "one_liner": "The 5004 is the perpetual calendar split-seconds chronograph that defined the modern Patek grand complication — produced 1995-2012, the last hand-wound perpetual chrono before the 5204 took over."
+    "one_liner": "Patek Philippe's perpetual calendar split-seconds chronograph, introduced in 1994 and produced from 1995 to 2012."
   },
   "retail": {
-    "msrp_history": [
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 2000,
         "price_usd": 165000,
-        "source_url": "https://www.patek.com/en/collection/5004g-001"
+        "source_url": "https://www.patek.com/en/collection/5004g-001",
+        "reason": "cited page does not load"
       }
-    ],
-    "current_msrp_usd": null
+    ]
   },
   "market_evidence": {
     "comps": [
@@ -68,15 +70,16 @@
   },
   "provenance_events": [],
   "narrative": {
-    "story": "The 5004 is a Lemania base caliber (Lemania 2320) modified by Patek, with a perpetual calendar, split-seconds, and a leap-year indicator. The split-seconds (rattrapante) lets the wearer time two events that start together but end at different times — useful for race timing, photography, and stopping a chronograph without losing the original reading. The 5004G (white gold, 1995) and 5004J (yellow gold, 1996) and 5004R (rose gold) and 5004P (platinum) are all four produced 1995-2012, with the platinum at 250 examples. The 5004 is the most-cited split-seconds perpetual of the 1990s-2010s.",
-    "collector_notes": "The 5004P is the grail: 250 examples, and the only platinum Patek with both a perpetual and a split-seconds. Look for the Breguet numerals, the small seconds at 9, the 30-minute counter at 3, the day/date sub-dials at 6.",
+    "story": "The 5004 added a split-seconds function to Patek's perpetual calendar chronograph. Its hand-wound calibre CHR 27-70 Q is based on the Lemania 2310. Two seconds hands run together, so the wearer can time more than one event. The 5004 was made in six metals.",
+    "collector_notes": "",
     "starter_alternative": "rolex-126500ln"
   },
   "meta": {
     "curated_by": "agent-popular-100",
     "curated_date": "2026-08-03",
     "sources": [
-      "https://www.patek.com/en/collection/5004g-001"
+      "https://collectability.com/learn/a-collectors-guide-patek-philippe-ref-5004-split-seconds-perpetual-calendar/",
+      "https://hairspring.com/blogs/journal/a-collectors-guide-to-patek-philippe-5004-perpetual-calendar-split-seconds-chronograph"
     ]
   }
 }

@@ -344,3 +344,8 @@
 - **What went wrong:** earlier seeding published watches no source supports (two "gold" Grand Seikos, one duplicate Casio), photos of the wrong object or non-existent files, and 113 price/history pages that no longer load. Green tests saw none of it.
 - **Correct behaviour:** open the source and look at the photo before publishing. Withdraw or label, keep the file and the reason (`data/shared/withdrawn_cards.json`, `photo_rejections.json`, `dead_links.json`).
 - **How to recognise:** run `npm run links:check` and `npm run lessons:verify`; view photos in a contact sheet, not by file name.
+
+## 2026-12-24 · A loading link is not a source, and a repaired record keeps old parts
+- **What went wrong:** 109 of the 113 dead addresses had never been archived, so they were probably invented; several records also carried invented reference numbers. After correcting a record, its old photo, start year and older notes stayed wherever their links still loaded. An independent review caught that; the tests did not.
+- **Correct behaviour:** check that the page states the figure (quote it). When a record's reference changes, re-check every field, photo, note and sale on it, not only the ones whose links failed. A page once dead stays dead until it answers 200.
+- **How to recognise:** `git diff` changes `identity.reference` but the card's media, `start_year` or older events are untouched.

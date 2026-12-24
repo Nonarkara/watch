@@ -103,14 +103,8 @@
     {
       "date": "2010-01-01",
       "person_or_event": "Hulk 116610LV launch",
-      "description": "The \"Hulk\" — green ceramic bezel, green sunburst dial — runs 2010-2020 as the most-cited modern Submariner variant. The combination of green dial and green bezel had no Submariner precedent; discontinuation in 2020 makes it the 2010s baseline.",
-      "source_url": "https://www.hodinkee.com/articles/rolex-submariner-116610lv-hulk-review"
-    },
-    {
-      "date": "2010-01-01",
-      "person_or_event": "Hulk launch",
-      "description": "Rolex launches the 116610LV \"Hulk\" at Baselworld 2010 — the first Submariner with a green ceramic bezel and a green dial. The Hulk becomes the most-cited modern Submariner variant for the Asian collector market through its 2010-2020 production run.",
-      "source_url": "https://www.hodinkee.com/articles/rolex-submariner-116610lv-hulk-review"
+      "description": "Rolex introduced the 116610LV at Baselworld 2010, with a green dial and a green ceramic bezel. It was nicknamed the Hulk, and was discontinued in late 2020.",
+      "source_url": "https://www.fratellowatches.com/the-hulk-submariner-becoming-the-most-wanted-modern-rolex/"
     }
   ],
   "narrative": {
@@ -123,7 +117,23 @@
     "curated_date": "2026-07-31",
     "sources": [
       "https://www.christies.com/en/lot/lot-6590241",
-      "https://www.phillips.com/detail/rolex/NY080222/139"
+      "https://www.phillips.com/detail/rolex/NY080222/139",
+      "https://www.fratellowatches.com/the-hulk-submariner-becoming-the-most-wanted-modern-rolex/",
+      "https://www.crownandcaliber.com/p/taking-a-journey-through-time-with-the-rolex-hulk-submariner"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2010-01-01",
+      "person_or_event": "Hulk 116610LV launch",
+      "description": "The \"Hulk\" — green ceramic bezel, green sunburst dial — runs 2010-2020 as the most-cited modern Submariner variant. The combination of green dial and green bezel had no Submariner precedent; discontinuation in 2020 makes it the 2010s baseline.",
+      "source_url": "https://www.hodinkee.com/articles/rolex-submariner-116610lv-hulk-review"
+    },
+    {
+      "date": "2010-01-01",
+      "person_or_event": "Hulk launch",
+      "description": "Rolex launches the 116610LV \"Hulk\" at Baselworld 2010 — the first Submariner with a green ceramic bezel and a green dial. The Hulk becomes the most-cited modern Submariner variant for the Asian collector market through its 2010-2020 production run.",
+      "source_url": "https://www.hodinkee.com/articles/rolex-submariner-116610lv-hulk-review"
+    }
+  ]
 }

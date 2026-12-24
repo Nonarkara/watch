@@ -3,13 +3,13 @@
   "id": "oris-aquis-calibre-400",
   "identity": {
     "brand": "Oris",
-    "reference": "01 400 7763 4151",
+    "reference": "01 400 7769 4154",
     "name": "Aquis Calibre 400 Date",
     "nickname": "Aquis",
     "collection": "Aquis",
     "tier": "core",
     "produced": {
-      "start_year": 2020,
+      "start_year": 2021,
       "end_year": null,
       "discontinued": false
     },
@@ -22,17 +22,30 @@
       "material": "stainless steel",
       "bezel": "ceramic unidirectional 60-min"
     },
-    "one_liner": "The Aquis dive watch with Oris's first in-house 5-day automatic caliber — the movement that moved Oris from base-Sellita to a true manufacture."
+    "one_liner": "The Aquis dive watch with Oris's in-house Calibre 400, an automatic with a 5-day power reserve."
   },
   "retail": {
     "msrp_history": [
       {
-        "effective_year": 2020,
-        "price_usd": 3800,
-        "source_url": "https://www.oris.ch/en/watch-collection/divers/aquis-date"
+        "effective_year": 2021,
+        "price_usd": 3500,
+        "source_url": "https://www.ablogtowatch.com/oris-unveils-aquis-date-calibre-400-41-5mm-watches/"
+      },
+      {
+        "effective_year": 2026,
+        "price_usd": 3900,
+        "source_url": "https://www.oris.ch/en-US/product/watch/aquis/aquis-date-calibre-400/01-400-7769-4154-07-8-22-09PEB"
       }
     ],
-    "current_msrp_usd": 3800
+    "current_msrp_usd": 3900,
+    "unsourced_prices": [
+      {
+        "effective_year": 2020,
+        "price_usd": 3800,
+        "source_url": "https://www.oris.ch/en/watch-collection/divers/aquis-date",
+        "reason": "cited page does not load"
+      }
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -50,15 +63,20 @@
   },
   "provenance_events": [],
   "narrative": {
-    "story": "The Calibre 400, launched in 2020, is Oris's first in-house automatic movement in a generation: a 120-hour (5-day) power reserve, anti-magnetic to 2,250 gauss, and a 10-year service interval. The Aquis case — 41.5mm with the trademark integrated crown protector — had been Oris's flagship diver since 2011. The Calibre 400 replaced the Sellita-based Oris 733 inside it. The Aquis Calibre 400 is the most-cited modern Oris and the watch that re-positioned the brand from a Sellita-base house to a credible independent manufacture.",
-    "collector_notes": "The Calibre 400 is a true manufacture movement designed in-house. Earlier Aquis models used the Sellita SW200-1-based Oris 733 — check the caseback marking.",
+    "story": "The Calibre 400, announced in 2020, is Oris's first modern in-house automatic movement: a 120-hour (5-day) power reserve, tested by Oris at 2,250 gauss, and a 10-year recommended service interval. The 41.5mm Aquis with Calibre 400 followed in 2021, with crown guards and a ceramic bezel insert.",
+    "collector_notes": "The Calibre 400 was designed by Oris. The core Aquis line also uses Sellita SW200 movements.",
     "starter_alternative": "orient-kamasu-ra-aa0003"
   },
   "meta": {
     "curated_by": "agent-global-coverage",
     "curated_date": "2026-08-04",
     "sources": [
-      "https://www.oris.ch/en/watch-collection/divers/aquis-date"
+      "https://monochrome-watches.com/oris-aquis-date-calibre-400-41-5mm-collection-2021-introducing-price/",
+      "https://www.oris.ch/en-US/product/watch/aquis/aquis-date-calibre-400/01-400-7769-4154-07-8-22-09PEB",
+      "https://wornandwound.com/review/hands-on-with-the-oris-aquis-41-5mm-with-caliber-400/",
+      "https://wornandwound.com/introducing-the-aquis-date-calibre-400-the-first-watch-featuring-a-new-in-house-movement-from-oris/",
+      "https://swisswatches-magazine.com/oris-aquis-date-calibre-400-introduction/",
+      "https://www.ablogtowatch.com/oris-unveils-aquis-date-calibre-400-41-5mm-watches/"
     ]
   }
 }

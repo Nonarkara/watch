@@ -27,12 +27,20 @@
   "retail": {
     "msrp_history": [
       {
-        "effective_year": 2022,
-        "price_usd": 11000,
-        "source_url": "https://www.cartier.com/en-us/collections/watches/men-s-watches/tank/wgta0211-tank-louis-cartier-watch"
+        "effective_year": 2026,
+        "price_usd": 16000,
+        "source_url": "https://www.cartier.com/en-us/CRWGTA0211.html"
       }
     ],
-    "current_msrp_usd": 11000
+    "current_msrp_usd": 16000,
+    "unsourced_prices": [
+      {
+        "effective_year": 2022,
+        "price_usd": 11000,
+        "source_url": "https://www.cartier.com/en-us/collections/watches/men-s-watches/tank/wgta0211-tank-louis-cartier-watch",
+        "reason": "cited page does not load"
+      }
+    ]
   },
   "market_evidence": {
     "comps": [
@@ -185,15 +193,9 @@
   "provenance_events": [
     {
       "date": "1922-01-01",
-      "person_or_event": "Tank Louis launch",
-      "description": "Louis Cartier designs the Tank Louis in 1917 (filed 1917, sold 1919), inspired by the Renault FT-17 tank seen in WWI. The Tank becomes Cartier's most-photographed watch — worn by Andy Warhol, Jackie Kennedy, Yves Saint Laurent, and a dozen U.S. presidents.",
-      "source_url": "https://www.cartier.com/en-us/collections/watches/men-s-watches/tank"
-    },
-    {
-      "date": "1922-01-01",
-      "person_or_event": "Tank Louis Cartier first commercial sale",
-      "description": "The Tank Louis Cartier first sells commercially in 1922 — the dress-Tank that becomes Cartier's most-photographed watch. The Tank Louis is a particular favourite of the Asian collector market, with Hong Kong, Tokyo, and Singapore ADs running steady demand through the 2020s.",
-      "source_url": "https://www.cartier.com/en-us/collections/watches/men-s-watches/tank"
+      "person_or_event": "Tank Louis Cartier",
+      "description": "Louis Cartier's Tank was introduced in 1917, drawing on the Renault FT-17 military tank. The Tank Louis Cartier variation followed in 1922.",
+      "source_url": "https://en.wikipedia.org/wiki/Cartier_Tank"
     }
   ],
   "narrative": {
@@ -205,7 +207,23 @@
     "curated_by": "agent-popular-100",
     "curated_date": "2026-08-03",
     "sources": [
-      "https://www.cartier.com/en-us/collections/watches/men-s-watches/tank/wgta0211-tank-louis-cartier-watch"
+      "https://www.cartier.com/en-us/CRWGTA0211.html",
+      "https://en.wikipedia.org/wiki/Cartier_Tank",
+      "https://sothebys.com/en/articles/the-essential-guide-to-the-cartier-tank"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "1922-01-01",
+      "person_or_event": "Tank Louis launch",
+      "description": "Louis Cartier designs the Tank Louis in 1917 (filed 1917, sold 1919), inspired by the Renault FT-17 tank seen in WWI. The Tank becomes Cartier's most-photographed watch — worn by Andy Warhol, Jackie Kennedy, Yves Saint Laurent, and a dozen U.S. presidents.",
+      "source_url": "https://www.cartier.com/en-us/collections/watches/men-s-watches/tank"
+    },
+    {
+      "date": "1922-01-01",
+      "person_or_event": "Tank Louis Cartier first commercial sale",
+      "description": "The Tank Louis Cartier first sells commercially in 1922 — the dress-Tank that becomes Cartier's most-photographed watch. The Tank Louis is a particular favourite of the Asian collector market, with Hong Kong, Tokyo, and Singapore ADs running steady demand through the 2020s.",
+      "source_url": "https://www.cartier.com/en-us/collections/watches/men-s-watches/tank"
+    }
+  ]
 }

@@ -9,30 +9,45 @@
     "collection": "Metro",
     "tier": "haute",
     "produced": {
-      "start_year": 2014,
+      "start_year": 2015,
       "end_year": null,
-      "discontinued": false
+      "discontinued": false,
+      "start_year_unverified": true
     },
     "movement": {
-      "caliber": "DUW 4401",
+      "caliber": "DUW 4601",
       "type": "manual"
     },
     "case": {
-      "diameter_mm": 37,
+      "diameter_mm": 38.5,
       "material": "stainless steel",
-      "bezel": "wire-lug thin"
+      "bezel": null
     },
-    "one_liner": "The Metro with Nomos's in-house swing-system escapement — the watch that proved the brand could build its own escapement."
+    "one_liner": "A 38.5 mm hand-wound Metro with a date at 6 o'clock and the in-house DUW 4601 calibre."
   },
   "retail": {
     "msrp_history": [
       {
-        "effective_year": 2020,
-        "price_usd": 4200,
-        "source_url": "https://nomos-glashuette.com/en/collections/metro"
+        "effective_year": 2026,
+        "price_usd": 3740,
+        "source_url": "https://nomos-glashuette.com/en-us/metro/metro-38-date-1102"
       }
     ],
-    "current_msrp_usd": 4200
+    "current_msrp_usd": 3740,
+    "unsourced_prices": [
+      {
+        "effective_year": 2020,
+        "price_usd": 4200,
+        "source_url": "https://nomos-glashuette.com/en/collections/metro",
+        "reason": "cited page does not load"
+      },
+      {
+        "effective_year": 2015,
+        "price_usd": 3480,
+        "source_url": "https://watchesbysjx.com/2015/03/introducing-the-nomos-metro-38-datum-now-in-a-larger-size-and-also-in-black-with-pricing.html",
+        "reason": "the page describes a DUW 4101 version, not this DUW 4601 watch"
+      }
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -50,15 +65,16 @@
   },
   "provenance_events": [],
   "narrative": {
-    "story": "The Metro (2014) was the first Nomos to carry the DUW 4401 caliber with the Nomos Swing System — the brand's in-house-designed escapement, balance wheel, balance spring, and pallet fork. Before the Swing System, Nomos sourced escapement components from Swiss suppliers. The Metro's 37mm case with wire lugs and the distinctive two-tone minute track is a design by Mark Braun. The Metro 38 Datum is the most-cited Nomos above the entry tier and the watch a collector cites when arguing Nomos is a full manufacture, not a design house with sourced movements.",
-    "collector_notes": "The Nomos Swing System (2014) is the brand's first fully in-house escapement. Wire lugs and the Braun-designed minute track distinguish it from the Tangente.",
+    "story": "The Metro 38 date, reference 1102, is a 38.5 mm steel watch designed by Mark Braun. Its hand-wound DUW 4601 calibre is made by NOMOS in Glashütte and includes the NOMOS swing system.",
+    "collector_notes": null,
     "starter_alternative": "orient-bambino-v4-ra-ac0900"
   },
   "meta": {
     "curated_by": "agent-global-coverage",
     "curated_date": "2026-08-04",
     "sources": [
-      "https://nomos-glashuette.com/en/collections/metro"
+      "https://nomos-glashuette.com/en-us/metro/metro-38-date-1102",
+      "https://watchesbysjx.com/2015/03/introducing-the-nomos-metro-38-datum-now-in-a-larger-size-and-also-in-black-with-pricing.html"
     ]
   }
 }

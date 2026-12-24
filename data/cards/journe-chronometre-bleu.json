@@ -8,9 +8,20 @@
     "nickname": null,
     "collection": "Classique",
     "tier": "haute",
-    "produced": { "start_year": 2009, "end_year": null, "discontinued": false },
-    "movement": { "caliber": "1304", "type": "manual" },
-    "case": { "diameter_mm": 39, "material": "tantalum", "bezel": "polished tantalum" },
+    "produced": {
+      "start_year": 2009,
+      "end_year": null,
+      "discontinued": false
+    },
+    "movement": {
+      "caliber": "1304",
+      "type": "manual"
+    },
+    "case": {
+      "diameter_mm": 39,
+      "material": "tantalum",
+      "bezel": "polished tantalum"
+    },
     "one_liner": "F.P. Journe's first tantalum-cased watch, introduced in 2009 as the brand's entry-level model and now its most sought reference at auction."
   },
   "retail": {
@@ -23,12 +34,21 @@
   },
   "scarcity_inputs": {
     "brand_production_est": null,
-    "limited_edition": { "is_limited": false, "stated_size": null, "source_url": null },
+    "limited_edition": {
+      "is_limited": false,
+      "stated_size": null,
+      "source_url": null
+    },
     "waitlist_evidence": [],
     "auction_appearances_5y": null
   },
   "provenance_events": [
-    { "date": "2021", "person_or_event": "Journe secondary-market surge", "description": "Christie's collecting guide reported certain F.P. Journe models, the Chronomètre Bleu among the most cited, had risen roughly eight-fold in value over the preceding four years as independent watchmaking demand accelerated.", "source_url": "https://www.christies.com/en/stories/fp-journe-watches-collecting-guide" }
+    {
+      "date": "2009-01-01",
+      "person_or_event": "Chronomètre Bleu introduced",
+      "description": "F.P. Journe introduced the Chronomètre Bleu in 2009. Sotheby's says it has become sought after by collectors.",
+      "source_url": "https://www.sothebys.com/en/articles/how-to-collect-f-p-journe-watches"
+    }
   ],
   "narrative": {
     "story": "Francois-Paul Journe introduced the Chronomètre Bleu in 2009 as the least expensive watch in his catalog, using a fully polished tantalum case whose natural grey-blue cast supplied the color scheme without any dial paint or plating. Tantalum is dense and difficult to machine, which is part of why almost no other manufacture used it structurally at that price point. What began as Journe's accessible model became, over the following decade, the reference collectors point to first when they discuss the modern rise of independent watchmaking.",
@@ -41,7 +61,15 @@
     "sources": [
       "https://timeandtidewatches.com/the-immortals-the-f-p-journe-chronometre-bleu/",
       "https://monochrome-watches.com/fp-journe-chronometre-bleu-review-live-photos-price/",
-      "https://www.christies.com/en/stories/fp-journe-watches-collecting-guide"
+      "https://www.sothebys.com/en/articles/how-to-collect-f-p-journe-watches"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2021",
+      "person_or_event": "Journe secondary-market surge",
+      "description": "Christie's collecting guide reported certain F.P. Journe models, the Chronomètre Bleu among the most cited, had risen roughly eight-fold in value over the preceding four years as independent watchmaking demand accelerated.",
+      "source_url": "https://www.christies.com/en/stories/fp-journe-watches-collecting-guide"
+    }
+  ]
 }

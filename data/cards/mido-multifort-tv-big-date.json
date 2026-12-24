@@ -3,36 +3,44 @@
   "id": "mido-multifort-tv-big-date",
   "identity": {
     "brand": "Mido",
-    "reference": "M049.426.11.091.00",
+    "reference": "M049.526.11.091.00",
     "name": "Mido Multifort TV Big Date",
     "nickname": "Multifort TV",
     "collection": "Multifort",
     "tier": "attainable",
     "produced": {
-      "start_year": 2022,
+      "start_year": 2023,
       "end_year": null,
       "discontinued": false
     },
     "movement": {
-      "caliber": "Mido Caliber 80 (ETA C07.821 base)",
+      "caliber": "Mido Caliber 80 (ETA C07.651 base)",
       "type": "automatic"
     },
     "case": {
       "diameter_mm": 40,
       "material": "stainless steel",
-      "bezel": "fixed TV-shaped horizontal-brushed bezel"
+      "bezel": "fixed square satin-finished bezel"
     },
-    "one_liner": "The Mido Multifort TV Big Date is the watch Asian collectors reach for when they want a TV-shaped dial, a 80-hour movement, and a price that does not make the watch the most expensive thing in the room."
+    "one_liner": "A TV-shaped steel watch with an 80-hour automatic movement and a big date."
   },
   "retail": {
     "msrp_history": [
       {
-        "effective_year": 2022,
-        "price_usd": 1095,
-        "source_url": "https://www.midowatches.com/en-us/mido-multifort-tv-big-date-m0494261109100"
+        "effective_year": 2026,
+        "price_usd": 1440,
+        "source_url": "https://www.midowatches.com/us/multifort-tv-big-date-m0495261109100.html"
       }
     ],
-    "current_msrp_usd": 1095
+    "current_msrp_usd": 1440,
+    "unsourced_prices": [
+      {
+        "effective_year": 2022,
+        "price_usd": 1095,
+        "source_url": "https://www.midowatches.com/en-us/mido-multifort-tv-big-date-m0494261109100",
+        "reason": "cited page does not load"
+      }
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -50,8 +58,8 @@
   },
   "provenance_events": [],
   "narrative": {
-    "story": "The Multifort was Mido's 1930s line and the TV-shaped case (the horizontal TV-screen silhouette, not the boob-tube one) is the line's signature. The 2022 Big Date reissue pairs the original 1970s silhouette with the modern Caliber 80 (an 80-hour-reserve automatic) and a 12 o'clock big date. Mido is the Swatch Group brand that sits between Tissot and Longines in the hierarchy, and the Multifort is the line Asian collectors cite most often. The TV shape is the most-photographed Mido case in the brand's modern output.",
-    "collector_notes": "The Caliber 80 movement is the same architecture as the Tissot PRX Powermatic 80 and the Certina DS Action Powermatic 80 — they are sister movements. The TV case is 40mm wide and 11mm thick, which makes it one of the thinner modern TV-shaped watches on the market.",
+    "story": "The Multifort was introduced by Mido in the 1930s. Mido first used the TV-shaped case in 1973. The 2023 Multifort TV Big Date pairs that shape with the Calibre 80 (an 80-hour-reserve automatic) and a big date at 12 o'clock.",
+    "collector_notes": "The case is 40mm wide, 39.2mm long and 11.5mm thick.",
     "starter_alternative": "tissot-prx-t137-407"
   },
   "media": [],
@@ -59,6 +67,10 @@
     "curated_date": "2026-08-04",
     "curated_by": "agent-thai-global",
     "methodology_version": 4,
-    "sources": []
+    "sources": [
+      "https://monochrome-watches.com/hands-on-mido-multifort-tv-big-date-sports-watch-gradient-dial-integrated-bracelet-rubber-strap-live-pics-specs-price/",
+      "https://www.europastar.com/the-watch-files/swatch-group/1004113493-mido-revives-the-tv-shape.html",
+      "https://www.midowatches.com/us/multifort-tv-big-date-m0495261109100.html"
+    ]
   }
 }

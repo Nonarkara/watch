@@ -3,7 +3,7 @@
   "id": "oris-divers-sixty-five",
   "identity": {
     "brand": "Oris",
-    "reference": "01 733 7764 4054",
+    "reference": "01 733 7707 4064",
     "name": "Divers Sixty-Five",
     "nickname": "Divers 65",
     "collection": "Divers",
@@ -22,17 +22,30 @@
       "material": "stainless steel",
       "bezel": "aluminum unidirectional 60-min"
     },
-    "one_liner": "The 2015 reissue of Oris's 1965 dive watch — 40mm, vintage proportions, the most-cited modern Oris diver before the Calibre 400."
+    "one_liner": "The 2015 reissue of Oris's 1965 dive watch: 40mm, with vintage looks."
   },
   "retail": {
     "msrp_history": [
       {
         "effective_year": 2015,
-        "price_usd": 2200,
-        "source_url": "https://www.oris.ch/en/watch-collection/divers/divers-sixty-five"
+        "price_usd": 1850,
+        "source_url": "https://www.ablogtowatch.com/oris-divers-sixty-five-watch/"
+      },
+      {
+        "effective_year": 2026,
+        "price_usd": 2400,
+        "source_url": "https://www.oris.ch/en-US/product/watch/divers/divers-sixty-five/01-733-7707-4064-07-8-20-18"
       }
     ],
-    "current_msrp_usd": 2200
+    "current_msrp_usd": 2400,
+    "unsourced_prices": [
+      {
+        "effective_year": 2015,
+        "price_usd": 2200,
+        "source_url": "https://www.oris.ch/en/watch-collection/divers/divers-sixty-five",
+        "reason": "cited page does not load"
+      }
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -50,15 +63,19 @@
   },
   "provenance_events": [],
   "narrative": {
-    "story": "The Divers Sixty-Five is the reissue of the 1965 Oris dive watch (ref. 6518), scaled to 40mm from the original 36mm. The Oris 733 caliber is a Sellita SW200-1 base with a 38-hour reserve. The domed sapphire crystal and the thin aluminum bezel give it a vintage profile that reads closer to a 1960s watch than any modern diver at the $2,200 price point. The Divers Sixty-Five is the most-cited Oris diver before the Calibre 400 era.",
-    "collector_notes": "The Divers Sixty-Five is available in 36mm, 40mm, and 42mm. The 40mm is the most-cited size. The 733 caliber is Sellita-based; the later Calibre 400 version (2023) added the 5-day reserve.",
+    "story": "The Divers Sixty-Five is the reissue of the 1965 Oris dive watch, scaled to 40mm from the original 36mm. The Oris 733 caliber is a Sellita SW200 base with a 38-hour reserve. A domed sapphire crystal and an aluminum bezel insert follow the vintage look.",
+    "collector_notes": "The 733 caliber is Sellita-based. There is also a 38mm case.",
     "starter_alternative": "orient-kamasu-ra-aa0003"
   },
   "meta": {
     "curated_by": "agent-global-coverage",
     "curated_date": "2026-08-04",
     "sources": [
-      "https://www.oris.ch/en/watch-collection/divers/divers-sixty-five"
+      "https://www.fratellowatches.com/big-pre-baselworld-2015-surprise-oris-divers-sixty-five/",
+      "https://www.ablogtowatch.com/oris-divers-sixty-five-watch/",
+      "https://monochrome-watches.com/oris-divers-sixty-five-review-price/",
+      "https://www.ablogtowatch.com/watch-review-oris-divers-sixty-five-on-steel-bracelet/",
+      "https://www.oris.ch/en-US/product/watch/divers/divers-sixty-five/01-733-7707-4064-07-8-20-18"
     ]
   }
 }

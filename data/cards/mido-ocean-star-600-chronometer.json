@@ -9,7 +9,7 @@
     "collection": "Ocean Star",
     "tier": "attainable",
     "produced": {
-      "start_year": 2022,
+      "start_year": 2021,
       "end_year": null,
       "discontinued": false
     },
@@ -27,12 +27,25 @@
   "retail": {
     "msrp_history": [
       {
-        "effective_year": 2022,
-        "price_usd": 1895,
-        "source_url": "https://www.midowatches.com/en-us/mido-ocean-star-600-chronometer-m0266081105100"
+        "effective_year": 2021,
+        "price_usd": 1700,
+        "source_url": "https://monochrome-watches.com/mido-ocean-star-600-chronometer-2021-update-hands-on-price/"
+      },
+      {
+        "effective_year": 2026,
+        "price_usd": 2020,
+        "source_url": "https://www.midowatches.com/us/ocean-star-600-chronometer-m0266081105100.html"
       }
     ],
-    "current_msrp_usd": 1895
+    "current_msrp_usd": 2020,
+    "unsourced_prices": [
+      {
+        "effective_year": 2022,
+        "price_usd": 1895,
+        "source_url": "https://www.midowatches.com/en-us/mido-ocean-star-600-chronometer-m0266081105100",
+        "reason": "cited page does not load"
+      }
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -59,6 +72,9 @@
     "curated_date": "2026-08-04",
     "curated_by": "agent-thai-global",
     "methodology_version": 4,
-    "sources": []
+    "sources": [
+      "https://www.midowatches.com/us/ocean-star-600-chronometer-m0266081105100.html",
+      "https://monochrome-watches.com/mido-ocean-star-600-chronometer-2021-update-hands-on-price/"
+    ]
   }
 }

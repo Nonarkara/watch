@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { useDataset } from '../lib/dataset-context.ts'
 import { loadMarketTrends } from '../lib/catalog.ts'
 import type { Card } from '../lib/data.ts'
+import { yearsLabel } from '../lib/format.ts'
 
 type Vibe = 'all' | 'grail' | 'watching' | 'understated' | 'chronograph' | 'diver'
 
@@ -140,7 +141,7 @@ export default function Discover() {
             <dl className="mini-specs">
               <div><dt>Case</dt><dd>{card.identity.case.diameter_mm}mm · {card.identity.case.material}</dd></div>
               <div><dt>Movement</dt><dd>{movementLabel(card)}</dd></div>
-              <div><dt>Production</dt><dd>{card.identity.produced.start_year}–{card.identity.produced.end_year ?? 'present'}</dd></div>
+              <div><dt>Production</dt><dd>{yearsLabel(card.identity.produced)}</dd></div>
             </dl>
           </section>
 
@@ -198,7 +199,7 @@ function movementLabel(card: Card): string {
 function scarcitySignals(card: Card): string[] {
   const signals = [
     card.identity.produced.discontinued
-      ? `Supply is closed: production ended in ${card.identity.produced.end_year}.`
+      ? `Supply is closed: production ${card.identity.produced.end_year ? `ended in ${card.identity.produced.end_year}` : 'has ended'}.`
       : 'Supply is still open: production continues.',
   ]
   if (card.scarcity_public.limited_edition.is_limited) {

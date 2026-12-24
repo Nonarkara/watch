@@ -46,14 +46,8 @@
     {
       "date": "1989-01-01",
       "person_or_event": "GMT-Master II 16710 release",
-      "description": "The 16710 is the last aluminium-bezel GMT-Master II, running 1989-2007 with the calibre 3185/3186. It is the last GMT with a Plexi crystal on early examples and the reference most cited for the \"Coke\" / \"Pepsi\" / \"Batman\" naming.",
-      "source_url": "https://www.hodinkee.com/articles/rolex-gmt-master-ii-ref-16710-buying-guide"
-    },
-    {
-      "date": "1989-01-01",
-      "person_or_event": "GMT-Master II 16710 production",
-      "description": "The 16710 is the last aluminium-bezel GMT-Master II, running 1989-2007 with the calibre 3185/3186. Hong Kong-based GMT collectors treat the 16710 as the last \"true\" Pepsi/Coke/Batman before the ceramic-bezel era.",
-      "source_url": "https://www.hodinkee.com/articles/rolex-gmt-master-ii-ref-16710-buying-guide"
+      "description": "Rolex made the GMT-Master II 16710 from 1989 to 2007. It had a sapphire crystal, calibre 3185 (later 3186) and an aluminium bezel in Coke, Pepsi or black.",
+      "source_url": "https://www.bobswatches.com/rolex/gmt-master-ii/reference-16710-history"
     }
   ],
   "narrative": {
@@ -64,6 +58,22 @@
   "meta": {
     "curated_by": "agent-rolex",
     "curated_date": "2026-07-31",
-    "sources": []
-  }
+    "sources": [
+      "https://www.bobswatches.com/rolex/gmt-master-ii/reference-16710-history"
+    ]
+  },
+  "provenance_unsourced": [
+    {
+      "date": "1989-01-01",
+      "person_or_event": "GMT-Master II 16710 release",
+      "description": "The 16710 is the last aluminium-bezel GMT-Master II, running 1989-2007 with the calibre 3185/3186. It is the last GMT with a Plexi crystal on early examples and the reference most cited for the \"Coke\" / \"Pepsi\" / \"Batman\" naming.",
+      "source_url": "https://www.hodinkee.com/articles/rolex-gmt-master-ii-ref-16710-buying-guide"
+    },
+    {
+      "date": "1989-01-01",
+      "person_or_event": "GMT-Master II 16710 production",
+      "description": "The 16710 is the last aluminium-bezel GMT-Master II, running 1989-2007 with the calibre 3185/3186. Hong Kong-based GMT collectors treat the 16710 as the last \"true\" Pepsi/Coke/Batman before the ceramic-bezel era.",
+      "source_url": "https://www.hodinkee.com/articles/rolex-gmt-master-ii-ref-16710-buying-guide"
+    }
+  ]
 }

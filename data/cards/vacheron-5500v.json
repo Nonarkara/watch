@@ -44,10 +44,10 @@
   },
   "provenance_events": [
     {
-      "date": "2016-01-01",
+      "date": "2016-01-20",
       "person_or_event": "Overseas Chronograph",
-      "description": "Vacheron's Overseas Chronograph ref. 5500V is released alongside the 4500V at the 2016 Overseas relaunch — the brand's first chronograph in the Overseas line since 1999.",
-      "source_url": "https://www.vacheron-constantin.com/en/collections/overseas-chronograph-5500v"
+      "description": "The 5500V chronograph arrived with the updated Overseas line at SIHH 2016. It is 42.5 mm wide and uses the new calibre 5200, an automatic column-wheel chronograph with about 52 hours of power reserve.",
+      "source_url": "https://ablogtowatch.com/vacheron-constantin-overseas-chronograph-calibre-5200"
     }
   ],
   "narrative": {
@@ -59,7 +59,16 @@
     "curated_by": "agent-trinity",
     "curated_date": "2026-07-31",
     "sources": [
-      "https://www.timeandwatches.com/2016/02/sihh-2016-vacheron-constantin-overseas.html"
+      "https://www.timeandwatches.com/2016/02/sihh-2016-vacheron-constantin-overseas.html",
+      "https://ablogtowatch.com/vacheron-constantin-overseas-chronograph-calibre-5200"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2016-01-01",
+      "person_or_event": "Overseas Chronograph",
+      "description": "Vacheron's Overseas Chronograph ref. 5500V is released alongside the 4500V at the 2016 Overseas relaunch — the brand's first chronograph in the Overseas line since 1999.",
+      "source_url": "https://www.vacheron-constantin.com/en/collections/overseas-chronograph-5500v"
+    }
+  ]
 }

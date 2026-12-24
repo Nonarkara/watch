@@ -44,10 +44,10 @@
   },
   "provenance_events": [
     {
-      "date": "2023-01-01",
+      "date": "2023-03-27",
       "person_or_event": "Black Bay 54 release",
-      "description": "Tudor releases the Black Bay 54 as the brand's first sub-40mm Black Bay in steel — 37mm, 11.2mm thick, with the in-house MT5400 movement. The 54 becomes the most-cited modern Tudor in the Asian collector market, with Hong Kong, Singapore, and Tokyo ADs running short waitlists.",
-      "source_url": "https://www.tudorwatch.com/en/black-bay-54"
+      "description": "Tudor announced the Black Bay 54 at Watches and Wonders 2023. The case is 37 mm across and 11.24 mm thick, the movement is the in-house MT5400, and the design recalls Tudor's early dive watch ref. 7922.",
+      "source_url": "https://www.fratellowatches.com/introducing-the-new-tudor-black-bay-54-and-other-novelties-in-the-black-bay-line-live-pictures/"
     }
   ],
   "narrative": {
@@ -58,6 +58,17 @@
   "meta": {
     "curated_by": "agent-omega-tudor",
     "curated_date": "2026-07-31",
-    "sources": []
-  }
+    "sources": [
+      "https://www.fratellowatches.com/introducing-the-new-tudor-black-bay-54-and-other-novelties-in-the-black-bay-line-live-pictures/",
+      "https://watchesbysjx.com/2023/03/tudor-black-bay-54.html"
+    ]
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2023-01-01",
+      "person_or_event": "Black Bay 54 release",
+      "description": "Tudor releases the Black Bay 54 as the brand's first sub-40mm Black Bay in steel — 37mm, 11.2mm thick, with the in-house MT5400 movement. The 54 becomes the most-cited modern Tudor in the Asian collector market, with Hong Kong, Singapore, and Tokyo ADs running short waitlists.",
+      "source_url": "https://www.tudorwatch.com/en/black-bay-54"
+    }
+  ]
 }

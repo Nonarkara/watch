@@ -3,7 +3,7 @@
   "id": "timex-q-tw2v308",
   "identity": {
     "brand": "Timex",
-    "reference": "TW2V30800",
+    "reference": "TW2T80700",
     "name": "Q Timex Reissue",
     "nickname": "Q Timex",
     "collection": "Q Timex",
@@ -14,25 +14,38 @@
       "discontinued": false
     },
     "movement": {
-      "caliber": "mechanical hand-wind",
-      "type": "manual"
+      "caliber": "quartz",
+      "type": "quartz"
     },
     "case": {
       "diameter_mm": 38,
       "material": "stainless steel",
       "bezel": "bidirectional 12-hr (pepsi)"
     },
-    "one_liner": "The 2019 reissue of the 1979 Q Timex — a hand-wound mechanical with a Pepsi bezel and a woven stainless bracelet at under $200."
+    "one_liner": "The 2019 reissue of the 1979 Q Timex: a quartz watch with a Pepsi-colored bezel and a woven stainless-steel bracelet."
   },
   "retail": {
     "msrp_history": [
       {
-        "effective_year": 2019,
-        "price_usd": 199,
-        "source_url": "https://www.timex.com/q-timex-1979-reissue-38mm-stainless-steel-bracelet-watch/TW2V30800.html"
+        "effective_year": 2022,
+        "price_usd": 179,
+        "source_url": "https://timeandtidewatches.com/the-timex-q-is-a-watch-for-the-budget-baller-hall-of-fame/"
+      },
+      {
+        "effective_year": 2026,
+        "price_usd": 229,
+        "source_url": "https://timex.com/products/q-timex-1979-reissue-38mm-stainless-steel-bracelet-watch-tw2t80700"
       }
     ],
-    "current_msrp_usd": 199
+    "current_msrp_usd": 229,
+    "unsourced_prices": [
+      {
+        "effective_year": 2019,
+        "price_usd": 199,
+        "source_url": "https://www.timex.com/q-timex-1979-reissue-38mm-stainless-steel-bracelet-watch/TW2V30800.html",
+        "reason": "cited page does not load"
+      }
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -50,15 +63,16 @@
   },
   "provenance_events": [],
   "narrative": {
-    "story": "The Q Timex (1979) was Timex's first electronic/mechanical hybrid; the 2019 reissue is fully mechanical — a hand-wind movement with a Pepsi (red/blue) bidirectional bezel, a woven stainless-steel expansion bracelet, and a 38mm case that matches the original. The reissue was the surprise of 2019: a sub-$200 mechanical from a brand known for $40 quartz. The Q Timex is the most-cited affordable mechanical reissue and the watch a collector cites when they want 1970s design without the 1970s maintenance.",
-    "collector_notes": "The 2019 Q Timex is hand-wind only (no automatic). The woven expansion bracelet is a stretch-link design from the 1970s.",
+    "story": "Timex first released the Q Timex in 1979, a diver-inspired watch with quartz technology. The reissue arrived in 2019. It recreates the woven stainless-steel bracelet and rotating top ring, with luminescent paint and a modern quartz movement. The case is 38mm.",
+    "collector_notes": "It runs on a battery, not a hand-wound or automatic movement. The bi-directional bezel is marked for 12 hours, not 24 like a GMT-Master. The dial has a day and date window.",
     "starter_alternative": null
   },
   "meta": {
     "curated_by": "agent-global-coverage",
     "curated_date": "2026-08-04",
     "sources": [
-      "https://www.timex.com/q-timex-1979-reissue-38mm-stainless-steel-bracelet-watch/TW2V30800.html"
+      "https://timex.com/products/q-timex-1979-reissue-38mm-stainless-steel-bracelet-watch-tw2t80700",
+      "https://timeandtidewatches.com/the-timex-q-is-a-watch-for-the-budget-baller-hall-of-fame/"
     ]
   }
 }

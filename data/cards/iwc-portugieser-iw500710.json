@@ -9,12 +9,13 @@
     "collection": "Portugieser",
     "tier": "core",
     "produced": {
-      "start_year": 2000,
+      "start_year": 2017,
       "end_year": null,
-      "discontinued": false
+      "discontinued": true,
+      "end_year_note": "The sources we found say it is discontinued but give no year."
     },
     "movement": {
-      "caliber": "51011",
+      "caliber": "52010",
       "type": "automatic"
     },
     "case": {
@@ -22,17 +23,19 @@
       "material": "stainless steel",
       "bezel": "smooth polished"
     },
-    "one_liner": "The 42.3mm Portugieser Automatic with the 7-day power reserve — the most-cited IWC dress/sport watch, a watch with a railway-track dial and a Pellaton winding system."
+    "one_liner": "The 42.3mm steel Portugieser Automatic with a blue dial, a 7-day power reserve and IWC's Pellaton winding."
   },
   "retail": {
-    "msrp_history": [
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 2018,
         "price_usd": 8000,
-        "source_url": "https://www.iwc.com/us/en/watch-collections/portugieser/iw500710-portugieser-automatic.html"
+        "source_url": "https://www.iwc.com/us/en/watch-collections/portugieser/iw500710-portugieser-automatic.html",
+        "reason": "cited page does not load"
       }
-    ],
-    "current_msrp_usd": 8000
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -50,15 +53,17 @@
   },
   "provenance_events": [],
   "narrative": {
-    "story": "The IW500710 is the modern Portugieser Automatic, in production since 2000. The 51011 caliber is a Pellaton-winding automatic with a 7-day reserve, the longest in the modern IWC catalogue. The 42.3mm stainless steel case has the railway-track dial, the Arabic numerals, and the small seconds at 6 that are the Portugieser's signature. The IW500710 is the most-cited IWC dress/sport watch because the 7-day reserve and the readable dial are the two IWC features a watch collector cites when arguing IWC belongs in the haute horlogerie conversation.",
-    "collector_notes": "The Pellaton winding system is a bidirectional pawl-and-ratchet system that winds the mainspring with both directions of rotor rotation. The 7-day reserve is achieved with two barrels.",
+    "story": "IWC added the blue-dial steel IW500710 to its regular Portugieser line in 2017. The IWC-made automatic calibre 52010 has Pellaton winding and a 168-hour (7-day) power reserve. The 42.3mm watch has a railway-track chapter ring, applied Arabic numerals and leaf-shaped hands, with the power reserve at 3 o'clock, small seconds at 9 and the date at 6.",
+    "collector_notes": "The 7-day reserve comes from two barrels.",
     "starter_alternative": "tissot-prx-t137-410"
   },
   "meta": {
     "curated_by": "agent-popular-100",
     "curated_date": "2026-08-03",
     "sources": [
-      "https://www.iwc.com/us/en/watch-collections/portugieser/iw500710-portugieser-automatic.html"
+      "https://www.iwc.com/us/en/past-collections/portugieser/iw500710-portugieser-automatic.html",
+      "https://revolutionwatch.com/introducing-new-iwc-portugieser-automatic-chronograph-blue-dial/",
+      "https://www.ablogtowatch.com/iwc-portugieser-blue-dial-watches/"
     ]
   }
 }

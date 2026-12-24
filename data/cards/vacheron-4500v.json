@@ -76,10 +76,10 @@
   },
   "provenance_events": [
     {
-      "date": "2016-01-01",
-      "person_or_event": "Overseas refit",
-      "description": "Vacheron Constantin redesigns the Overseas line with the 4500V/110A — 41mm case, caliber 5100, integrated bracelet with quick-change. The \"Overseas II\" generation runs 2016-2024 and becomes the brand's competitor to the Royal Oak and Nautilus.",
-      "source_url": "https://www.vacheron-constantin.com/en/collections/overseas-4500v"
+      "date": "2016-01-20",
+      "person_or_event": "Overseas redesign",
+      "description": "Vacheron Constantin redesigned the Overseas for SIHH 2016. The three-hand 4500V has a 41 mm case and the in-house calibre 5100 with a 60-hour reserve, and straps can be swapped without tools.",
+      "source_url": "https://www.timeandwatches.com/2016/02/sihh-2016-vacheron-constantin-overseas.html"
     }
   ],
   "narrative": {
@@ -91,7 +91,16 @@
     "curated_by": "agent-trinity",
     "curated_date": "2026-07-31",
     "sources": [
-      "https://www.timeandwatches.com/2016/02/sihh-2016-vacheron-constantin-overseas.html"
+      "https://www.timeandwatches.com/2016/02/sihh-2016-vacheron-constantin-overseas.html",
+      "https://en.worldtempus.com/article/watches/trends-and-style/vacheron-constantin-overseas-return-20862.html"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2016-01-01",
+      "person_or_event": "Overseas refit",
+      "description": "Vacheron Constantin redesigns the Overseas line with the 4500V/110A — 41mm case, caliber 5100, integrated bracelet with quick-change. The \"Overseas II\" generation runs 2016-2024 and becomes the brand's competitor to the Royal Oak and Nautilus.",
+      "source_url": "https://www.vacheron-constantin.com/en/collections/overseas-4500v"
+    }
+  ]
 }

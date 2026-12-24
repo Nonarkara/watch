@@ -57,6 +57,35 @@
     },
     {
       "date": "1977-01-01",
+      "person_or_event": "222 launched",
+      "description": "Vacheron Constantin launched the 222, designed by Jorg Hysek, in 1977 for the company's 222nd anniversary. The 37 mm yellow gold version, nicknamed the Jumbo, has a tonneau-shaped case and a fluted bezel.",
+      "source_url": "https://wallpaper.com/watches-and-jewellery/vacheron-constantin-historiques-222"
+    },
+    {
+      "date": "2022-03-30",
+      "person_or_event": "Historiques 222 reissue",
+      "description": "On 30 March 2022 Vacheron Constantin reissued the 222 as a 37 mm yellow gold model in its Historiques collection. It uses the in-house self-winding calibre 2455/2.",
+      "source_url": "https://presslounge.vacheron-constantin.com/historiques-222---return-of-an-icon/"
+    }
+  ],
+  "narrative": {
+    "story": "The 222 was Vacheron's 1977 entry in the integrated-bracelet race — designed not by Genta but by a 24-year-old Jorg Hysek for the maison's 222nd anniversary, with a notched tonneau bezel and a small gold Maltese cross set into the case flank at 5 o'clock. The 2022 Historiques reissue in yellow gold reproduced it at 37mm almost line for line, down to the flank cross, on the modern caliber 2455/2. The steel version followed in 2025 at $32,000, and vintage 222s have been repriced upward in its wake.",
+    "collector_notes": "Reissue versus vintage is the whole conversation: the 4200H is a modern watch with a sapphire back and current water resistance, while original 44018 examples carry the collector premium. On the reissue, check the flank Maltese cross and bracelet taper for damage — both are expensive to make right.",
+    "starter_alternative": "tissot-prx-t137-407"
+  },
+  "meta": {
+    "curated_by": "agent-trinity",
+    "curated_date": "2026-07-31",
+    "sources": [
+      "https://www.ablogtowatch.com/new-release-vacheron-constantin-historiques-222-stainless-steel-watch/",
+      "https://hypebeast.com/2025/1/vacheron-constantin-historiques-222-4200h-222a-b934-release-info",
+      "https://wallpaper.com/watches-and-jewellery/vacheron-constantin-historiques-222",
+      "https://presslounge.vacheron-constantin.com/historiques-222---return-of-an-icon/"
+    ]
+  },
+  "provenance_unsourced": [
+    {
+      "date": "1977-01-01",
       "person_or_event": "222 designed",
       "description": "Vacheron Constantin's 222 — designed by Jörg Hysek — launches for the brand's 222nd anniversary. A 37mm gold integrated bracelet with a notched bezel at 5 o'clock, the 222 is the third of the \"Holy Trinity\" sports watches after the Royal Oak (1972) and Nautilus (1976).",
       "source_url": "https://www.vacheron-constantin.com/en/traditionnelle/historiques-222"
@@ -73,18 +102,5 @@
       "description": "Vacheron Constantin reissues the 222 as the Historiques 222 ref. 4200H/222, a 37mm yellow-gold faithful reissue with a \"Jubilee\"-style bracelet. The reissue is the brand's biggest launch of the 2020s in Asia — Hong Kong collector circles form the core of the buy-in list.",
       "source_url": "https://www.hodinkee.com/articles/vacheron-constantin-historiques-222"
     }
-  ],
-  "narrative": {
-    "story": "The 222 was Vacheron's 1977 entry in the integrated-bracelet race — designed not by Genta but by a 24-year-old Jorg Hysek for the maison's 222nd anniversary, with a notched tonneau bezel and a small gold Maltese cross set into the case flank at 5 o'clock. The 2022 Historiques reissue in yellow gold reproduced it at 37mm almost line for line, down to the flank cross, on the modern caliber 2455/2. The steel version followed in 2025 at $32,000, and vintage 222s have been repriced upward in its wake.",
-    "collector_notes": "Reissue versus vintage is the whole conversation: the 4200H is a modern watch with a sapphire back and current water resistance, while original 44018 examples carry the collector premium. On the reissue, check the flank Maltese cross and bracelet taper for damage — both are expensive to make right.",
-    "starter_alternative": "tissot-prx-t137-407"
-  },
-  "meta": {
-    "curated_by": "agent-trinity",
-    "curated_date": "2026-07-31",
-    "sources": [
-      "https://www.ablogtowatch.com/new-release-vacheron-constantin-historiques-222-stainless-steel-watch/",
-      "https://hypebeast.com/2025/1/vacheron-constantin-historiques-222-4200h-222a-b934-release-info"
-    ]
-  }
+  ]
 }

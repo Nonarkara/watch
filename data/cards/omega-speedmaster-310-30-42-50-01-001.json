@@ -50,10 +50,10 @@
   },
   "provenance_events": [
     {
-      "date": "2021-01-01",
+      "date": "2021-01-05",
       "person_or_event": "Speedmaster 3861 release",
-      "description": "The Speedmaster Moonwatch Professional with calibre 3861 — co-axial escapement, Master Chronometer, 50m water resistance — becomes the modern Moonwatch baseline, replacing the 1861 line that ran 1996-2021.",
-      "source_url": "https://www.omegawatches.com/en-us/watch-omega-speedmaster-moonwatch-professional-chronograph-42-mm-31030425001001"
+      "description": "Omega introduced the new Speedmaster Moonwatch with the hand-wound calibre 3861 in January 2021, replacing the 1861. It is a co-axial Master Chronometer with 50 m water resistance.",
+      "source_url": "https://watchesbysjx.com/2021/01/omega-speedmaster-moonwatch-master-chronometer-3861.html"
     }
   ],
   "narrative": {
@@ -68,5 +68,13 @@
       "https://www.omegawatches.com/watches/speedmaster/moonwatch/310-30-42-50-01-001",
       "https://watchesbysjx.com/2021/01/omega-speedmaster-moonwatch-master-chronometer-3861.html"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2021-01-01",
+      "person_or_event": "Speedmaster 3861 release",
+      "description": "The Speedmaster Moonwatch Professional with calibre 3861 — co-axial escapement, Master Chronometer, 50m water resistance — becomes the modern Moonwatch baseline, replacing the 1861 line that ran 1996-2021.",
+      "source_url": "https://www.omegawatches.com/en-us/watch-omega-speedmaster-moonwatch-professional-chronograph-42-mm-31030425001001"
+    }
+  ]
 }

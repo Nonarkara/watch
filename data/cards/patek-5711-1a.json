@@ -86,40 +86,28 @@
   },
   "provenance_events": [
     {
-      "date": "2021-01",
-      "person_or_event": "Discontinuation announced",
-      "description": "Patek Philippe confirmed the end of the steel 5711/1A-010 after a 15-year run, at the peak of its waitlist era. Secondary asking prices jumped within days and roughly doubled over the following year.",
-      "source_url": "https://hypebeast.com/2021/1/patek-philippe-nautilus-ref-5711-discontinued-news"
-    },
-    {
       "date": "2021-07",
       "person_or_event": "First green-dial 5711/1A-014 at auction",
       "description": "Antiquorum's Monaco sale offered the first olive-green 5711/1A-014 months after its debut; it sold at a large multiple of the $34,893 list price, confirming the post-discontinuation frenzy.",
       "source_url": "https://quillandpad.com/2021/07/28/results-first-green-dial-patek-philippe-nautilus-ref-5711-1a-014-at-antiquorums-july-2021-auction-in-monaco-plus-other-highlights/"
     },
     {
-      "date": "2006-10-01",
-      "person_or_event": "5711/1A release",
-      "description": "The 5711/1A replaces the 3700/1A as the entry steel Nautilus, with centre seconds and a slightly thicker case. It looks like a quiet update; for the next fifteen years it becomes the watch world's most-cited waitlist case study.",
-      "source_url": "https://www.patek.com/en/collection/nautilus/5811-1g"
-    },
-    {
-      "date": "2021-04-06",
-      "person_or_event": "5711/1A-018 Tiffany Blue",
-      "description": "Patek announces the last 5711 — a Tiffany-blue-dial collaboration, retailed only at Tiffany. Of 170 pieces, the final example sells for $6.5M at Phillips in December 2021 (with the final example at the Phillips 2024 New York Watch Auction X realizing $4.35M for the John Player Special).",
-      "source_url": "https://www.phillips.com/detail/patek-philippe/NY080121/37"
-    },
-    {
-      "date": "2022-01-01",
-      "person_or_event": "5711/1A discontinued",
-      "description": "Patek retires the 5711/1A at the end of 2021, replaced by the 5811/1G-001 in white gold. The 5711's exit turns what was a multi-year waitlist into a closed chapter and pushes aftermarket prices above the Tiffany-blue sale price.",
-      "source_url": "https://www.hodinkee.com/articles/the-patek-philippe-nautilus-ref-5811-1g-is-here"
-    },
-    {
       "date": "2019-06-01",
       "person_or_event": "Hong Kong Watch Auction record",
       "description": "A Patek 5711/1A-010 sells for HK$7.5M (US$960k) at the Phillips Hong Kong Watch Auction in June 2019 — the highest auction price for a 5711 at the time, and a leading indicator of the Asian market's appetite for steel Nautilus.",
       "source_url": "https://www.phillips.com/auction/090119"
+    },
+    {
+      "date": "2006-01-01",
+      "person_or_event": "5711/1A release",
+      "description": "Patek Philippe introduced the Nautilus 5711 in 2006 for the collection's 30th anniversary. It updated the original 3700 with a slightly larger profile, a sapphire display back and central sweep seconds.",
+      "source_url": "https://www.the1916company.com/pre-owned/patek-philippe/nautilus/ref-5711/"
+    },
+    {
+      "date": "2021-01-22",
+      "person_or_event": "5711/1A discontinued",
+      "description": "News broke in January 2021 that Patek Philippe was discontinuing the steel Nautilus 5711/1A-010. Its successor, the white gold 5811/1G, appeared in October 2022.",
+      "source_url": "https://hypebeast.com/2021/1/patek-philippe-nautilus-ref-5711-discontinued-news"
     }
   ],
   "narrative": {
@@ -134,7 +122,36 @@
       "https://quillandpad.com/2021/05/23/stainless-steel-patek-philippe-nautilus-market-madness-thoughts-on-the-current-market-situation-reprise/",
       "https://hypebeast.com/2021/1/patek-philippe-nautilus-ref-5711-discontinued-news",
       "https://monochrome-watches.com/introducing-patek-philippe-nautilus-5711-1a-014-green-price/",
-      "https://www.phillips.com/detail/patek-philippe/NY080124/52"
+      "https://www.phillips.com/detail/patek-philippe/NY080124/52",
+      "https://www.the1916company.com/pre-owned/patek-philippe/nautilus/ref-5711/",
+      "https://monochrome-watches.com/introducing-patek-philippe-nautilus-5811-1g-replaces-the-5711-specs-price/",
+      "https://fratellowatches.com/meet-the-new-patek-philippe-nautilus-5811-1g"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2006-10-01",
+      "person_or_event": "5711/1A release",
+      "description": "The 5711/1A replaces the 3700/1A as the entry steel Nautilus, with centre seconds and a slightly thicker case. It looks like a quiet update; for the next fifteen years it becomes the watch world's most-cited waitlist case study.",
+      "source_url": "https://www.patek.com/en/collection/nautilus/5811-1g"
+    },
+    {
+      "date": "2022-01-01",
+      "person_or_event": "5711/1A discontinued",
+      "description": "Patek retires the 5711/1A at the end of 2021, replaced by the 5811/1G-001 in white gold. The 5711's exit turns what was a multi-year waitlist into a closed chapter and pushes aftermarket prices above the Tiffany-blue sale price.",
+      "source_url": "https://www.hodinkee.com/articles/the-patek-philippe-nautilus-ref-5811-1g-is-here"
+    },
+    {
+      "date": "2021-01",
+      "person_or_event": "Discontinuation announced",
+      "description": "Patek Philippe confirmed the end of the steel 5711/1A-010 after a 15-year run, at the peak of its waitlist era. Secondary asking prices jumped within days and roughly doubled over the following year.",
+      "source_url": "https://hypebeast.com/2021/1/patek-philippe-nautilus-ref-5711-discontinued-news"
+    },
+    {
+      "date": "2021-04-06",
+      "person_or_event": "5711/1A-018 Tiffany Blue",
+      "description": "Patek announces the last 5711 — a Tiffany-blue-dial collaboration, retailed only at Tiffany. Of 170 pieces, the final example sells for $6.5M at Phillips in December 2021 (with the final example at the Phillips 2024 New York Watch Auction X realizing $4.35M for the John Player Special).",
+      "source_url": "https://www.phillips.com/detail/patek-philippe/NY080121/37"
+    }
+  ]
 }

@@ -3,15 +3,16 @@
   "id": "citizen-promaster-diver-ny0150",
   "identity": {
     "brand": "Citizen",
-    "reference": "NY0150-58E",
-    "name": "Promaster Diver",
+    "reference": "NY0150-51A",
+    "name": "Promaster Dive Automatic",
     "nickname": "Promaster",
     "collection": "Promaster",
     "tier": "attainable",
     "produced": {
       "start_year": 2019,
       "end_year": null,
-      "discontinued": false
+      "discontinued": false,
+      "start_year_unverified": true
     },
     "movement": {
       "caliber": "8204",
@@ -20,19 +21,27 @@
     "case": {
       "diameter_mm": 44,
       "material": "stainless steel",
-      "bezel": "aluminum unidirectional 60-min"
+      "bezel": "rotating, aluminum ring"
     },
-    "one_liner": "The 2019 Citizen Promaster Diver with the 8204 caliber — the affordable automatic dive watch that competes with the Seiko SKX and the Orient Kamasu at the under-$600 price point."
+    "one_liner": "An ISO-compliant Citizen automatic dive watch with a 44mm steel case, sapphire crystal and 200m water resistance."
   },
   "retail": {
     "msrp_history": [
       {
-        "effective_year": 2019,
-        "price_usd": 575,
-        "source_url": "https://www.citizenwatch.com/us/en/watch/ny0150-58e"
+        "effective_year": 2026,
+        "price_usd": 595,
+        "source_url": "https://www.citizenwatch.com/us/en/product/NY0150-51A.html"
       }
     ],
-    "current_msrp_usd": 575
+    "current_msrp_usd": 595,
+    "unsourced_prices": [
+      {
+        "effective_year": 2019,
+        "price_usd": 575,
+        "source_url": "https://www.citizenwatch.com/us/en/watch/ny0150-58e",
+        "reason": "cited page does not load"
+      }
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -50,15 +59,15 @@
   },
   "provenance_events": [],
   "narrative": {
-    "story": "The NY0150-58E is the 2019 Citizen Promaster Diver, the 44mm stainless steel automatic dive watch with the 8204 caliber (Citizen's entry automatic, hand-wind, hacking, 42-hour reserve). The 200m water resistance, the aluminum unidirectional bezel, and the day-date display are the 2019 specification. The Promaster is the most-cited modern Citizen dive watch and the watch a collector cites when they want a Japanese automatic dive watch at the under-$600 price point.",
-    "collector_notes": "The 8204 caliber is Citizen's entry automatic (no hand-wind, no hacking — wait, the 8204 is hand-wind, hacking). The Promaster line was launched in 1989 for Citizen's professional sports watches.",
+    "story": "The original version of this diving watch was used by the Italian Navy and released in 1989. The NY0150-51A brings it back in a polished style. It has a 3-piece 44mm stainless steel case and bracelet, a white dial and a black rotating bezel with an aluminum ring. The serrated bezel design was inspired by a fugu, the Japanese name for pufferfish. The watch is ISO compliant, has a screw-down crown and is water resistant to 200 meters.",
+    "collector_notes": "It runs on the automatic caliber 8204, with day and date. The crystal is sapphire.",
     "starter_alternative": "seiko-skx007"
   },
   "meta": {
     "curated_by": "agent-popular-100",
     "curated_date": "2026-08-03",
     "sources": [
-      "https://www.citizenwatch.com/us/en/watch/ny0150-58e"
+      "https://www.citizenwatch.com/us/en/product/NY0150-51A.html"
     ]
   }
 }

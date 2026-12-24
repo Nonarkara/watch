@@ -214,5 +214,61 @@
  "rolex-5513": {
   "file": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Il_primo_Rolex_Submariner_del_1953.jpg",
   "reason": "Shows the first Submariner of 1953, without crown guards."
+ },
+ "iwc-portofino-iw357404": {
+  "file": "https://upload.wikimedia.org/wikipedia/commons/1/16/IWC_Portofino_con_datario_ref._IW359201.jpg",
+  "reason": "Checked 2026-12-24: Shows the IW359201 with date, not the 34 mm IW357404."
+ },
+ "orient-bambino-v4-ra-ac0900": {
+  "file": "https://upload.wikimedia.org/wikipedia/commons/a/af/Orient_Watch_-_Bambino_%28ER24005W%29_%2829121883374%29.jpg",
+  "reason": "Checked 2026-12-24: Shows the ER24005W Bambino, not FAC08004D0."
+ },
+ "orient-kamasu-ra-aa0003": {
+  "file": "https://upload.wikimedia.org/wikipedia/commons/a/ae/ORIENT_New_Mako_Automatic_200M_Diver%27s_CEM75001B._%285921299415%29.jpg",
+  "reason": "Checked 2026-12-24: Shows the older Mako CEM75001B, not the Kamasu."
+ },
+ "citizen-promaster-diver-ny0150": {
+  "file": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Citizen_Promaster_Automatic_NY0040-09EE_Diver_200_m.jpg",
+  "reason": "Checked 2026-12-24: Shows the NY0040-09EE, not the NY0150-51A."
+ },
+ "oris-aquis-calibre-400": {
+  "file": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Oris_Aquis_Depth_Gauge.jpeg",
+  "reason": "Checked 2026-12-24: Shows the Aquis Depth Gauge, not the Aquis Calibre 400."
+ },
+ "omega-seamaster-300-2254-00": {
+  "file": "https://upload.wikimedia.org/wikipedia/commons/7/78/Omega_Seamaster_300_militare.jpg",
+  "reason": "Checked 2026-12-24: Shows a military Seamaster 300, not the Diver 300M 2254.50.00."
+ },
+ "cartier-santos-w2sa0016": {
+  "file": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Santos_de_Cartier_Galbee%2C_designed_by_Louis_Cartier%2C_1904_-_Design_Museum%2C_Kensington_-_London_-_DSC01585.jpg",
+  "reason": "Checked 2026-12-24: Shows the older Santos Galbee, not the W2SA0016."
+ },
+ "timex-expedition-tw4b272": {
+  "file": "https://upload.wikimedia.org/wikipedia/commons/2/21/Timex_Expedition_WS4.jpg",
+  "reason": "Checked 2026-12-24: Shows the digital Expedition WS4, not the analogue TW4B31500."
+ },
+ "timex-q-tw2v308": {
+  "file": "https://upload.wikimedia.org/wikipedia/commons/3/38/Timex_Q_Reissue_ref._TW2V32100.jpg",
+  "reason": "Checked 2026-12-24: Shows the TW2V32100, not the TW2T80700."
+ },
+ "rolex-126334": {
+  "file": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Rolex_Datejust_II_116334_-_2.jpg",
+  "reason": "Checked 2026-12-24: Shows a Datejust II 116334, not the 126334."
+ },
+ "rolex-1680-red": {
+  "file": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Il_primo_Rolex_Submariner_del_1953.jpg",
+  "reason": "Checked 2026-12-24: Shows the first Submariner of 1953, not a 1680."
+ },
+ "rolex-126333": {
+  "file": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Rolex_Datejust_II_116334_-_2.jpg",
+  "reason": "Checked 2026-12-24: Shows a Datejust II 116334, not the 126333."
+ },
+ "mido-ocean-star-600-chronometer": {
+  "file": "https://upload.wikimedia.org/wikipedia/commons/0/03/Mido-Ocean-Star-GMT.jpg",
+  "reason": "Checked 2026-12-24: Shows an Ocean Star GMT, not the 600 Chronometer."
+ },
+ "laurent-ferrier-galet-classic-micro-rotor": {
+  "file": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Galet_Square_Laurent_Ferrier_OnlyWatch_2015.jpg",
+  "reason": "Checked 2026-12-24: Shows a Galet Square, not the Galet Classic."
  }
 }

@@ -4,12 +4,12 @@
   "identity": {
     "brand": "Grand Seiko",
     "reference": "SBGE201",
-    "name": "Heritage Collection Spring Drive GMT",
+    "name": "Sport Collection Spring Drive GMT",
     "nickname": null,
-    "collection": "Heritage",
+    "collection": "Sport",
     "tier": "core",
     "produced": {
-      "start_year": 2014,
+      "start_year": 2017,
       "end_year": null,
       "discontinued": false
     },
@@ -18,21 +18,23 @@
       "type": "spring drive GMT"
     },
     "case": {
-      "diameter_mm": 41,
+      "diameter_mm": 44,
       "material": "stainless steel",
-      "bezel": "polished, smooth"
+      "bezel": "rotating 24-hour, sapphire-covered"
     },
-    "one_liner": "The 41mm Spring Drive GMT that became the quietest traveller's watch in the brand's catalogue — Tri-Compax dial, no rotor noise, ±1 second a day."
+    "one_liner": "A 44 mm steel Spring Drive GMT with a rotating bezel."
   },
   "retail": {
-    "msrp_history": [
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 2014,
         "price_usd": 5800,
-        "source_url": "https://www.grandseiko.com/us-en/collections/sbge201"
+        "source_url": "https://www.grandseiko.com/us-en/collections/sbge201",
+        "reason": "record corrected; the cited page does not state this price"
       }
-    ],
-    "current_msrp_usd": 5800
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -48,24 +50,36 @@
     "waitlist_evidence": [],
     "auction_appearances_5y": null
   },
-  "provenance_events": [
-    {
-      "date": "2014-01-01",
-      "person_or_event": "SBGE201 launch",
-      "description": "Grand Seiko brings Spring Drive to a 41mm GMT with the Tri-Compax sub-dial layout, the only hi-beat-quartz-accuracy Spring Drive GMT in the brand's mid-tier line.",
-      "source_url": "https://www.hodinkee.com/articles/grand-seiko-spring-drive-gmt-sbge201"
-    }
-  ],
+  "provenance_events": [],
   "narrative": {
-    "story": "The SBGE201 is the accessible Spring Drive GMT: 41mm steel, Tri-Compax sub-dial, a 9R66 movement that combines a quartz-regulated glide-wheel with mechanical mainspring for ±1 second/day accuracy. The case is 13.7mm thick.",
-    "collector_notes": "Look at the dial under low light — the polished indices and hands are hand-cut by the Shiojiri studio. Lume is exclusive to hands and 12, 3, 6, 9 markers.",
+    "story": "The SBGE201 is a 44 mm stainless steel GMT in Grand Seiko's Sport Collection. Its calibre 9R66 is an automatic Spring Drive movement with a GMT hand and a 72-hour power reserve. A sapphire glass covers the rotating bezel. With the 24-hour hand, the watch can keep three time zones.",
+    "collector_notes": null,
     "starter_alternative": null
   },
   "meta": {
     "curated_by": "agent-asia-coverage",
     "curated_date": "2026-08-02",
     "sources": [
-      "https://www.grandseiko.com/us-en/collections/sbge201"
+      "https://www.grandseiko.com/us-en/collections/sbge201",
+      "https://grand-seiko.com/au-en/special/dream9stories/vol6/3",
+      "https://www.goldsmiths.co.uk/Grand-Seiko-Spring-Drive-SBGE201/p/18400029",
+      "https://www.the1916company.com/watches/grand-seiko/sport/sbge201",
+      "https://wristcheck.com/buy/grand-seiko/grand-seiko-mastershop-edition-sbge201",
+      "https://www.watchuseek.com/threads/fs-grand-seiko-sbge201-gmt-spring-drive-worn-4-times.4576747/"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2014-01-01",
+      "person_or_event": "SBGE201 launch",
+      "description": "Grand Seiko brings Spring Drive to a 41mm GMT with the Tri-Compax sub-dial layout, the only hi-beat-quartz-accuracy Spring Drive GMT in the brand's mid-tier line.",
+      "source_url": "https://www.hodinkee.com/articles/grand-seiko-spring-drive-gmt-sbge201"
+    },
+    {
+      "date": "2017-01-01",
+      "person_or_event": "SBGE201 launch",
+      "description": "The SBGE201 is a 44 mm stainless steel Spring Drive GMT with calibre 9R66 and a 72-hour power reserve. Wristcheck lists its launch year as 2017.",
+      "source_url": "https://wristcheck.com/buy/grand-seiko/grand-seiko-mastershop-edition-sbge201"
+    }
+  ]
 }

@@ -84,14 +84,8 @@
     {
       "date": "1962-01-01",
       "person_or_event": "Submariner 5513 release",
-      "description": "The 5513 runs 1962-1989 — the longest-running no-date Submariner reference, and the watch most associated with the British Ministry of Defence issue Submariners of the 1970s.",
-      "source_url": "https://www.hodinkee.com/articles/rolex-submariner-5513-buying-guide"
-    },
-    {
-      "date": "1962-01-01",
-      "person_or_event": "Submariner 5513 production",
-      "description": "The 5513 runs 1962-1989 — the longest-running no-date Submariner reference, and the watch most associated with the British Ministry of Defence issue Submariners of the 1970s. The Hong Kong vintage market trades 5513s heavily.",
-      "source_url": "https://www.hodinkee.com/articles/rolex-submariner-5513-buying-guide"
+      "description": "Rolex made the no-date Submariner 5513 from 1962 until 1989. Military versions, known as MilSubs, went to British forces in the 1970s.",
+      "source_url": "https://teddybaldassarre.com/en-int/blogs/watches/rolex-5513-submariner-review"
     }
   ],
   "narrative": {
@@ -104,7 +98,23 @@
     "curated_date": "2026-07-31",
     "sources": [
       "https://onlineonly.christies.com/s/watches-online-new-york-edit/rolex-stainless-steel-submariner-wristwatch-ref-5513-315/285402",
-      "https://www.phillips.com/detail/rolex/216051"
+      "https://www.phillips.com/detail/rolex/216051",
+      "https://teddybaldassarre.com/en-int/blogs/watches/rolex-5513-submariner-review",
+      "https://phillips.com/detail/rolex/NY080121/81"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "1962-01-01",
+      "person_or_event": "Submariner 5513 release",
+      "description": "The 5513 runs 1962-1989 — the longest-running no-date Submariner reference, and the watch most associated with the British Ministry of Defence issue Submariners of the 1970s.",
+      "source_url": "https://www.hodinkee.com/articles/rolex-submariner-5513-buying-guide"
+    },
+    {
+      "date": "1962-01-01",
+      "person_or_event": "Submariner 5513 production",
+      "description": "The 5513 runs 1962-1989 — the longest-running no-date Submariner reference, and the watch most associated with the British Ministry of Defence issue Submariners of the 1970s. The Hong Kong vintage market trades 5513s heavily.",
+      "source_url": "https://www.hodinkee.com/articles/rolex-submariner-5513-buying-guide"
+    }
+  ]
 }

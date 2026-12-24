@@ -131,9 +131,10 @@ export default function Dossier() {
           <div className="spec-row"><dt>Produced</dt><dd className="mono">{yearsLabel(c.identity.produced)}{c.identity.produced.discontinued ? ' · DISCONTINUED' : ' · IN PRODUCTION'}</dd></div>
           <div className="spec-row"><dt>Caliber</dt><dd className="mono">{c.identity.movement.caliber} · {c.identity.movement.type}</dd></div>
           <div className="spec-row"><dt>Case</dt><dd className="mono">{c.identity.case.diameter_mm != null && `${c.identity.case.diameter_mm}MM · `}{c.identity.case.material.toUpperCase()}</dd></div>
-          <div className="spec-row"><dt>Bezel</dt><dd className="mono">{c.identity.case.bezel.toUpperCase()}</dd></div>
-          {msrpNow != null && <div className="spec-row"><dt>{c.retail.current_msrp_usd != null ? 'Retail' : 'Final retail'}</dt>
-            <dd className="mono">{usd(msrpNow)}{c.retail.msrp_history[0] && c.retail.msrp_history[0].price_usd !== msrpNow ? ` · LAUNCH ${usd(c.retail.msrp_history[0].price_usd)} (${c.retail.msrp_history[0].effective_year})` : ''}</dd></div>}
+          {c.identity.case.bezel && <div className="spec-row"><dt>Bezel</dt><dd className="mono">{c.identity.case.bezel.toUpperCase()}</dd></div>}
+          {c.retail.price_withheld && <div className="spec-row"><dt>Retail</dt><dd>Not shown. We found no source that states it.</dd></div>}
+          {msrpNow != null && <div className="spec-row"><dt>{c.retail.current_msrp_usd != null ? 'Retail' : `List price, ${c.retail.msrp_history.at(-1)?.effective_year}`}</dt>
+            <dd className="mono">{usd(msrpNow)}{c.retail.msrp_history[0] && c.retail.msrp_history[0].price_usd !== msrpNow ? ` · ${usd(c.retail.msrp_history[0].price_usd)} IN ${c.retail.msrp_history[0].effective_year}` : ''}</dd></div>}
           {c.scarcity_public.limited_edition.is_limited && <div className="spec-row"><dt>Edition</dt>
             <dd className="mono">{c.scarcity_public.limited_edition.stated_size ? `LIMITED · ${c.scarcity_public.limited_edition.stated_size.toLocaleString()} PIECES` : 'LIMITED · SIZE NOT STATED'}</dd></div>}
         </dl>
@@ -328,7 +329,7 @@ export default function Dossier() {
                 <span className={'val big' + (premium.value < 0 ? ' neg' : '')}>{pct(premium.value)}</span>
                 <span className="note mono">{premium.vs?.toUpperCase()} · {usd(premium.msrp_usd!)}</span>
                 {premium.stale_baseline && (
-                  <span className="note amber">Still in production — current list price not on record, so the real premium is smaller.</span>
+                  <span className="note amber">Current list price not on record.</span>
                 )}
               </>
             ) : (

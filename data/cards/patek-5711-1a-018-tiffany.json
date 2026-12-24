@@ -47,15 +47,6 @@
         "comparable": false
       },
       {
-        "date": "2024-04-01",
-        "price_usd": 225794,
-        "venue": "sothebys",
-        "url": "https://www.sothebys.com/en/auctions/ecatalogue/lot.sothebys.hk24010.html",
-        "condition": "Recorded as olive green, not Tiffany Blue; the legacy link could not be verified as an exact lot.",
-        "box_papers": "full_set",
-        "comparable": false
-      },
-      {
         "date": "2026-06-13",
         "price_usd": 266700,
         "venue": "phillips",
@@ -204,6 +195,15 @@
           "original_currency": "CHF",
           "original_display": "CHF165,100"
         }
+      },
+      {
+        "date": "2024-04-01",
+        "price_usd": 225794,
+        "venue": "sothebys",
+        "url": "https://www.sothebys.com/en/auctions/ecatalogue/lot.sothebys.hk24010.html",
+        "condition": "Recorded as olive green, not Tiffany Blue; the legacy link could not be verified as an exact lot.",
+        "box_papers": "full_set",
+        "comparable": false
       }
     ],
     "listing_observations": []

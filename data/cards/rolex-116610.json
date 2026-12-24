@@ -27,12 +27,20 @@
   "retail": {
     "msrp_history": [
       {
-        "effective_year": 2010,
-        "price_usd": 8250,
-        "source_url": "https://www.rolex.com/watches/submariner/m116610ln-0001"
+        "effective_year": 2013,
+        "price_usd": 8550,
+        "source_url": "https://www.ablogtowatch.com/rolex-submariner-114060-116610-watch-review/"
       }
     ],
-    "current_msrp_usd": null
+    "current_msrp_usd": null,
+    "unsourced_prices": [
+      {
+        "effective_year": 2010,
+        "price_usd": 8250,
+        "source_url": "https://www.rolex.com/watches/submariner/m116610ln-0001",
+        "reason": "cited page does not load"
+      }
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -50,7 +58,7 @@
   },
   "provenance_events": [],
   "narrative": {
-    "story": "The 116610 ran for ten years and was sold as the Submariner Date (116610LN black, 116610LV \"Hulk\" green) and the no-date 114060. The Cerachrom bezel (introduced 2010) was a major upgrade from the earlier aluminum bezels — virtually scratchproof and color-stable. The 3135 caliber is the workhorse Rolex automatic of the 2000s-2010s. The 116610 was the last 40mm Submariner; the 2020 126610LN and 126610LV are 41mm with the calibre 3230. The 116610 holds value well on the secondary market because the 40mm case is now the vintage-size reference.",
+    "story": "The 116610 ran from 2010 to 2020 as the 40mm Submariner Date: the black 116610LN and the green 116610LV. Its Cerachrom ceramic bezel insert is virtually scratchproof. It used the calibre 3135. The current Submariner Date, the 126610LN, is 41mm with the calibre 3235.",
     "collector_notes": "",
     "starter_alternative": "tudor-bb-79230n"
   },
@@ -58,7 +66,9 @@
     "curated_by": "agent-popular-100",
     "curated_date": "2026-08-03",
     "sources": [
-      "https://www.rolex.com/watches/submariner/m116610ln-0001"
+      "https://www.bobswatches.com/rolex-blog/watch-review/116610ln-rolex-submariner-review.html",
+      "https://www.rolex.com/en-us/watches/submariner/m126610ln-0001",
+      "https://www.ablogtowatch.com/rolex-submariner-114060-116610-watch-review/"
     ]
   }
 }

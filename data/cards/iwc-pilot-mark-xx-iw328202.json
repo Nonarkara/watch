@@ -27,12 +27,20 @@
   "retail": {
     "msrp_history": [
       {
-        "effective_year": 2022,
-        "price_usd": 4900,
-        "source_url": "https://www.iwc.com/us/en/watch-collections/pilot-watches/iw328202-pilot-s-watch-mark-xx.html"
+        "effective_year": 2026,
+        "price_usd": 6900,
+        "source_url": "https://www.iwc.com/us-en/watches/pilot-watches/iw328202-pilots-watch-mark-xx"
       }
     ],
-    "current_msrp_usd": 4900
+    "current_msrp_usd": 6900,
+    "unsourced_prices": [
+      {
+        "effective_year": 2022,
+        "price_usd": 4900,
+        "source_url": "https://www.iwc.com/us/en/watch-collections/pilot-watches/iw328202-pilot-s-watch-mark-xx.html",
+        "reason": "cited page does not load"
+      }
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -58,7 +66,7 @@
     "curated_by": "agent-popular-100",
     "curated_date": "2026-08-03",
     "sources": [
-      "https://www.iwc.com/us/en/watch-collections/pilot-watches/iw328202-pilot-s-watch-mark-xx.html"
+      "https://www.iwc.com/us-en/watches/pilot-watches/iw328202-pilots-watch-mark-xx"
     ]
   }
 }

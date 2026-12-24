@@ -3,13 +3,13 @@
   "id": "maurice-lacroix-aikon-automatic",
   "identity": {
     "brand": "Maurice Lacroix",
-    "reference": "AI6007-SS002-330-1",
+    "reference": "AI6008-SS002-330-1",
     "name": "Maurice Lacroix Aikon Automatic 42",
     "nickname": "Aikon",
     "collection": "Aikon",
     "tier": "core",
     "produced": {
-      "start_year": 2016,
+      "start_year": 2018,
       "end_year": null,
       "discontinued": false
     },
@@ -20,19 +20,32 @@
     "case": {
       "diameter_mm": 42,
       "material": "stainless steel",
-      "bezel": "fixed stainless with engraved \"Clous de Paris\" pattern"
+      "bezel": "fixed brushed stainless with six polished arms"
     },
-    "one_liner": "The Maurice Lacroix Aikon is the Swiss integrated-bracelet sports watch Asian collectors buy instead of an entry-level Royal Oak — the casework is the same supplier as AP's steel sports line."
+    "one_liner": "A 42mm Swiss steel sports watch with an integrated bracelet, an automatic movement and a six-arm bezel."
   },
   "retail": {
     "msrp_history": [
       {
-        "effective_year": 2016,
-        "price_usd": 2400,
-        "source_url": "https://www.mauricelacroix.com/en-us/aikon-automatic-42mm-ai6007-ss002-330-1"
+        "effective_year": 2018,
+        "price_usd": 1990,
+        "source_url": "https://www.ablogtowatch.com/maurice-lacroix-aikon-automatic-watch/"
+      },
+      {
+        "effective_year": 2026,
+        "price_usd": 2800,
+        "source_url": "https://www.mauricelacroix.com/us_en/watches/watches-aikon/watches-aikon-automatic/aikon-automatic-date-42mm/AI6008-SS002-330-1.html"
       }
     ],
-    "current_msrp_usd": 2400
+    "current_msrp_usd": 2800,
+    "unsourced_prices": [
+      {
+        "effective_year": 2016,
+        "price_usd": 2400,
+        "source_url": "https://www.mauricelacroix.com/en-us/aikon-automatic-42mm-ai6007-ss002-330-1",
+        "reason": "cited page does not load"
+      }
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -50,8 +63,8 @@
   },
   "provenance_events": [],
   "narrative": {
-    "story": "The Aikon is Maurice Lacroix's most-photographed case — a 42mm steel integrated-bracelet sports watch with the brand's \"Clous de Paris\" hobnail pattern on the bezel. The line is the brand's most successful in Asia, where it sells as the Swiss alternative to an entry-level Audemars Piguet Royal Oak. The case uses the same case-supplier (Les Artisans Boîtiers) that supplies Audemars Piguet's steel sports line — which is why the finishing reads as AP-adjacent at one-fifth the price. Maurice Lacroix is one of the last Swiss independent-brand holdouts that has not been acquired by a group.",
-    "collector_notes": "The Clous de Paris pattern is hobnail-engraved on the bezel, not stamped — visible under loupe. The bracelet is integrated, no end-links, with brushed and polished surfaces. The movement is decorated (Geneva stripes, blued screws) but not COSC certified.",
+    "story": "The Aikon is a 42mm steel sports watch with an integrated bracelet and a Clou de Paris pattern on the dial. Maurice Lacroix introduced the Aikon collection in 2016, based on a 1990s Calypso design. The automatic three-hand version followed in 2018.",
+    "collector_notes": "The Clou de Paris pattern is on the dial, not the bezel. The bracelet is integrated and has a quick-change system. The movement is decorated with Geneva stripes and perlage.",
     "starter_alternative": "tissot-prx-t137-407"
   },
   "media": [],
@@ -59,6 +72,14 @@
     "curated_date": "2026-08-04",
     "curated_by": "agent-thai-global",
     "methodology_version": 4,
-    "sources": []
+    "sources": [
+      "https://monochrome-watches.com/maurice-lacroix-aikon-automatic-39mm/",
+      "https://www.watches-of-switzerland.co.uk/Maurice-Lacroix-Aikon-Automatic-Date-42mm-Mens-Watch-Black-AI6008+SS002+330+1/p/17500437",
+      "https://www.mastersintime.com/maurice-lacroix-aikon-automatic-swiss-made-automatic-watch-with-date-ai6008-ss002-330-1.htm",
+      "https://monochrome-watches.com/maurice-lacroix-introduces-automatic-accessible-versions-aikon/",
+      "https://www.ablogtowatch.com/maurice-lacroix-aikon-automatic-watch/",
+      "https://watchesbysjx.com/2015/07/dksh-maurice-lacroix-sale.html",
+      "https://www.mauricelacroix.com/us_en/watches/watches-aikon/watches-aikon-automatic/aikon-automatic-date-42mm/AI6008-SS002-330-1.html"
+    ]
   }
 }

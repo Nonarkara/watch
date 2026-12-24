@@ -10,7 +10,9 @@ export function saleWindowLabel(months: number | null): string {
   return `${years} ${years === 1 ? 'year' : 'years'}`;
 }
 
-export function yearsLabel(p: { start_year: number; end_year: number | null }): string {
+export function yearsLabel(p: { start_year: number; start_year_unverified?: boolean; end_year: number | null; discontinued?: boolean }): string {
+  if (p.start_year_unverified) return 'Start year not verified';
+  if (p.discontinued && !p.end_year) return `From ${p.start_year}`;
   return p.end_year ? `${p.start_year}–${p.end_year}` : `${p.start_year}–`;
 }
 

@@ -18,21 +18,29 @@
       "type": "automatic"
     },
     "case": {
-      "diameter_mm": 39.8,
-      "material": "stainless steel",
-      "bezel": "eight-screw polished"
+      "diameter_mm": 35.1,
+      "material": "stainless steel and 18K yellow gold",
+      "bezel": "18K yellow gold, with screws"
     },
-    "one_liner": "The 2018 Santos de Cartier in stainless steel with the QuickSwitch bracelet — the first Cartier sport watch with the bracelet-and-strap interchange system."
+    "one_liner": "The medium Santos de Cartier in steel with an 18K yellow gold bezel, automatic calibre 1847 MC and QuickSwitch bracelet and strap."
   },
   "retail": {
     "msrp_history": [
       {
-        "effective_year": 2018,
-        "price_usd": 7250,
-        "source_url": "https://www.cartier.com/en-us/collections/watches/men-s-watches/santos-de-cartier/w2sa0016-santos-de-cartier-watch"
+        "effective_year": 2026,
+        "price_usd": 12900,
+        "source_url": "https://www.cartier.com/en-us/CRW2SA0016.html"
       }
     ],
-    "current_msrp_usd": 7250
+    "current_msrp_usd": 12900,
+    "unsourced_prices": [
+      {
+        "effective_year": 2018,
+        "price_usd": 7250,
+        "source_url": "https://www.cartier.com/en-us/collections/watches/men-s-watches/santos-de-cartier/w2sa0016-santos-de-cartier-watch",
+        "reason": "cited page does not load"
+      }
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -50,7 +58,7 @@
   },
   "provenance_events": [],
   "narrative": {
-    "story": "The 2018 Santos de Cartier is the modern reissue of the 1904 Santos (the first men's wristwatch, designed by Louis Cartier for his friend Alberto Santos-Dumont). The 39.8mm case, the 1847 MC caliber, and the QuickSwitch bracelet (allows swapping the bracelet for a strap without tools) are the 2018 redesign. The Santos is the most-cited Cartier sport watch of the 2020s and the watch a collector cites when they want a steel sport watch that is not a Royal Oak or a Nautilus.",
+    "story": "Cartier dates the Santos to 1904, when Louis Cartier made a watch so that the aviator Alberto Santos Dumont could tell the time while flying. The line had a major makeover at SIHH 2018. The W2SA0016 is the medium model, 35.1mm wide, with a steel case, an 18K yellow gold bezel and the automatic calibre 1847 MC. QuickSwitch lets the owner change between the steel bracelet and the calfskin strap, and SmartLink adjusts the bracelet.",
     "collector_notes": "",
     "starter_alternative": "tissot-prx-t137-410"
   },
@@ -58,7 +66,8 @@
     "curated_by": "agent-popular-100",
     "curated_date": "2026-08-03",
     "sources": [
-      "https://www.cartier.com/en-us/collections/watches/men-s-watches/santos-de-cartier/w2sa0016-santos-de-cartier-watch"
+      "https://www.cartier.com/en-us/CRW2SA0016.html",
+      "https://watchesbysjx.com/2018/07/hands-on-with-the-cartier-santos-2018-edition.html"
     ]
   }
 }

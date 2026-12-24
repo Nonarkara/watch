@@ -84,6 +84,14 @@ function mediaFor(card) {
 
 const markGone = (e) => (shared.dead_links.has(e.source_url) ? { ...e, source_gone: true } : e);
 
+// A price nobody could source stays in the record file (retail.unsourced_prices)
+// and never reaches the page or the scores; the page says it was held back.
+const publicRetail = ({ unsourced_prices, ...retail }) => ({
+  ...retail,
+  msrp_history: retail.msrp_history.map(markGone),
+  ...(unsourced_prices?.length && !retail.msrp_history.length ? { price_withheld: true } : {}),
+});
+
 const cardDir = join(ROOT, "data/cards");
 const files = readdirSync(cardDir).filter((f) => f.endsWith(".json") && !shared.withdrawn[f.slice(0, -5)]).sort();
 const identityFiles = new Map();
@@ -112,7 +120,8 @@ for (const f of files) {
   // Real, cited sales of a different configuration — shown, never averaged.
   // The native result and the FX date basis travel together. Legacy fuzzy
   // matches inherited the auction opening date, not the verified lot date.
-  const variants = card.market_evidence.comps.filter((c) => !isComparable(c))
+  // a side sale whose lot page is gone stays on record and off the page
+  const variants = card.market_evidence.comps.filter((c) => !isComparable(c) && !shared.dead_links.has(c.url))
     .sort((a, b) => b.price_usd - a.price_usd)
     .map(({ date, price_usd, venue, url, condition, fx_conversion, fuzzy_match, date_source_url }) => {
       const date_basis = date_source_url ? 'lot_date'
@@ -140,7 +149,7 @@ for (const f of files) {
     identity: card.identity,
     brand_context: brandContext(card.identity.brand),
     media: mediaFor(card),
-    retail: { ...card.retail, msrp_history: card.retail.msrp_history.map(markGone) },
+    retail: publicRetail(card.retail),
     scarcity_public: {
       limited_edition: card.scarcity_inputs.limited_edition,
       discontinued: card.identity.produced.discontinued,

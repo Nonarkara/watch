@@ -19,20 +19,28 @@
     },
     "case": {
       "diameter_mm": 42,
-      "material": "stainless steel",
-      "bezel": "smooth polished (crown guard integrated)"
+      "material": "stainless steel and 18K rose gold",
+      "bezel": "18K rose gold"
     },
-    "one_liner": "The 42mm Ballon Bleu in stainless steel — Cartier's 2007 reference for a round dress watch with the integrated crown guard. The most-cited modern Cartier round dress watch."
+    "one_liner": "The 42mm Ballon Bleu in steel with an 18K rose gold bezel and crown, a silvered guilloché dial and an automatic movement."
   },
   "retail": {
     "msrp_history": [
       {
-        "effective_year": 2018,
-        "price_usd": 7050,
-        "source_url": "https://www.cartier.com/en-us/collections/watches/men-s-watches/ballon-bleu/w2bb0034-ballon-bleu-de-cartier-watch"
+        "effective_year": 2026,
+        "price_usd": 14700,
+        "source_url": "https://www.watchesofswitzerland.com/products/cartier-ballon-bleu-w2bb0034-17310901"
       }
     ],
-    "current_msrp_usd": 7050
+    "current_msrp_usd": 14700,
+    "unsourced_prices": [
+      {
+        "effective_year": 2018,
+        "price_usd": 7050,
+        "source_url": "https://www.cartier.com/en-us/collections/watches/men-s-watches/ballon-bleu/w2bb0034-ballon-bleu-de-cartier-watch",
+        "reason": "cited page does not load"
+      }
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -50,7 +58,7 @@
   },
   "provenance_events": [],
   "narrative": {
-    "story": "The Ballon Bleu is the 2007 reference that added a round dress watch to the Cartier family. The 42mm stainless steel case, the integrated crown guard with the blue cabochon, and the 1847 MC caliber are the modern specification. The Ballon Bleu is the most-cited Cartier round dress watch because the case design (a circle within a circle, with the crown integrated into the case middle) is the most-cited Cartier design of the 2010s-2020s.",
+    "story": "Cartier introduced the Ballon Bleu line in 2007, with a rounded case and a blue cabochon crown inside a protective arch. The W2BB0034 is a 42mm two-tone version: a steel case with an 18K rose gold bezel and crown, a silvered guilloché dial, an automatic movement and an interchangeable two-tone bracelet.",
     "collector_notes": "",
     "starter_alternative": "tissot-prx-t137-410"
   },
@@ -58,7 +66,9 @@
     "curated_by": "agent-popular-100",
     "curated_date": "2026-08-03",
     "sources": [
-      "https://www.cartier.com/en-us/collections/watches/men-s-watches/ballon-bleu/w2bb0034-ballon-bleu-de-cartier-watch"
+      "https://www.tourneau.com/watches/cartier/ballon-bleu-de-cartier-42-mm-w2bb0034-CAR0120469.html",
+      "https://www.sothebys.com/en/articles/the-complete-guide-to-the-cartier-ballon-bleu",
+      "https://www.watchesofswitzerland.com/products/cartier-ballon-bleu-w2bb0034-17310901"
     ]
   }
 }

@@ -10,8 +10,8 @@
     "tier": "trinity",
     "produced": {
       "start_year": 2015,
-      "end_year": null,
-      "discontinued": false
+      "end_year": 2020,
+      "discontinued": true
     },
     "movement": {
       "caliber": "CHR 29-535 PS",
@@ -22,17 +22,25 @@
       "material": "Platinum 950",
       "bezel": "smooth polished"
     },
-    "one_liner": "The 41mm platinum split-seconds chronograph with a blue enamel dial — the first Patek in-house column-wheel split-seconds (CHR 29-535 PS, 2010 caliber) and the most-cited modern Patek chronograph at the $200,000 price point."
+    "one_liner": "The 41mm platinum split-seconds chronograph with a black enamel dial, introduced in 2015."
   },
   "retail": {
     "msrp_history": [
       {
-        "effective_year": 2018,
-        "price_usd": 215000,
-        "source_url": "https://www.patek.com/en/collection/grand-complications-5370p-001"
+        "effective_year": 2015,
+        "price_usd": 249200,
+        "source_url": "https://www.watchcollectinglifestyle.com/home/insider-introducing-the-new-patek-philippe-split-seconds-chronograph-ref-5370p-001-a-stunning-timepiece-with-black-enamel-dial-and-breguet-numerals"
       }
     ],
-    "current_msrp_usd": 215000
+    "current_msrp_usd": null,
+    "unsourced_prices": [
+      {
+        "effective_year": 2018,
+        "price_usd": 215000,
+        "source_url": "https://www.patek.com/en/collection/grand-complications-5370p-001",
+        "reason": "cited page does not load"
+      }
+    ]
   },
   "market_evidence": {
     "comps": [
@@ -80,15 +88,16 @@
   },
   "provenance_events": [],
   "narrative": {
-    "story": "The 5370P is the modern replacement for the 5004P. The CHR 29-535 PS caliber is the first Patek in-house column-wheel chronograph with a split-seconds mechanism; the column wheel is visible through the case back. The 41mm platinum case, the blue enamel dial, and the two-level sub-dial layout are the visual signature. The 5370P is the most-cited modern Patek grand complication chronograph and the watch a collector cites when arguing Patek's chronograph engineering is at the top of the Swiss industry.",
-    "collector_notes": "The 5370P is the first Patek chronograph with a blue enamel dial; enamel is one of the most fragile dial-making processes and is hand-fired at 800°C.",
+    "story": "The 5370P-001 arrived at Baselworld 2015 in a 41mm platinum case with a black enamel dial and applied Breguet numerals. Its CHR 29-535 PS is a split-seconds chronograph calibre first used in the 5204 of 2012. In 2020 the blue-dial 5370P-011 replaced it.",
+    "collector_notes": "",
     "starter_alternative": "rolex-126500ln"
   },
   "meta": {
     "curated_by": "agent-popular-100",
     "curated_date": "2026-08-03",
     "sources": [
-      "https://www.patek.com/en/collection/grand-complications-5370p-001"
+      "https://www.watchcollectinglifestyle.com/home/insider-introducing-the-new-patek-philippe-split-seconds-chronograph-ref-5370p-001-a-stunning-timepiece-with-black-enamel-dial-and-breguet-numerals",
+      "https://watchesbysjx.com/2020/07/patek-philippe-5370p-011-split-seconds-chronograph-review.html"
     ]
   }
 }

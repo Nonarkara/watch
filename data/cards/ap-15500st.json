@@ -52,8 +52,8 @@
     {
       "date": "2019-01-01",
       "person_or_event": "15500ST launch",
-      "description": "The 15500ST replaces the 15400ST with a thinner bezel, broader indices, and caliber 4302. The visual update is subtle; the 15500ST runs 2019–2022 as the modern 41mm Royal Oak workhorse.",
-      "source_url": "https://www.audemarspiguet.com/com/en/collections/royal-oak-15500st"
+      "description": "Audemars Piguet launched the Royal Oak 15500 in 2019 to replace the 15400. The case stayed at 41 mm and the movement changed to calibre 4302.",
+      "source_url": "https://revolutionwatch.com/hands-on-with-the-audemars-piguet-royal-oak-ref-15500/"
     }
   ],
   "narrative": {
@@ -66,7 +66,15 @@
     "curated_date": "2026-07-31",
     "sources": [
       "https://professionalwatches.com/introducing-the-audemars-piguet-royal-oak-15500/",
-      "https://www.audemarspiguet.com/com/en/collections/royal-oak-15500st"
+      "https://revolutionwatch.com/hands-on-with-the-audemars-piguet-royal-oak-ref-15500/"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2019-01-01",
+      "person_or_event": "15500ST launch",
+      "description": "The 15500ST replaces the 15400ST with a thinner bezel, broader indices, and caliber 4302. The visual update is subtle; the 15500ST runs 2019–2022 as the modern 41mm Royal Oak workhorse.",
+      "source_url": "https://www.audemarspiguet.com/com/en/collections/royal-oak-15500st"
+    }
+  ]
 }

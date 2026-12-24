@@ -29,8 +29,7 @@
     "current_msrp_usd": null
   },
   "market_evidence": {
-    "comps": [
-    ],
+    "comps": [],
     "listing_observations": []
   },
   "scarcity_inputs": {
@@ -45,10 +44,10 @@
   },
   "provenance_events": [
     {
-      "date": "2012-01-01",
+      "date": "2012-03-08",
       "person_or_event": "Submariner 114060 no-date",
-      "description": "Rolex updates the no-date Submariner to the 114060 — 40mm, ceramic bezel, caliber 3130. The reference runs 2012-2020 before being replaced by the 124060. Becomes the most-cited modern Submariner baseline.",
-      "source_url": "https://www.hodinkee.com/articles/rolex-submariner-114060-buying-guide"
+      "description": "Rolex presented the 114060 at Baselworld 2012, replacing the 14060M. It brought a Cerachrom ceramic bezel, a 40 mm case and a solid-link bracelet with Glidelock extension, and kept calibre 3130.",
+      "source_url": "https://watchesbysjx.com/2012/03/introducing-the-new-rolex-submariner-no-date-ref-114060.html"
     }
   ],
   "narrative": {
@@ -59,6 +58,16 @@
   "meta": {
     "curated_by": "agent-rolex",
     "curated_date": "2026-07-31",
-    "sources": []
-  }
+    "sources": [
+      "https://watchesbysjx.com/2012/03/introducing-the-new-rolex-submariner-no-date-ref-114060.html"
+    ]
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2012-01-01",
+      "person_or_event": "Submariner 114060 no-date",
+      "description": "Rolex updates the no-date Submariner to the 114060 — 40mm, ceramic bezel, caliber 3130. The reference runs 2012-2020 before being replaced by the 124060. Becomes the most-cited modern Submariner baseline.",
+      "source_url": "https://www.hodinkee.com/articles/rolex-submariner-114060-buying-guide"
+    }
+  ]
 }

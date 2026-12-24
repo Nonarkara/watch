@@ -46,8 +46,8 @@
     {
       "date": "2009-01-01",
       "person_or_event": "Zeitwerk launch",
-      "description": "A. Lange & Söhne's Zeitwerk debuts as a digital-display watch with three jumping numerals and a constant-force escapement. The piece becomes the brand's most-photographed haute horlogerie statement — the \"piano\" numerals visible across the dial at every angle.",
-      "source_url": "https://www.alange-soehne.com/en/collection/zeitwerk"
+      "description": "A. Lange & Söhne presented the first Zeitwerk in 2009. It shows hours and minutes with large jumping numerals and uses a constant-force escapement.",
+      "source_url": "https://press.alange-soehne.com/the-new-zeitwerk/"
     }
   ],
   "narrative": {
@@ -60,7 +60,16 @@
     "curated_date": "2026-07-31",
     "sources": [
       "https://www.alange-soehne.com/eu-en/timepieces/zeitwerk/zeitwerk/zeitwerk-in-750-white-gold-140-029",
-      "https://everywatch.com/a-lange-sohne/140029/watch-9142612"
+      "https://everywatch.com/a-lange-sohne/140029/watch-9142612",
+      "https://press.alange-soehne.com/the-new-zeitwerk/"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2009-01-01",
+      "person_or_event": "Zeitwerk launch",
+      "description": "A. Lange & Söhne's Zeitwerk debuts as a digital-display watch with three jumping numerals and a constant-force escapement. The piece becomes the brand's most-photographed haute horlogerie statement — the \"piano\" numerals visible across the dial at every angle.",
+      "source_url": "https://www.alange-soehne.com/en/collection/zeitwerk"
+    }
+  ]
 }

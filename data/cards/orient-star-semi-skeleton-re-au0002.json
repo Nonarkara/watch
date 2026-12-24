@@ -3,18 +3,18 @@
   "id": "orient-star-semi-skeleton-re-au0002",
   "identity": {
     "brand": "Orient",
-    "reference": "RE-AU0002L00B",
-    "name": "Orient Star Semi-Skeleton",
+    "reference": "RE-AV0002S00B",
+    "name": "Orient Star Classic Semi Skeleton",
     "nickname": null,
     "collection": "Orient Star",
     "tier": "attainable",
     "produced": {
-      "start_year": 2020,
+      "start_year": 2019,
       "end_year": null,
       "discontinued": false
     },
     "movement": {
-      "caliber": "F6N47",
+      "caliber": "F6F42",
       "type": "automatic"
     },
     "case": {
@@ -22,17 +22,25 @@
       "material": "stainless steel",
       "bezel": "smooth polished"
     },
-    "one_liner": "The higher-tier Orient Star with a semi-skeleton open heart — the gateway to Japanese manufacture watchmaking at the sub-$700 price point."
+    "one_liner": "A 40mm Orient Star automatic with an open heart, a power reserve indicator and a champagne dial."
   },
   "retail": {
     "msrp_history": [
       {
         "effective_year": 2020,
-        "price_usd": 695,
-        "source_url": "https://orientwatch.jp/en/collections/orient-star/"
+        "price_usd": 800,
+        "source_url": "https://web.archive.org/web/20201112000808id_/https://www.orientwatchusa.com/products/re-av0002s00b"
       }
     ],
-    "current_msrp_usd": 695
+    "current_msrp_usd": null,
+    "unsourced_prices": [
+      {
+        "effective_year": 2020,
+        "price_usd": 695,
+        "source_url": "https://orientwatch.jp/en/collections/orient-star/",
+        "reason": "cited page does not load"
+      }
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -50,15 +58,16 @@
   },
   "provenance_events": [],
   "narrative": {
-    "story": "The Orient Star line sits above the standard Orient range in finish, movement decoration, and case execution. The Semi-Skeleton exposes part of the in-house F6N47 caliber through an open-heart window at 9 o'clock. The 40mm case, sapphire crystal with anti-reflective coating, and 50-hour reserve put it in direct competition with entry Seiko Presage and Tissot. In the Asian market it is the watch a buyer chooses when they want mechanical watchmaking with visible decoration at the sub-$700 tier.",
-    "collector_notes": "The F6N47 is a decorated version of the F6 series with a semi-skeleton bridge. Orient Star models are assembled in Japan, unlike the standard Orient range.",
+    "story": "Orient's US blog announced the Classic Semi Skeleton in January 2019. The dial has an open heart, a power reserve indicator and a small-seconds register. The RE-AV0002S00B has a 40mm stainless steel case, a champagne dial and a black leather strap.",
+    "collector_notes": "Caliber F6F42 hand-winds and hacks, with about 50 hours of power reserve. The crystal is domed mineral, not sapphire. Water resistance is 50m.",
     "starter_alternative": null
   },
   "meta": {
     "curated_by": "agent-global-coverage",
     "curated_date": "2026-08-04",
     "sources": [
-      "https://orientwatch.jp/en/collections/orient-star/"
+      "https://web.archive.org/web/20190817181739id_/https://www.orientwatchusa.com/blogs/orient-blog/stay-classy-with-this-new-orient-star-semi-skeleton",
+      "https://web.archive.org/web/20201112000808id_/https://www.orientwatchusa.com/products/re-av0002s00b"
     ]
   }
 }

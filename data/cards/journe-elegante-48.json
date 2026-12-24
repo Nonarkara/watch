@@ -9,7 +9,7 @@
     "collection": "Élégante",
     "tier": "haute",
     "produced": {
-      "start_year": 2015,
+      "start_year": 2016,
       "end_year": null,
       "discontinued": false
     },
@@ -20,9 +20,9 @@
     "case": {
       "diameter_mm": 48,
       "material": "titanium",
-      "bezel": "brushed titanium, Tortue-shaped"
+      "bezel": "titanium with exposed screws"
     },
-    "one_liner": "F.P. Journe's electro-mechanical movement, self-adjusting to a wearer's activity by shutting the motor down when the watch is left stationary and resetting hands the shortest path on pickup."
+    "one_liner": "A titanium quartz watch whose hands stop when it rests and return to the right time when it is worn."
   },
   "retail": {
     "msrp_history": [],
@@ -42,17 +42,10 @@
     "waitlist_evidence": [],
     "auction_appearances_5y": null
   },
-  "provenance_events": [
-    {
-      "date": "2014-01-01",
-      "person_or_event": "Élégante 48mm",
-      "description": "F.P. Journe's Élégante is the brand's first (and only) quartz watch — but with a movement that stops when the watch is set down for a few minutes, preserving battery life. The Élégante reissue in 2023 brings a redesigned case and a 5-year battery claim.",
-      "source_url": "https://www.fpjourne.com/en/collections/ladies/elegante"
-    }
-  ],
+  "provenance_events": [],
   "narrative": {
-    "story": "The Élégante houses a Journe-designed electro-mechanical movement rather than a conventional quartz or automatic caliber: a motor drives the hands, but a motion sensor cuts power when the watch sits still for roughly 20 minutes, extending battery life to years rather than months, and the hands re-synchronize to the correct time by the shortest path when the watch moves again. The 48mm Tortue-shaped case is oversized relative to most of Journe's catalog, built to carry the movement rather than to read as a sport or dress reference.",
-    "collector_notes": "The Titalyt-coated titanium version, with its matte black ceramic-hardened finish, trades at a premium to the plain titanium case; buyers confirm which coating is present since photos at typical resolution can make the two look similar.",
+    "story": "F.P. Journe introduced the quartz Élégante in 2014 and added the 48 mm version in 2016. Its calibre 1210 goes into standby after 30 minutes at rest: the hands stop while the movement keeps time. When the watch is worn again, the hands return to the correct time. SJX gives a battery life of eight to ten years with daily use, or 18 years in standby. The titanium case is 40 mm wide, 48 mm long and 7.35 mm high.",
+    "collector_notes": null,
     "starter_alternative": null
   },
   "meta": {
@@ -60,7 +53,22 @@
     "curated_date": "2026-07-31",
     "sources": [
       "https://www.fpjourne.com/en/collection/elegante-collection/elegante-48-mm-titanium",
-      "https://www.yourwatchhub.com/f-p-journe/f-p-journe-elegante-48-mm-titalyt-most-expensive-quartz/"
+      "https://www.yourwatchhub.com/f-p-journe/f-p-journe-elegante-48-mm-titalyt-most-expensive-quartz/",
+      "https://watchesbysjx.com/2016/02/hands-on-with-the-elegante-48-mm-f-p-journes-quartz-sports-watch-for-men.html"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2014-01-01",
+      "person_or_event": "Élégante 48mm",
+      "description": "F.P. Journe's Élégante is the brand's first (and only) quartz watch — but with a movement that stops when the watch is set down for a few minutes, preserving battery life. The Élégante reissue in 2023 brings a redesigned case and a 5-year battery claim.",
+      "source_url": "https://www.fpjourne.com/en/collections/ladies/elegante"
+    },
+    {
+      "date": "2016-01-01",
+      "person_or_event": "Élégante 48mm",
+      "description": "F.P. Journe introduced the quartz Élégante in 2014 as a ladies' watch and added a 48 mm men's version in 2016. Its calibre 1210 goes into standby after 30 minutes at rest while still keeping time.",
+      "source_url": "https://watchesbysjx.com/2016/02/hands-on-with-the-elegante-48-mm-f-p-journes-quartz-sports-watch-for-men.html"
+    }
+  ]
 }

@@ -44,10 +44,10 @@
   },
   "provenance_events": [
     {
-      "date": "2021-01-01",
+      "date": "2021-08-09",
       "person_or_event": "PRX 40 Powermatic 80",
-      "description": "Tissot reissues the 1978 PRX with a 40mm case, integrated bracelet, and Powermatic 80 movement. The 2021 reissue is the most-cited modern Tissot at its price point and one of the most-recommended entry luxury steel sports watches.",
-      "source_url": "https://www.tissot.com/en-us/watches/t-classic/t137-407-11-051-00"
+      "description": "In August 2021 Tissot added a 40 mm PRX with the Powermatic 80 automatic movement to the quartz model launched earlier. The design goes back to a 1978 Tissot with an integrated bracelet.",
+      "source_url": "https://www.swatchgroup.com/en/services/archive/2021/tissot-prx-powermatic-80"
     }
   ],
   "narrative": {
@@ -59,7 +59,18 @@
     "curated_by": "main-session",
     "curated_date": "2026-07-31",
     "sources": [
-      "https://www.tissotwatches.com/en-us/t1374071104100.html"
+      "https://www.tissotwatches.com/en-us/t1374071104100.html",
+      "https://www.swatchgroup.com/en/services/archive/2021/tissot-prx-powermatic-80",
+      "https://professionalwatches.com/tissot-prx-powermatic-80/",
+      "https://hypebeast.com/2021/8/tissot-prx-powermatic-80-gets-automatic-movement-upgrade"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2021-01-01",
+      "person_or_event": "PRX 40 Powermatic 80",
+      "description": "Tissot reissues the 1978 PRX with a 40mm case, integrated bracelet, and Powermatic 80 movement. The 2021 reissue is the most-cited modern Tissot at its price point and one of the most-recommended entry luxury steel sports watches.",
+      "source_url": "https://www.tissot.com/en-us/watches/t-classic/t137-407-11-051-00"
+    }
+  ]
 }

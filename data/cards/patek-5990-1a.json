@@ -82,12 +82,6 @@
   },
   "provenance_events": [
     {
-      "date": "2014-01-01",
-      "person_or_event": "5990/1A launch",
-      "description": "Patek adds the Travel Time complication to the Nautilus chrono case — a dual time display with day/night indicators at 3 and 9, flyback chronograph, on the CH 28-520 C FUS caliber. The 5990/1A becomes the most-asked steel Nautilus of the late 2010s.",
-      "source_url": "https://www.patek.com/en/collection/nautilus/5990-1a"
-    },
-    {
       "date": "2024-03-12",
       "person_or_event": "Phillips Geneva Online sale",
       "description": "A 2019 5990/1A-001 with certificate and full set sells at the Phillips Geneva Sessions Spring 2024 online auction for CHF 88,900 (with premium), inside the high estimate.",
@@ -95,9 +89,9 @@
     },
     {
       "date": "2014-01-01",
-      "person_or_event": "Nautilus Travel Time Chronograph",
-      "description": "Patek releases the 5990/1A — the Travel Time Chronograph version of the 5980, with a dual-time display and a flyback chronograph. The 5990/1A becomes the most-cited Asian Patek chronograph of the 2010s, with a multi-year waitlist at Hong Kong ADs.",
-      "source_url": "https://www.patek.com/en/collection/nautilus/5990-1a"
+      "person_or_event": "5990/1A launch",
+      "description": "Patek Philippe launched the 5990/1A in 2014 to replace the 5980/1A. It adds a second time zone to the flyback chronograph, with day/night indications for local and home time, in the calibre CH 28-520 C FUS.",
+      "source_url": "https://phillips.com/detail/patek-philippe/HK080123/803"
     }
   ],
   "narrative": {
@@ -108,6 +102,23 @@
   "meta": {
     "curated_by": "agent-trinity",
     "curated_date": "2026-07-31",
-    "sources": []
-  }
+    "sources": [
+      "https://phillips.com/detail/patek-philippe/HK080123/803",
+      "https://www.patek.com/en/collection/nautilus/5990-1A-011"
+    ]
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2014-01-01",
+      "person_or_event": "5990/1A launch",
+      "description": "Patek adds the Travel Time complication to the Nautilus chrono case — a dual time display with day/night indicators at 3 and 9, flyback chronograph, on the CH 28-520 C FUS caliber. The 5990/1A becomes the most-asked steel Nautilus of the late 2010s.",
+      "source_url": "https://www.patek.com/en/collection/nautilus/5990-1a"
+    },
+    {
+      "date": "2014-01-01",
+      "person_or_event": "Nautilus Travel Time Chronograph",
+      "description": "Patek releases the 5990/1A — the Travel Time Chronograph version of the 5980, with a dual-time display and a flyback chronograph. The 5990/1A becomes the most-cited Asian Patek chronograph of the 2010s, with a multi-year waitlist at Hong Kong ADs.",
+      "source_url": "https://www.patek.com/en/collection/nautilus/5990-1a"
+    }
+  ]
 }

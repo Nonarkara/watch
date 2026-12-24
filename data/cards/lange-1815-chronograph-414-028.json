@@ -46,8 +46,8 @@
     {
       "date": "2004-01-01",
       "person_or_event": "1815 Chronograph launch",
-      "description": "A. Lange & Söhne's 1815 Chronograph is the second chronograph in the modern Lange line, distinguished by its pulsometer scale and \"telemeter\" engraving on the case flank. The calibre L951.0 carries the 1815 family's traditional typography and the classic Lange outsize date.",
-      "source_url": "https://www.alange-soehne.com/en/collection/1815/1815-chronograph"
+      "description": "A. Lange & Söhne added the 1815 Chronograph to the 1815 family in 2004, with calibre L951.0, adapted from the Datograph's movement without the big date. A black-dial white gold version with a pulsometer scale, ref. 414.028, followed in 2017.",
+      "source_url": "https://press.alange-soehne.com/1815-chronograph/"
     }
   ],
   "narrative": {
@@ -60,7 +60,18 @@
     "curated_date": "2026-07-31",
     "sources": [
       "https://www.europeanwatch.com/blog/a-lange-sohne-1815-chronograph-ref-414-028-review",
-      "https://watchcharts.com/watch_model/12430-a-lange-sohne-1815-chronograph-414-028/overview"
+      "https://watchcharts.com/watch_model/12430-a-lange-sohne-1815-chronograph-414-028/overview",
+      "https://press.alange-soehne.com/1815-chronograph/",
+      "https://www.fratellowatches.com/meeting-my-grail-the-a-lange-sohne-1815-chronograph/",
+      "https://timetransformed.com/2017/08/03/lange-sohne-1815-chronograph-black-dial-pulsometer/"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2004-01-01",
+      "person_or_event": "1815 Chronograph launch",
+      "description": "A. Lange & Söhne's 1815 Chronograph is the second chronograph in the modern Lange line, distinguished by its pulsometer scale and \"telemeter\" engraving on the case flank. The calibre L951.0 carries the 1815 family's traditional typography and the classic Lange outsize date.",
+      "source_url": "https://www.alange-soehne.com/en/collection/1815/1815-chronograph"
+    }
+  ]
 }

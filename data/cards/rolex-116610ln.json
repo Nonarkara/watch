@@ -29,8 +29,7 @@
     "current_msrp_usd": null
   },
   "market_evidence": {
-    "comps": [
-    ],
+    "comps": [],
     "listing_observations": []
   },
   "scarcity_inputs": {
@@ -47,8 +46,8 @@
     {
       "date": "2010-01-01",
       "person_or_event": "Ceramic Submariner 116610LN",
-      "description": "The 116610LN is the last \"Maxi\" 40mm ceramic Submariner Date, with caliber 3135, running 2010-2020. After it, the line moves to 41mm with the 126610LN.",
-      "source_url": "https://www.hodinkee.com/articles/rolex-submariner-ref-116610-ln"
+      "description": "Rolex released the 116610LN in 2010 with calibre 3135. It was the first steel Submariner Date with a black ceramic bezel, and the last at 40 mm before the move to 41 mm in 2020.",
+      "source_url": "https://www.sothebys.com/en/buy/_rolex-submariner-reference-116610ln-92de"
     }
   ],
   "narrative": {
@@ -59,6 +58,17 @@
   "meta": {
     "curated_by": "agent-rolex",
     "curated_date": "2026-07-31",
-    "sources": []
-  }
+    "sources": [
+      "https://www.sothebys.com/en/buy/_rolex-submariner-reference-116610ln-92de",
+      "https://www.luxurybazaar.com/brands/rolex/116610ln/"
+    ]
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2010-01-01",
+      "person_or_event": "Ceramic Submariner 116610LN",
+      "description": "The 116610LN is the last \"Maxi\" 40mm ceramic Submariner Date, with caliber 3135, running 2010-2020. After it, the line moves to 41mm with the 126610LN.",
+      "source_url": "https://www.hodinkee.com/articles/rolex-submariner-ref-116610-ln"
+    }
+  ]
 }

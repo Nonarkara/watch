@@ -44,10 +44,10 @@
   },
   "provenance_events": [
     {
-      "date": "2022-03-01",
+      "date": "2022-10-18",
       "person_or_event": "5811/1G-001 launch",
-      "description": "Patek releases the 5811/1G-001 in white gold as the formal successor to the steel 5711/1A. Same 40mm Nautilus silhouette, now in 18k white gold at roughly $95,000 retail. Demand outstrips the steel version's waitlist at launch.",
-      "source_url": "https://www.patek.com/en/collection/nautilus/5811-1g"
+      "description": "Patek Philippe introduced the white gold Nautilus 5811/1G in October 2022 as the successor to the discontinued steel 5711/1A. The case grew from 40 to 41 mm.",
+      "source_url": "https://fratellowatches.com/meet-the-new-patek-philippe-nautilus-5811-1g"
     }
   ],
   "narrative": {
@@ -59,7 +59,17 @@
     "curated_by": "agent-trinity",
     "curated_date": "2026-07-31",
     "sources": [
-      "https://www.patek.com/en/collection/nautilus/5811-1G-001"
+      "https://www.patek.com/en/collection/nautilus/5811-1G-001",
+      "https://fratellowatches.com/meet-the-new-patek-philippe-nautilus-5811-1g",
+      "https://monochrome-watches.com/introducing-patek-philippe-nautilus-5811-1g-replaces-the-5711-specs-price/"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2022-03-01",
+      "person_or_event": "5811/1G-001 launch",
+      "description": "Patek releases the 5811/1G-001 in white gold as the formal successor to the steel 5711/1A. Same 40mm Nautilus silhouette, now in 18k white gold at roughly $95,000 retail. Demand outstrips the steel version's waitlist at launch.",
+      "source_url": "https://www.patek.com/en/collection/nautilus/5811-1g"
+    }
+  ]
 }

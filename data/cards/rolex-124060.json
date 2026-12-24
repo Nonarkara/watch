@@ -40,8 +40,7 @@
     "current_msrp_usd": null
   },
   "market_evidence": {
-    "comps": [
-    ],
+    "comps": [],
     "listing_observations": []
   },
   "scarcity_inputs": {
@@ -58,8 +57,8 @@
     {
       "date": "2020-09-01",
       "person_or_event": "124060 release",
-      "description": "Rolex grows the no-date Submariner from 40mm to 41mm in the 124060, with caliber 3230. The size increase is the headline; the dial proportions and case profile are recognisably the same family.",
-      "source_url": "https://www.hodinkee.com/articles/rolex-submariner-ref-124060"
+      "description": "Rolex introduced the 124060 no-date Submariner in September 2020. It grew from 40 mm to 41 mm and moved to calibre 3230.",
+      "source_url": "https://timeandtidewatches.com/?p=7835"
     }
   ],
   "narrative": {
@@ -72,7 +71,17 @@
     "curated_date": "2026-07-31",
     "sources": [
       "https://www.hodinkee.com/articles/rolex-submariner-ref-124060-41mm-new-release",
-      "https://professionalwatches.com/rolex-increased-prices-in-2022/"
+      "https://professionalwatches.com/rolex-increased-prices-in-2022/",
+      "https://timeandtidewatches.com/?p=7835",
+      "https://watchesbysjx.com/2020/09/rolex-submariner-41-mm.html"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2020-09-01",
+      "person_or_event": "124060 release",
+      "description": "Rolex grows the no-date Submariner from 40mm to 41mm in the 124060, with caliber 3230. The size increase is the headline; the dial proportions and case profile are recognisably the same family.",
+      "source_url": "https://www.hodinkee.com/articles/rolex-submariner-ref-124060"
+    }
+  ]
 }

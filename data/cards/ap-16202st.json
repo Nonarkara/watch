@@ -70,14 +70,8 @@
     {
       "date": "2022-01-01",
       "person_or_event": "16202ST \"Jumbo\" Extra-Thin",
-      "description": "Audemars Piguet releases the 16202ST as the modern-day descendant of the 15202ST. The new caliber 7121 with a full rotor replaces the Frédéric Piguet-derived 2121, marking the first new movement architecture in the \"Jumbo\" line in fifty years.",
-      "source_url": "https://www.hodinkee.com/articles/the-new-audemars-piguet-royal-oak-jumbo-extra-thin-reference-16202st"
-    },
-    {
-      "date": "2022-01-01",
-      "person_or_event": "16202ST Jumbo release",
-      "description": "Audemars Piguet releases the 16202ST as the modern-day descendant of the 15202ST Jumbo Extra-Thin. The new calibre 7121 (full rotor) replaces the Frédéric Piguet-derived 2121, marking the first new movement architecture in the \"Jumbo\" line in fifty years. Hong Kong collector demand drives the secondary market at MSRP-plus.",
-      "source_url": "https://www.hodinkee.com/articles/the-new-audemars-piguet-royal-oak-jumbo-extra-thin-reference-16202st"
+      "description": "Audemars Piguet introduced the Royal Oak \"Jumbo\" Extra-Thin 16202 for the model's 50th anniversary. Its new calibre 7121 replaced the 2120/2121 movement in service since 1972.",
+      "source_url": "https://watchesbysjx.com/2022/01/audemars-piguet-royal-oak-jumbo-16202.html"
     }
   ],
   "narrative": {
@@ -90,7 +84,22 @@
     "curated_date": "2026-07-31",
     "sources": [
       "https://professionalwatches.com/royal-oak-jumbo-16202/",
-      "https://monochrome-watches.com/complete-history-of-the-audemars-piguet-royal-oak-jumbo-series-5402-14802-15002-15202-16202-review/"
+      "https://monochrome-watches.com/complete-history-of-the-audemars-piguet-royal-oak-jumbo-series-5402-14802-15002-15202-16202-review/",
+      "https://watchesbysjx.com/2022/01/audemars-piguet-royal-oak-jumbo-16202.html"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2022-01-01",
+      "person_or_event": "16202ST \"Jumbo\" Extra-Thin",
+      "description": "Audemars Piguet releases the 16202ST as the modern-day descendant of the 15202ST. The new caliber 7121 with a full rotor replaces the Frédéric Piguet-derived 2121, marking the first new movement architecture in the \"Jumbo\" line in fifty years.",
+      "source_url": "https://www.hodinkee.com/articles/the-new-audemars-piguet-royal-oak-jumbo-extra-thin-reference-16202st"
+    },
+    {
+      "date": "2022-01-01",
+      "person_or_event": "16202ST Jumbo release",
+      "description": "Audemars Piguet releases the 16202ST as the modern-day descendant of the 15202ST Jumbo Extra-Thin. The new calibre 7121 (full rotor) replaces the Frédéric Piguet-derived 2121, marking the first new movement architecture in the \"Jumbo\" line in fifty years. Hong Kong collector demand drives the secondary market at MSRP-plus.",
+      "source_url": "https://www.hodinkee.com/articles/the-new-audemars-piguet-royal-oak-jumbo-extra-thin-reference-16202st"
+    }
+  ]
 }

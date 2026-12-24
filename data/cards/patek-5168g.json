@@ -70,8 +70,8 @@
     {
       "date": "2017-01-01",
       "person_or_event": "Aquanaut 5168G launch",
-      "description": "Patek stretches the Aquanaut case to 42.2mm for the 5168G, the largest Aquanaut at launch and the first in white gold. The embossed checkerboard dial reads as a cleaner Nautilus-adjacent sports watch.",
-      "source_url": "https://www.patek.com/en/collection/aquanaut/5168g"
+      "description": "Patek Philippe presented the 42.2 mm Aquanaut 5168G, nicknamed \"Jumbo\", at Baselworld 2017 for the line's 20th anniversary. It was the first Aquanaut with a white gold case and a gradient midnight blue dial.",
+      "source_url": "https://en.worldtempus.com/article/patek-philippe-aquanaut-ref-5168-g-23902.html"
     }
   ],
   "narrative": {
@@ -83,7 +83,16 @@
     "curated_by": "agent-trinity",
     "curated_date": "2026-07-31",
     "sources": [
-      "https://www.luxurybazaar.com/grey-market/patek-philippe-aquanaut-price-guide-how-much-does-an-aquanaut-cost/"
+      "https://www.luxurybazaar.com/grey-market/patek-philippe-aquanaut-price-guide-how-much-does-an-aquanaut-cost/",
+      "https://en.worldtempus.com/article/patek-philippe-aquanaut-ref-5168-g-23902.html"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2017-01-01",
+      "person_or_event": "Aquanaut 5168G launch",
+      "description": "Patek stretches the Aquanaut case to 42.2mm for the 5168G, the largest Aquanaut at launch and the first in white gold. The embossed checkerboard dial reads as a cleaner Nautilus-adjacent sports watch.",
+      "source_url": "https://www.patek.com/en/collection/aquanaut/5168g"
+    }
+  ]
 }

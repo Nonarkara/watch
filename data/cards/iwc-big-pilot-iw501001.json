@@ -46,8 +46,8 @@
     {
       "date": "2002-01-01",
       "person_or_event": "Big Pilot reissue",
-      "description": "IWC reissues the 1940s Beobachtungsuhr (B-Uhr) pilot's watch as the Big Pilot's Watch 5002 (later 5007, 5010) in 2002. The 46.2mm case, conical crown, and onion-style hands establish the modern \"Big Pilot\" aesthetic that runs to the present.",
-      "source_url": "https://www.iwc.com/en/collection/pilot-s-watches"
+      "description": "IWC introduced the Big Pilot's Watch ref. IW5002 at Baselworld 2002. It reinterpreted the ref. 431, a military observation watch IWC began making in 1940.",
+      "source_url": "https://monochrome-watches.com/complete-history-of-the-iwc-big-pilot-collection-evergreen-in-depth/"
     }
   ],
   "narrative": {
@@ -59,7 +59,17 @@
     "curated_by": "agent-cjzi",
     "curated_date": "2026-07-31",
     "sources": [
-      "https://en.wikipedia.org/wiki/IWC_Schaffhausen"
+      "https://en.wikipedia.org/wiki/IWC_Schaffhausen",
+      "https://monochrome-watches.com/complete-history-of-the-iwc-big-pilot-collection-evergreen-in-depth/",
+      "https://watchesbysjx.com/2021/09/history-iwc-pilots-watches.html"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2002-01-01",
+      "person_or_event": "Big Pilot reissue",
+      "description": "IWC reissues the 1940s Beobachtungsuhr (B-Uhr) pilot's watch as the Big Pilot's Watch 5002 (later 5007, 5010) in 2002. The 46.2mm case, conical crown, and onion-style hands establish the modern \"Big Pilot\" aesthetic that runs to the present.",
+      "source_url": "https://www.iwc.com/en/collection/pilot-s-watches"
+    }
+  ]
 }

@@ -97,18 +97,16 @@ export function marketEstimate(comps, buildDate) {
 // (b) Premium to retail %
 // The baseline must describe itself honestly. Three cases, never conflated:
 //   current price on record            -> "current retail"
-//   discontinued, last price on record -> "final retail (YEAR)"
-//   still in production, only an old price on record -> "YEAR retail", and the limitation
+//   no current price, only an older one (discontinued or not) -> "YEAR retail", and the limitation
 //     says the current list price is missing, because a premium measured against a stale
 //     baseline overstates the gap for any watch whose retail price has since risen.
-export function premiumToRetail(estimate, retail, discontinued) {
+export function premiumToRetail(estimate, retail) {
   const last = retail.msrp_history.at(-1);
   const msrpEntry = retail.current_msrp_usd != null
     ? { price: retail.current_msrp_usd, vs: "current retail", stale: false }
     : last
       ? { price: last.price_usd,
-          vs: discontinued ? `final retail (${last.effective_year})` : `${last.effective_year} retail`,
-          stale: !discontinued, year: last.effective_year }
+          vs: `${last.effective_year} retail`, stale: true, year: last.effective_year }
       : null;
   if (!msrpEntry) return { value: null, reason: "no_msrp", limitation: "No published MSRP on record." };
   if (estimate.value == null) return { value: null, reason: estimate.reason, limitation: "No market estimate to compare." };
@@ -343,7 +341,7 @@ export function resellabilityIndex(comps, buildDate, confidence) {
 export function computeAll(card, shared, buildDate) {
   const comps = recordedThrough(card.market_evidence.comps.filter(isComparable), buildDate);
   const estimate = marketEstimate(comps, buildDate);
-  const premium = premiumToRetail(estimate, card.retail, card.identity.produced.discontinued);
+  const premium = premiumToRetail(estimate, card.retail);
   const change_1y = priceChange(comps, buildDate, 1, shared.cpi);
   const change_5y = priceChange(comps, buildDate, 5, shared.cpi);
   const scarcity = scarcityIndex(card, shared.brand_production, buildDate);

@@ -112,14 +112,8 @@
     {
       "date": "2023-03-27",
       "person_or_event": "126500LN launch",
-      "description": "Rolex releases the 126500LN at Watches and Wonders 2023 — same 40mm case but a redesigned bezel, new indices, and the calibre 4131 (a 4130 derivative with a thinner chronometer escapement). The new model is the Daytona baseline from 2023 onward.",
-      "source_url": "https://www.hodinkee.com/articles/rolex-daytona-ref-126500ln"
-    },
-    {
-      "date": "2023-03-27",
-      "person_or_event": "126500LN release",
-      "description": "Rolex releases the 126500LN at Watches and Wonders 2023 — same 40mm case but a redesigned bezel, new indices, and the calibre 4131 (a 4130 derivative with a thinner chronometer escapement). The new model is the Daytona baseline from 2023 onward. Hong Kong ADs form a multi-year waitlist on the 126500LN through 2023-2024.",
-      "source_url": "https://www.hodinkee.com/articles/rolex-daytona-ref-126500ln"
+      "description": "Rolex introduced the 126500LN at Watches and Wonders 2023. It keeps a 40 mm diameter in a slimmer case, adds a protective outer ring to the ceramic bezel, and uses calibre 4131 with a Chronergy escapement.",
+      "source_url": "https://watchesbysjx.com/2023/03/rolex-cosmograph-daytona-126500.html"
     }
   ],
   "narrative": {
@@ -133,7 +127,23 @@
     "sources": [
       "https://professionalwatches.com/the-next-generation-rolex-daytona/",
       "https://atlasluxury.us/rolex-price-guide-2025/",
-      "https://www.hodinkee.com/articles/the-new-rolex-daytona-with-redesigned-case-and-new-caliber-4131-reference-126500"
+      "https://www.hodinkee.com/articles/the-new-rolex-daytona-with-redesigned-case-and-new-caliber-4131-reference-126500",
+      "https://watchesbysjx.com/2023/03/rolex-cosmograph-daytona-126500.html",
+      "https://monochrome-watches.com/hands-on-review-steel-rolex-daytona-126500ln-everything-that-changed-specs-price"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2023-03-27",
+      "person_or_event": "126500LN launch",
+      "description": "Rolex releases the 126500LN at Watches and Wonders 2023 — same 40mm case but a redesigned bezel, new indices, and the calibre 4131 (a 4130 derivative with a thinner chronometer escapement). The new model is the Daytona baseline from 2023 onward.",
+      "source_url": "https://www.hodinkee.com/articles/rolex-daytona-ref-126500ln"
+    },
+    {
+      "date": "2023-03-27",
+      "person_or_event": "126500LN release",
+      "description": "Rolex releases the 126500LN at Watches and Wonders 2023 — same 40mm case but a redesigned bezel, new indices, and the calibre 4131 (a 4130 derivative with a thinner chronometer escapement). The new model is the Daytona baseline from 2023 onward. Hong Kong ADs form a multi-year waitlist on the 126500LN through 2023-2024.",
+      "source_url": "https://www.hodinkee.com/articles/rolex-daytona-ref-126500ln"
+    }
+  ]
 }

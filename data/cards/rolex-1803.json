@@ -93,16 +93,10 @@
   },
   "provenance_events": [
     {
-      "date": "1971-01-01",
+      "date": "1959-01-01",
       "person_or_event": "Day-Date 1803",
-      "description": "The 1803 runs 1971-1978 as the last Day-Date with a Plexi crystal and matte dial option. Vintage Day-Date collecting centres on the 1803 / 18038 / 18238 series — the watch Roger Moore and the 1970s \"presidential\" signal.",
-      "source_url": "https://www.hodinkee.com/articles/vintage-rolex-day-date-buying-guide"
-    },
-    {
-      "date": "1971-01-01",
-      "person_or_event": "Day-Date 1803 production",
-      "description": "The Rolex Day-Date 1803 runs 1971-1978 as the last Day-Date with a Plexi crystal and matte dial option. Vintage Day-Date collecting centres on the 1803/18038/18238 series — a watch Roger Moore and 1970s Hong Kong magnates wore as the \"presidential\" signal.",
-      "source_url": "https://www.hodinkee.com/articles/vintage-rolex-day-date-buying-guide"
+      "description": "The 36 mm Day-Date 1803 dates from the late 1950s and ran until the 18038 replaced it in 1978. It has an acrylic crystal and no quickset for the day or date.",
+      "source_url": "https://www.bobswatches.com/rolex-blog/watch-review/reviews-10k-rolex-day-date-reference-1803.html"
     }
   ],
   "narrative": {
@@ -115,7 +109,23 @@
     "curated_date": "2026-07-31",
     "sources": [
       "https://onlineonly.christies.com/s/christies-watches-online-time-spring/day-date-ref-1803-14/26398",
-      "https://onlineonly.christies.com/s/christies-watches-online-swiss-icons/rolex-day-date-ref-1803-172/56372"
+      "https://onlineonly.christies.com/s/christies-watches-online-swiss-icons/rolex-day-date-ref-1803-172/56372",
+      "https://www.bobswatches.com/rolex-blog/watch-review/reviews-10k-rolex-day-date-reference-1803.html",
+      "https://beckertime.com/blog/the-rolex-day-date-ref-1803/"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "1971-01-01",
+      "person_or_event": "Day-Date 1803",
+      "description": "The 1803 runs 1971-1978 as the last Day-Date with a Plexi crystal and matte dial option. Vintage Day-Date collecting centres on the 1803 / 18038 / 18238 series — the watch Roger Moore and the 1970s \"presidential\" signal.",
+      "source_url": "https://www.hodinkee.com/articles/vintage-rolex-day-date-buying-guide"
+    },
+    {
+      "date": "1971-01-01",
+      "person_or_event": "Day-Date 1803 production",
+      "description": "The Rolex Day-Date 1803 runs 1971-1978 as the last Day-Date with a Plexi crystal and matte dial option. Vintage Day-Date collecting centres on the 1803/18038/18238 series — a watch Roger Moore and 1970s Hong Kong magnates wore as the \"presidential\" signal.",
+      "source_url": "https://www.hodinkee.com/articles/vintage-rolex-day-date-buying-guide"
+    }
+  ]
 }

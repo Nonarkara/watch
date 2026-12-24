@@ -75,16 +75,10 @@
   },
   "provenance_events": [
     {
-      "date": "2018-05-31",
-      "person_or_event": "Pepsi re-release at Baselworld",
-      "description": "Rolex re-releases the GMT-Master II Pepsi (126710BLRO) on a Jubilee bracelet at Baselworld 2018 — the first Pepsi since the 116710BLRO was discontinued in 2018. The release drives a 12-month waitlist at ADs in Hong Kong, Singapore, and Tokyo.",
-      "source_url": "https://www.hodinkee.com/articles/rolex-gmt-master-ii-pepsi-126710blro-baselworld-2018"
-    },
-    {
-      "date": "2018-05-31",
-      "person_or_event": "Pepsi 126710BLRO on Jubilee",
-      "description": "Rolex releases the 126710BLRO Pepsi on a five-link Jubilee bracelet — the first Pepsi GMT-Master II on Jubilee since 2005. The reference becomes the most-cited Asian-market Rolex of the 2020s, with Hong Kong, Singapore, and Tokyo ADs running multi-year waitlists.",
-      "source_url": "https://www.hodinkee.com/articles/rolex-gmt-master-ii-pepsi-126710blro-baselworld-2018"
+      "date": "2018-03-21",
+      "person_or_event": "Steel Pepsi GMT-Master II at Baselworld",
+      "description": "At Baselworld 2018 Rolex released the 126710BLRO, a steel GMT-Master II with a red and blue bezel on a five-link Jubilee bracelet. The \"Pepsi\" had previously been available only in white gold, and the new watch uses calibre 3285.",
+      "source_url": "https://watchesbysjx.com/2018/03/baselworld-2018-rolex-introduces-the-gmt-master-ii-pepsi-in-stainless-steel.html"
     }
   ],
   "narrative": {
@@ -97,7 +91,22 @@
     "curated_date": "2026-07-31",
     "sources": [
       "https://stockx.com/rolex-gmtmaster-ii-pepsi-126710blro-black",
-      "https://www.christies.com/en/lot/lot-6590231"
+      "https://www.christies.com/en/lot/lot-6590231",
+      "https://watchesbysjx.com/2018/03/baselworld-2018-rolex-introduces-the-gmt-master-ii-pepsi-in-stainless-steel.html"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2018-05-31",
+      "person_or_event": "Pepsi re-release at Baselworld",
+      "description": "Rolex re-releases the GMT-Master II Pepsi (126710BLRO) on a Jubilee bracelet at Baselworld 2018 — the first Pepsi since the 116710BLRO was discontinued in 2018. The release drives a 12-month waitlist at ADs in Hong Kong, Singapore, and Tokyo.",
+      "source_url": "https://www.hodinkee.com/articles/rolex-gmt-master-ii-pepsi-126710blro-baselworld-2018"
+    },
+    {
+      "date": "2018-05-31",
+      "person_or_event": "Pepsi 126710BLRO on Jubilee",
+      "description": "Rolex releases the 126710BLRO Pepsi on a five-link Jubilee bracelet — the first Pepsi GMT-Master II on Jubilee since 2005. The reference becomes the most-cited Asian-market Rolex of the 2020s, with Hong Kong, Singapore, and Tokyo ADs running multi-year waitlists.",
+      "source_url": "https://www.hodinkee.com/articles/rolex-gmt-master-ii-pepsi-126710blro-baselworld-2018"
+    }
+  ]
 }

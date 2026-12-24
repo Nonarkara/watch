@@ -15,7 +15,7 @@
     },
     "movement": {
       "caliber": "390",
-      "type": "manual"
+      "type": "automatic"
     },
     "case": {
       "diameter_mm": 37,
@@ -45,9 +45,9 @@
   "provenance_events": [
     {
       "date": "1958-01-01",
-      "person_or_event": "Oyster Prince Submariner production",
-      "description": "Tudor produces the 7924 Oyster Prince Submariner from 1958-1968 as Tudor's first Submariner. The 7924 is the basis of the French Navy issue Tudor Submariners of the 1960s and a Hong Kong vintage-market staple.",
-      "source_url": "https://www.tudorwatch.com/en/heritage/submariner"
+      "person_or_event": "Oyster Prince Submariner 7924",
+      "description": "Tudor introduced the 7924, which collectors call the \"Big Crown\", in 1958. Its 37 mm case doubled water resistance to 200 metres, and it used the self-winding calibre 390.",
+      "source_url": "https://www.tudorwatch.com/en/inside-tudor/history/tudor-history-submariners-1954-to-1968"
     }
   ],
   "narrative": {
@@ -59,7 +59,16 @@
     "curated_by": "agent-omega-tudor",
     "curated_date": "2026-07-31",
     "sources": [
-      "https://en.wikipedia.org/wiki/Tudor_Pelagos"
+      "https://en.wikipedia.org/wiki/Tudor_Pelagos",
+      "https://www.tudorwatch.com/en/inside-tudor/history/tudor-history-submariners-1954-to-1968"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "1958-01-01",
+      "person_or_event": "Oyster Prince Submariner production",
+      "description": "Tudor produces the 7924 Oyster Prince Submariner from 1958-1968 as Tudor's first Submariner. The 7924 is the basis of the French Navy issue Tudor Submariners of the 1960s and a Hong Kong vintage-market staple.",
+      "source_url": "https://www.tudorwatch.com/en/heritage/submariner"
+    }
+  ]
 }

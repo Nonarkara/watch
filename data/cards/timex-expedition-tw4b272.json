@@ -3,7 +3,7 @@
   "id": "timex-expedition-tw4b272",
   "identity": {
     "brand": "Timex",
-    "reference": "TW4B27200",
+    "reference": "TW4B31500",
     "name": "Expedition Gallatin",
     "nickname": "Expedition",
     "collection": "Expedition",
@@ -11,28 +11,37 @@
     "produced": {
       "start_year": 2014,
       "end_year": null,
-      "discontinued": false
+      "discontinued": false,
+      "start_year_unverified": true
     },
     "movement": {
       "caliber": "Indiglo quartz",
       "type": "quartz"
     },
     "case": {
-      "diameter_mm": 41,
-      "material": "brass with resin overlay",
-      "bezel": "bidirectional compass"
+      "diameter_mm": 45,
+      "material": "resin",
+      "bezel": null
     },
-    "one_liner": "The $50 field/tactical quartz with compass bezel and Indiglo — Timex's entry in the outdoor-instrument category."
+    "one_liner": "A 45mm resin-cased Timex outdoor watch with a quartz movement, Indiglo backlight and 50m water resistance."
   },
   "retail": {
     "msrp_history": [
       {
-        "effective_year": 2014,
-        "price_usd": 50,
-        "source_url": "https://www.timex.com/expedition-gallatin-41mm-fabric-strap-watch/TW4B27200.html"
+        "effective_year": 2024,
+        "price_usd": 71,
+        "source_url": "https://web.archive.org/web/20240613150152id_/https://timex.com/products/expedition-gallatin-45mm-silicone-strap-watch-tw4b31500"
       }
     ],
-    "current_msrp_usd": 50
+    "current_msrp_usd": null,
+    "unsourced_prices": [
+      {
+        "effective_year": 2014,
+        "price_usd": 50,
+        "source_url": "https://www.timex.com/expedition-gallatin-41mm-fabric-strap-watch/TW4B27200.html",
+        "reason": "cited page does not load"
+      }
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -50,15 +59,15 @@
   },
   "provenance_events": [],
   "narrative": {
-    "story": "The Expedition Gallatin is Timex's field-and-trail watch, named for the Gallatin National Forest. The 41mm case combines a brass body with a resin overlay for impact resistance. The bidirectional compass bezel and the Indiglo backlight are the functional features. The Expedition is the most-cited Timex field watch and the watch a collector cites when they want an affordable outdoor instrument that runs on a coin-cell battery.",
-    "collector_notes": "The Expedition line has been in the Timex catalogue since the 1990s. The Gallatin variant is the mid-size (41mm); the Field Expedition is smaller.",
+    "story": "Timex describes the Expedition Gallatin as a rugged outdoor watch inspired by the northern edge of the U.S. Rockies. The TW4B31500 has a 45mm diver-inspired resin case, a black dial and a silicone strap. It has an Indiglo backlight and luminescent hands and hour markers.",
+    "collector_notes": "The movement is quartz with a CR2016 battery. The crystal is acrylic.",
     "starter_alternative": null
   },
   "meta": {
     "curated_by": "agent-global-coverage",
     "curated_date": "2026-08-04",
     "sources": [
-      "https://www.timex.com/expedition-gallatin-41mm-fabric-strap-watch/TW4B27200.html"
+      "https://web.archive.org/web/20240613150152id_/https://timex.com/products/expedition-gallatin-45mm-silicone-strap-watch-tw4b31500"
     ]
   }
 }

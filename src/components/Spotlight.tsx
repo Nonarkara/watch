@@ -9,6 +9,7 @@
 
 import { Link } from 'react-router-dom'
 import type { Card } from '../lib/data.ts'
+import { yearsLabel } from '../lib/format.ts'
 import type { MarketTrendRow } from '../lib/catalog.ts'
 
 type Strength = 'strong' | 'neutral' | 'weak' | 'unknown'
@@ -84,7 +85,7 @@ export default function Spotlight({ card, eyebrow, reason, trend }: SpotlightPro
         <div className="spotlight-body">
           <p className="spotlight-id mono">
             {c.identity.brand.toUpperCase()} · {c.identity.reference}
-            {c.identity.produced?.start_year ? ` · ${c.identity.produced.start_year}${c.identity.produced.discontinued ? '–' + (c.identity.produced.end_year ?? 'now') : '–'}` : ''}
+            {c.identity.produced?.start_year ? ` · ${yearsLabel(c.identity.produced)}` : ''}
           </p>
           <h2 className="spotlight-name">{c.identity.name}</h2>
           {c.identity.nickname && <p className="spotlight-nick">"{c.identity.nickname}"</p>}

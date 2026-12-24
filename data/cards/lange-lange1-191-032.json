@@ -46,8 +46,8 @@
     {
       "date": "1994-10-24",
       "person_or_event": "Lange 1 launch",
-      "description": "Walter Lange presents the Lange 1 in Dresden on 24 October 1994, four years after German reunification. The watch — with its off-centre dial, outsize date, and the first in-house movement from the re-founded A. Lange & Söhne — defines the modern German haute horlogerie school.",
-      "source_url": "https://www.alange-soehne.com/en/collection/lange-1"
+      "description": "A. Lange & Söhne presented the Lange 1 in Dresden on 24 October 1994. At SIHH 2015 it gave the Lange 1 an entirely new movement, calibre L121.1, while the watch looked almost the same.",
+      "source_url": "https://www.alange-soehne.com/en/stories/lange1-25th-anniversary"
     }
   ],
   "narrative": {
@@ -60,7 +60,17 @@
     "curated_date": "2026-07-31",
     "sources": [
       "https://www.fratellowatches.com/sihh-2015-new-lange-sohne-lange-1-191-032/",
-      "https://www.alange-soehne.com/us-en/timepieces/lange-1/lange-1/lange-1-in-750-pink-gold-191-032"
+      "https://www.alange-soehne.com/us-en/timepieces/lange-1/lange-1/lange-1-in-750-pink-gold-191-032",
+      "https://www.alange-soehne.com/en/stories/lange1-25th-anniversary",
+      "https://watchesbysjx.com/2015/05/explaining-the-new-lange-1-the-same-but-better-with-original-photos-prices.html"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "1994-10-24",
+      "person_or_event": "Lange 1 launch",
+      "description": "Walter Lange presents the Lange 1 in Dresden on 24 October 1994, four years after German reunification. The watch — with its off-centre dial, outsize date, and the first in-house movement from the re-founded A. Lange & Söhne — defines the modern German haute horlogerie school.",
+      "source_url": "https://www.alange-soehne.com/en/collection/lange-1"
+    }
+  ]
 }

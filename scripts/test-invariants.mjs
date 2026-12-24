@@ -178,9 +178,8 @@ assert.equal(cInProd.premium.stale_baseline, true, "in-production + old MSRP mus
 assert.match(cInProd.premium.vs, /^\d{4} retail$/, "stale baseline must not claim 'final retail'");
 assert.match(cInProd.premium.limitation, /current retail is not on record.*unknown/i);
 assert.doesNotMatch(cInProd.premium.limitation, /smaller|larger/, "unknown current MSRP provides no direction");
-// while the discontinued fixture calls the same number final retail
-assert.match(c1.premium.vs, /^final retail \(\d{4}\)$/);
-assert.notEqual(c1.premium.stale_baseline, true);
+// discontinued or not, the newest price we hold is dated, never called final
+assert.match(c1.premium.vs, /^\d{4} retail$/);
 
 // 5. Premium math traces to inputs
 const msrp = fixture.retail.msrp_history.at(-1).price_usd;
@@ -675,3 +674,15 @@ const watchedLineNames = guard.family_names.length;
   }
 }
 console.log(`✓ model-name channel declares no line names and no double claims (${watchedLineNames} line names watched)`);
+
+// Sources guard: nothing published may cite a page known not to load, and a
+// price held back for want of a source may not leak into the public record.
+{
+  const dead = new Set(JSON.parse(readFileSync(new URL('../data/shared/dead_links.json', import.meta.url), 'utf8')).urls);
+  const cards = JSON.parse(readFileSync(new URL('../public/data.json', import.meta.url), 'utf8')).cards;
+  const bad = cards.flatMap(c => [...c.retail.msrp_history, ...c.provenance_events, ...c.notable_sales, ...c.variant_sales]
+    .map(e => e.source_url ?? e.url).filter(url => dead.has(url)).map(url => `  ${c.id}: ${url}`));
+  assert.equal(bad.length, 0, `published facts cite dead pages:\n${bad.join('\n')}`);
+  assert.ok(!cards.some(c => 'unsourced_prices' in c.retail || 'provenance_unsourced' in c), 'held-back records leaked into public data');
+  console.log('✓ no published price, sale or history note cites a dead page');
+}

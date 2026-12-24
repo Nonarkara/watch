@@ -9,9 +9,9 @@
     "collection": "Portugieser",
     "tier": "core",
     "produced": {
-      "start_year": 2015,
-      "end_year": null,
-      "discontinued": false
+      "start_year": 2004,
+      "end_year": 2015,
+      "discontinued": true
     },
     "movement": {
       "caliber": "51011",
@@ -20,9 +20,9 @@
     "case": {
       "diameter_mm": 42.3,
       "material": "stainless steel",
-      "bezel": "no bezel — fixed silver dial with railway-track minute scale, small seconds and power-reserve sub-dials"
+      "bezel": "stainless steel"
     },
-    "one_liner": "A twin-barrel automatic with a genuine seven-day power reserve, using IWC's in-house 5000-series architecture inside the oversized Portugieser case."
+    "one_liner": "A 42.3 mm steel Portugieser Automatic with a seven-day power reserve, made from 2004 to 2015."
   },
   "retail": {
     "msrp_history": [],
@@ -45,19 +45,32 @@
   "provenance_events": [
     {
       "date": "2000-01-01",
-      "person_or_event": "Portugieser 7-Day release",
-      "description": "IWC's Portugieser 7-Day (IW5001, later IW5007) becomes the first watch from Schaffhausen to use a Pellaton winding system with a 7-day power reserve. The 42mm case and clean dial become the modern Portugieser baseline.",
-      "source_url": "https://www.iwc.com/en/collection/portugieser"
+      "person_or_event": "Portugieser Automatic 7-day release",
+      "description": "IWC introduced the Portugieser Automatic ref. 5000 in 2000, in a 42.3 mm case. Its new in-house calibre 5000 had a seven-day power reserve and Pellaton winding.",
+      "source_url": "https://monochrome-watches.com/complete-history-of-the-iwc-portugieser-collection-in-depth-evergreen/"
     }
   ],
   "narrative": {
-    "story": "IWC developed its 5000-series automatic movement family specifically to deliver a full seven-day power reserve from twin mainspring barrels wound by a single unidirectional rotor, and fitted it into Portugieser cases starting in the mid-2000s. The Automatic 7 Days keeps the oversized round Portugieser case and railway-track dial styling while adding small seconds and a power-reserve indicator to track the twin-barrel system.",
-    "collector_notes": "Check the power-reserve indicator function on used examples — after years of use these can stick or read inaccurately, and correcting it involves the barrel/reserve mechanism rather than a routine movement service.",
+    "story": "IW500107 is a steel Portugieser Automatic with a silver dial and a 42.3 mm case. It belongs to the IW5001 family, made from 2004 to 2015. Its in-house movement has Pellaton winding and a seven-day power reserve. Early IW5001 watches use calibre 50010 or 51010; calibre 51011 came in 2007. The dial shows power reserve at 3, date at 6 and small seconds at 9.",
+    "collector_notes": null,
     "starter_alternative": null
   },
   "meta": {
     "curated_by": "agent-cjzi",
     "curated_date": "2026-07-31",
-    "sources": []
-  }
+    "sources": [
+      "https://majestixcollection.com/watches/iwc-portuguese-automatic-stainless-steel-silver-iw5001-07/",
+      "https://www.watchcollectinglifestyle.com/home/insider-portuguese-automatic",
+      "https://monochrome-watches.com/complete-history-of-the-iwc-portugieser-collection-in-depth-evergreen/",
+      "https://watchesbysjx.com/2024/08/iwc-portugieser-automatic-42-7-days-5017-review.html"
+    ]
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2000-01-01",
+      "person_or_event": "Portugieser 7-Day release",
+      "description": "IWC's Portugieser 7-Day (IW5001, later IW5007) becomes the first watch from Schaffhausen to use a Pellaton winding system with a 7-day power reserve. The 42mm case and clean dial become the modern Portugieser baseline.",
+      "source_url": "https://www.iwc.com/en/collection/portugieser"
+    }
+  ]
 }

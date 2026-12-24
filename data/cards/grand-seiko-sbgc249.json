@@ -4,12 +4,12 @@
   "identity": {
     "brand": "Grand Seiko",
     "reference": "SBGC249",
-    "name": "Heritage Collection Chronograph Spring Drive GMT",
+    "name": "Evolution 9 Spring Drive Chronograph GMT 15th Anniversary Limited Edition",
     "nickname": null,
-    "collection": "Heritage",
+    "collection": "Evolution 9",
     "tier": "core",
     "produced": {
-      "start_year": 2021,
+      "start_year": 2022,
       "end_year": null,
       "discontinued": false
     },
@@ -18,21 +18,23 @@
       "type": "spring drive chronograph GMT"
     },
     "case": {
-      "diameter_mm": 44.5,
-      "material": "stainless steel",
-      "bezel": "polished, smooth"
+      "diameter_mm": 45.3,
+      "material": "high-intensity titanium",
+      "bezel": "rotating"
     },
-    "one_liner": "The high-end Spring Drive chronograph GMT with a column wheel and vertical clutch — Grand Seiko's statement of horological independence."
+    "one_liner": "A titanium Spring Drive chronograph GMT from 2022, limited to 700 pieces."
   },
   "retail": {
-    "msrp_history": [
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 2021,
         "price_usd": 12500,
-        "source_url": "https://www.grandseiko.com/us-en/collections/sbgc249"
+        "source_url": "https://www.grandseiko.com/us-en/collections/sbgc249",
+        "reason": "record corrected; the cited page does not state this price"
       }
-    ],
-    "current_msrp_usd": 12500
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -41,31 +43,41 @@
   "scarcity_inputs": {
     "brand_production_est": null,
     "limited_edition": {
-      "is_limited": false,
-      "stated_size": null,
-      "source_url": null
+      "is_limited": true,
+      "stated_size": 700,
+      "source_url": "https://www.grand-seiko.com/us-en/news/pressrelease/20220330-2"
     },
     "waitlist_evidence": [],
     "auction_appearances_5y": null
   },
   "provenance_events": [
     {
-      "date": "2021-04-12",
-      "person_or_event": "9R96 column-wheel chrono",
-      "description": "Grand Seiko releases the SBGC249 with the in-house 9R96 Spring Drive chronograph, the brand's first column-wheel/vertical-clutch chronograph with quartz-regulated accuracy.",
-      "source_url": "https://www.hodinkee.com/articles/grand-seiko-spring-drive-chronograph-sbgc249"
+      "date": "2022-03-30",
+      "person_or_event": "SBGC249 Spring Drive chronograph GMT",
+      "description": "Grand Seiko announced the SBGC249, a limited edition of 700 marking the 15th anniversary of its Spring Drive chronograph. Its calibre 9R96 has a column-wheel chronograph and a rated accuracy of ±10 seconds per month.",
+      "source_url": "https://www.grand-seiko.com/us-en/news/pressrelease/20220330-2"
     }
   ],
   "narrative": {
-    "story": "The 9R96 is the more premium of Grand Seiko's two chronograph movements: column wheel and vertical clutch, plus a 72-hour reserve, plus ±1 second/day accuracy. The SBGC249 wears larger than the 41mm dress pieces but is a coherent \"sport-traveller\" at 44.5mm with 100m water resistance.",
-    "collector_notes": "The dial layout borrows from the SBGA413 Shunbun family — clean, with subtle texture in the seconds sub-dial.",
+    "story": "Grand Seiko announced the SBGC249 in March 2022 as a limited edition of 700. It marks the 15th anniversary of the Spring Drive chronograph. Its calibre 9R96 has a column-wheel chronograph, a 72-hour power reserve and a rated accuracy of ±10 seconds per month. The high-intensity titanium case is 45.3 mm wide and water resistant to 10 bar.",
+    "collector_notes": null,
     "starter_alternative": null
   },
   "meta": {
     "curated_by": "agent-asia-coverage",
     "curated_date": "2026-08-02",
     "sources": [
-      "https://www.grandseiko.com/us-en/collections/sbgc249"
+      "https://www.grandseiko.com/us-en/collections/sbgc249",
+      "https://www.grand-seiko.com/us-en/news/pressrelease/20220330-2",
+      "https://fratellowatches.com/introducing-the-grand-seiko-evolution-9-chronograph-gmt-watches-a-15th-anniversary-limited-edition-and-a-regular-release"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2021-04-12",
+      "person_or_event": "9R96 column-wheel chrono",
+      "description": "Grand Seiko releases the SBGC249 with the in-house 9R96 Spring Drive chronograph, the brand's first column-wheel/vertical-clutch chronograph with quartz-regulated accuracy.",
+      "source_url": "https://www.hodinkee.com/articles/grand-seiko-spring-drive-chronograph-sbgc249"
+    }
+  ]
 }

@@ -9,7 +9,7 @@
     "collection": "Datejust",
     "tier": "crown",
     "produced": {
-      "start_year": 2016,
+      "start_year": 2017,
       "end_year": null,
       "discontinued": false
     },
@@ -22,17 +22,25 @@
       "material": "Oystersteel + white gold fluted bezel",
       "bezel": "fluted 18k white gold"
     },
-    "one_liner": "The 41mm Datejust with the fluted white-gold bezel and the calibre 3235 — the most-cited modern Datejust, and the one that made the 41mm case the standard Datejust size."
+    "one_liner": "The 41mm Datejust in steel with a fluted white gold bezel and the calibre 3235."
   },
   "retail": {
     "msrp_history": [
       {
-        "effective_year": 2016,
-        "price_usd": 9450,
-        "source_url": "https://www.rolex.com/watches/datejust/m126334-0026"
+        "effective_year": 2017,
+        "price_usd": 9350,
+        "source_url": "https://monochrome-watches.com/buying-guide-2017-new-watches-to-buy-with-10000-usd-euro/"
       }
     ],
-    "current_msrp_usd": 9450
+    "current_msrp_usd": null,
+    "unsourced_prices": [
+      {
+        "effective_year": 2016,
+        "price_usd": 9450,
+        "source_url": "https://www.rolex.com/watches/datejust/m126334-0026",
+        "reason": "cited page does not load"
+      }
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -48,16 +56,9 @@
     "waitlist_evidence": [],
     "auction_appearances_5y": null
   },
-  "provenance_events": [
-    {
-      "date": "2016-01-01",
-      "person_or_event": "Datejust 41 launch",
-      "description": "Rolex launches the Datejust 41 in steel with the fluted white-gold bezel and the calibre 3235 (70-hour reserve). The 41mm Datejust replaces the 41mm Datejust II (2012-2015) and the 36mm Datejust as the modern flagship. The 126334 is the most-cited modern Datejust on the secondary market.",
-      "source_url": "https://www.rolex.com/watches/datejust/m126334-0026"
-    }
-  ],
+  "provenance_events": [],
   "narrative": {
-    "story": "The 126334 replaced the 116334 in 2016. The change was the case size (41mm instead of 36/40) and the movement (calibre 3235 with 70-hour reserve). The fluted bezel in 18k white gold is the Datejust signature; the smooth and engine-turned are also available. The 126334 is the most-cited Datejust on the secondary market because it sits in the price band where most buyers land, and the fluted bezel catches light in a way the smooth bezel does not.",
+    "story": "Rolex introduced the 126334 in 2017: a 41mm Datejust in steel with a fluted white gold bezel. Its calibre 3235 is automatic with a 70-hour power reserve.",
     "collector_notes": "",
     "starter_alternative": "tissot-prx-t137-410"
   },
@@ -65,7 +66,17 @@
     "curated_by": "agent-popular-100",
     "curated_date": "2026-08-03",
     "sources": [
-      "https://www.rolex.com/watches/datejust/m126334-0026"
+      "https://www.fratellowatches.com/new-rolex-datejust-41/",
+      "https://monochrome-watches.com/rolex-datejust-41-steel-baselworld-2017-price/",
+      "https://monochrome-watches.com/buying-guide-2017-new-watches-to-buy-with-10000-usd-euro/"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2016-01-01",
+      "person_or_event": "Datejust 41 launch",
+      "description": "Rolex launches the Datejust 41 in steel with the fluted white-gold bezel and the calibre 3235 (70-hour reserve). The 41mm Datejust replaces the 41mm Datejust II (2012-2015) and the 36mm Datejust as the modern flagship. The 126334 is the most-cited modern Datejust on the secondary market.",
+      "source_url": "https://www.rolex.com/watches/datejust/m126334-0026"
+    }
+  ]
 }

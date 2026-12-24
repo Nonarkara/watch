@@ -28,11 +28,19 @@
     "msrp_history": [
       {
         "effective_year": 1996,
-        "price_usd": 21500,
-        "source_url": "https://www.patek.com/en/collection/complications-5035j-001"
+        "price_usd": 17500,
+        "source_url": "https://collectability.com/learn/collectability-in-depth-patek-philippe-annual-calendar/"
       }
     ],
-    "current_msrp_usd": null
+    "current_msrp_usd": null,
+    "unsourced_prices": [
+      {
+        "effective_year": 1996,
+        "price_usd": 21500,
+        "source_url": "https://www.patek.com/en/collection/complications-5035j-001",
+        "reason": "cited page does not load"
+      }
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -58,7 +66,7 @@
     "curated_by": "agent-popular-100",
     "curated_date": "2026-08-03",
     "sources": [
-      "https://www.patek.com/en/collection/complications-5035j-001"
+      "https://collectability.com/learn/collectability-in-depth-patek-philippe-annual-calendar/"
     ]
   }
 }

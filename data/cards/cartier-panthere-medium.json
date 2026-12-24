@@ -46,8 +46,8 @@
     {
       "date": "1983-01-01",
       "person_or_event": "Panthère de Cartier launch",
-      "description": "The Panthère de Cartier launches in 1983 as a square-cased, integrated-bracelet watch — the 1980s answer to the Royal Oak and the watch most associated with 1980s fashion. Reissued in 2017 to wide press coverage.",
-      "source_url": "https://www.cartier.com/en-us/collections/watches/women-s-watches/panthere"
+      "description": "The Panthère de Cartier watch debuted in 1983. Cartier discontinued it in 2004 and re-released it in 2017.",
+      "source_url": "https://www.sothebys.com/en/articles/the-panthere-cartiers-most-spirited-design"
     }
   ],
   "narrative": {
@@ -60,7 +60,16 @@
     "curated_date": "2026-07-31",
     "sources": [
       "https://www.cartier.com/en-us/watches/collections/panthere-de-cartier",
-      "https://en.wikipedia.org/wiki/Cartier_(jeweler)"
+      "https://en.wikipedia.org/wiki/Cartier_(jeweler)",
+      "https://www.sothebys.com/en/articles/the-panthere-cartiers-most-spirited-design"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "1983-01-01",
+      "person_or_event": "Panthère de Cartier launch",
+      "description": "The Panthère de Cartier launches in 1983 as a square-cased, integrated-bracelet watch — the 1980s answer to the Royal Oak and the watch most associated with 1980s fashion. Reissued in 2017 to wide press coverage.",
+      "source_url": "https://www.cartier.com/en-us/collections/watches/women-s-watches/panthere"
+    }
+  ]
 }

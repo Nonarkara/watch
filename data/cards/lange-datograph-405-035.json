@@ -46,8 +46,8 @@
     {
       "date": "1999-01-01",
       "person_or_event": "Datograph launch",
-      "description": "The Datograph debuts at Basel 1999 with the calibre L951.1 — the first in-house chronograph from A. Lange & Söhne, and a movement that defines the next two decades of chronograph collecting. The \"Up/Down\" power-reserve version follows in 2012.",
-      "source_url": "https://www.hodinkee.com/articles/the-a-lange-sohne-datograph-is-still-the-best-chronograph-ever-made"
+      "description": "A. Lange & Söhne presented the Datograph, its first chronograph, with calibre L951.1 at Baselworld 1999. The Datograph Up/Down, ref. 405.035 in platinum with a 41 mm case, followed in 2012.",
+      "source_url": "https://monochrome-watches.com/in-depth-retrospective-a-lange-sohne-datograph-1999-until-now-complete-history-review-datograph-up-down-25th-anniversary"
     }
   ],
   "narrative": {
@@ -60,7 +60,17 @@
     "curated_date": "2026-07-31",
     "sources": [
       "https://www.prestigetime.com/item/A-Lange-Sohne/Datograph-Up-Down-41mm/405.035.html",
-      "https://langepedia.com/a-lange-sohne-datograph-guide/"
+      "https://langepedia.com/a-lange-sohne-datograph-guide/",
+      "https://monochrome-watches.com/in-depth-retrospective-a-lange-sohne-datograph-1999-until-now-complete-history-review-datograph-up-down-25th-anniversary",
+      "https://press.alange-soehne.com/datograph-updown/"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "1999-01-01",
+      "person_or_event": "Datograph launch",
+      "description": "The Datograph debuts at Basel 1999 with the calibre L951.1 — the first in-house chronograph from A. Lange & Söhne, and a movement that defines the next two decades of chronograph collecting. The \"Up/Down\" power-reserve version follows in 2012.",
+      "source_url": "https://www.hodinkee.com/articles/the-a-lange-sohne-datograph-is-still-the-best-chronograph-ever-made"
+    }
+  ]
 }

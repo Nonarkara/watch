@@ -113,14 +113,14 @@ export interface Card {
   identity: {
     brand: string; reference: string; name: string; nickname: string | null; collection: string;
     tier: 'trinity' | 'crown' | 'haute' | 'core' | 'attainable';
-    produced: { start_year: number; end_year: number | null; discontinued: boolean };
+    produced: { start_year: number; start_year_unverified?: boolean; end_year: number | null; discontinued: boolean };
     movement: { caliber: string; type: string };
-    case: { diameter_mm: number; material: string; bezel: string };
+    case: { diameter_mm: number; material: string; bezel: string | null };
     one_liner: string;
   };
   brand_context: BrandContext;
   media: MediaAttachment[];
-  retail: { msrp_history: MsrpEntry[]; current_msrp_usd: number | null };
+  retail: { msrp_history: MsrpEntry[]; current_msrp_usd: number | null; price_withheld?: boolean };
   scarcity_public: {
     limited_edition: { is_limited: boolean; stated_size: number | null; source_url: string | null };
     discontinued: boolean; waitlist_evidence_n: number;

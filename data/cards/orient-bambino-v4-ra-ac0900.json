@@ -3,13 +3,13 @@
   "id": "orient-bambino-v4-ra-ac0900",
   "identity": {
     "brand": "Orient",
-    "reference": "RA-AC0900L",
+    "reference": "FAC08004D0",
     "name": "Bambino Version IV",
     "nickname": "Bambino",
     "collection": "Bambino",
     "tier": "attainable",
     "produced": {
-      "start_year": 2022,
+      "start_year": 2016,
       "end_year": null,
       "discontinued": false
     },
@@ -18,21 +18,29 @@
       "type": "automatic"
     },
     "case": {
-      "diameter_mm": 40.5,
+      "diameter_mm": 42,
       "material": "stainless steel",
       "bezel": "smooth polished"
     },
-    "one_liner": "The affordable dress automatic that defined entry-level mechanical watchmaking for a generation of collectors across Asia and beyond."
+    "one_liner": "A 42mm automatic dress watch with a domed crystal, a midnight blue sunburst dial and hand-winding."
   },
   "retail": {
     "msrp_history": [
       {
-        "effective_year": 2022,
-        "price_usd": 330,
-        "source_url": "https://orientwatch.com/collections/bambino"
+        "effective_year": 2021,
+        "price_usd": 310,
+        "source_url": "https://web.archive.org/web/20210725000400id_/https://www.orientwatchusa.com/products/fac08004d0"
       }
     ],
-    "current_msrp_usd": 330
+    "current_msrp_usd": null,
+    "unsourced_prices": [
+      {
+        "effective_year": 2022,
+        "price_usd": 330,
+        "source_url": "https://orientwatch.com/collections/bambino",
+        "reason": "cited page does not load"
+      }
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -50,15 +58,16 @@
   },
   "provenance_events": [],
   "narrative": {
-    "story": "The Bambino Version IV refines the 2012 original with a domed mineral crystal, a sunburst domed dial, and Orient's in-house F6724 caliber — hand-winding and hacking, both rare at this price point. The 40.5mm case and 21mm lug width give it a presence that reads above its cost. The Bambino has been Orient's most-cited dress watch since the first version launched, and the V4 is the most refined of the series.",
-    "collector_notes": "The F6724 replaced the earlier 46943 in the Bambino line, adding hand-wind and hacking. Check domed crystal height — the V4 sits taller than the V1-V3.",
+    "story": "Orient launched the Bambino Version 4 in the first half of 2016. The brand says it moved back to the roots of the original model while drawing on later ones. It has a domed crystal, thinner hands, rounded and diamond-shaped hour markers and a red accent on the seconds hand. The FAC08004D0 has a midnight blue sunburst dial and a black leather strap.",
+    "collector_notes": "The case is 42mm, up from the 40.5mm of earlier models, with 22mm lugs. Caliber F6724 hand-winds and hacks, with about 40 hours of power reserve. The crystal is domed mineral. Water resistance is 30m.",
     "starter_alternative": null
   },
   "meta": {
     "curated_by": "agent-global-coverage",
     "curated_date": "2026-08-04",
     "sources": [
-      "https://orientwatch.com/collections/bambino"
+      "https://easternwatch.blogspot.com/2016/12/orient-bambino-version-4-blue-dial.html",
+      "https://web.archive.org/web/20210725000400id_/https://www.orientwatchusa.com/products/fac08004d0"
     ]
   }
 }

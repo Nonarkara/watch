@@ -29,10 +29,18 @@
       {
         "effective_year": 2019,
         "price_usd": 850,
-        "source_url": "https://www.certina.com/en-us/watches/ds-ph200m.c0364071105000.html"
+        "source_url": "https://www.ablogtowatch.com/certina-ds-ph200m-watch-review/"
       }
     ],
-    "current_msrp_usd": 850
+    "current_msrp_usd": null,
+    "unsourced_prices": [
+      {
+        "effective_year": 2019,
+        "price_usd": 850,
+        "source_url": "https://www.certina.com/en-us/watches/ds-ph200m.c0364071105000.html",
+        "reason": "cited page does not load"
+      }
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -59,6 +67,8 @@
     "curated_date": "2026-08-04",
     "curated_by": "agent-thai-global",
     "methodology_version": 4,
-    "sources": []
+    "sources": [
+      "https://www.ablogtowatch.com/certina-ds-ph200m-watch-review/"
+    ]
   }
 }

@@ -3,36 +3,46 @@
   "id": "citizen-navihawk-at-j80",
   "identity": {
     "brand": "Citizen",
-    "reference": "J80-Y028E",
-    "name": "Navihawk A-T",
+    "reference": "JY8034-58E",
+    "name": "Promaster Navihawk A-T",
     "nickname": "Navihawk",
-    "collection": "Eco-Drive",
+    "collection": "Promaster",
     "tier": "core",
     "produced": {
       "start_year": 2016,
       "end_year": null,
-      "discontinued": false
+      "discontinued": true,
+      "end_year_note": "Citizen marks this reference discontinued but publishes no end date.",
+      "start_year_unverified": true
     },
     "movement": {
-      "caliber": "U600 Eco-Drive",
+      "caliber": "U680 Eco-Drive",
       "type": "quartz (solar)"
     },
     "case": {
-      "diameter_mm": 45,
-      "material": "titanium",
-      "bezel": "slide-rule bidirectional"
+      "diameter_mm": 48,
+      "material": "stainless steel (two-tone)",
+      "bezel": "rotating slide-rule dial ring"
     },
-    "one_liner": "The solar-powered pilot chronograph with radio-controlled timekeeping and a slide-rule bezel — the most feature-dense Citizen at the $650 price point."
+    "one_liner": "A light-powered, radio-controlled pilot's chronograph with a perpetual calendar and world time in 43 cities."
   },
   "retail": {
     "msrp_history": [
       {
-        "effective_year": 2016,
-        "price_usd": 650,
-        "source_url": "https://www.citizenwatch.com/us/en/collections/navihawk/"
+        "effective_year": 2026,
+        "price_usd": 750,
+        "source_url": "https://www.citizenwatch.com/us/en/product/JY8034-58E.html"
       }
     ],
-    "current_msrp_usd": 650
+    "current_msrp_usd": null,
+    "unsourced_prices": [
+      {
+        "effective_year": 2016,
+        "price_usd": 650,
+        "source_url": "https://www.citizenwatch.com/us/en/collections/navihawk/",
+        "reason": "cited page does not load"
+      }
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -50,15 +60,16 @@
   },
   "provenance_events": [],
   "narrative": {
-    "story": "The Navihawk A-T is the full-spec pilot watch from Citizen's Eco-Drive line: solar charging (any light), radio-controlled time sync (Multi-Band 6), a slide-rule bezel, a 1/100-second chronograph, a world timer (43 cities), and two alarms. The U600 caliber is the Eco-Drive movement that powers it all from ambient light — no battery replacement. The 45mm titanium case keeps the weight manageable. The Navihawk is the most-cited Citizen pilot watch and the watch a collector cites when they want maximum functions per dollar.",
-    "collector_notes": "Eco-Drive is Citizen's solar-charging technology (launched 1995). Multi-Band 6 syncs with radio towers in the US, UK, Germany, China, and Japan (2 towers). The slide-rule bezel performs fuel and distance calculations.",
+    "story": "The Promaster Navihawk A-T is a pilot's watch that runs on light and never needs a battery. It is radio-controlled, with atomic clock synchronization, a perpetual calendar and world time in 43 cities. It has a 1/100 second chronograph, 2 alarms and a 99-minute countdown timer. The JY8034-58E has a 48mm two-tone stainless steel case, a black dial and 200m water resistance. Citizen marks it as discontinued.",
+    "collector_notes": "The movement is Citizen's Eco-Drive caliber U680. The crystal is anti-reflective mineral glass.",
     "starter_alternative": "casio-ga-2100"
   },
   "meta": {
     "curated_by": "agent-global-coverage",
     "curated_date": "2026-08-04",
     "sources": [
-      "https://www.citizenwatch.com/us/en/collections/navihawk/"
+      "https://www.citizenwatch.com/us/en/product/JY8034-58E.html",
+      "https://www.citizenwatch.com/ca/en/product/JY8035-04E.html"
     ]
   }
 }

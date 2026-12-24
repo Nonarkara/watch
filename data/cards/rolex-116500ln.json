@@ -181,22 +181,16 @@
   },
   "provenance_events": [
     {
-      "date": "2016-01-01",
-      "person_or_event": "Ceramic Daytona 116500LN",
-      "description": "The 116500LN puts a black Cerachrom bezel on the steel Daytona, visually recalling the 6241 of the 1960s and immediately dating the outgoing 116520. The watch trades at a sustained premium for its entire 2016-2023 production run.",
-      "source_url": "https://www.hodinkee.com/articles/rolex-daytona-ref-116500ln-review"
+      "date": "2023-03-27",
+      "person_or_event": "116500LN replaced by the 126500LN",
+      "description": "Rolex replaced the 116500LN with the 126500LN in March 2023. The new model has the calibre 4131, a slimmer case and a ceramic bezel with a protective outer ring.",
+      "source_url": "https://monochrome-watches.com/hands-on-review-steel-rolex-daytona-126500ln-everything-that-changed-specs-price"
     },
     {
-      "date": "2023-01-01",
-      "person_or_event": "116500LN discontinued",
-      "description": "Rolex replaces the 116500LN with the 126500LN in March 2023, moving to a new movement and a subtly redesigned case. The 116500LN becomes the reference collectors cite when talking about the 2016-2022 waitlist era.",
-      "source_url": "https://www.hodinkee.com/articles/rolex-daytona-ref-126500ln"
-    },
-    {
-      "date": "2016-03-09",
+      "date": "2016-03-16",
       "person_or_event": "Ceramic Daytona launch at Baselworld",
-      "description": "Rolex launches the 116500LN at Baselworld 2016 — the first steel Daytona with a ceramic bezel since the 116520. The release is a watershed for Asian collectors, with multi-year waitlists at ADs in Hong Kong, Singapore, and Tokyo by end of 2016.",
-      "source_url": "https://www.hodinkee.com/articles/rolex-daytona-ref-116500ln"
+      "description": "At Baselworld 2016 Rolex added a steel Daytona with a black Cerachrom ceramic bezel, the 116500LN. The official line at the show was that it did not replace the 116520.",
+      "source_url": "https://watchesbysjx.com/2016/03/introducing-the-rolex-daytona-in-steel-and-ceramic.html"
     }
   ],
   "narrative": {
@@ -210,7 +204,30 @@
     "sources": [
       "https://robbreport.com/style/watch-collector/gallery/rolex-watches-collectors-should-know-1235599021/",
       "https://www.hodinkee.com/articles/rolex-daytona-ref-116500ln-review",
-      "https://onlineonly.christies.com/s/christies-watches-online-time-travel/rolex-ceramic-daytona-ref-116500ln-242/71994"
+      "https://onlineonly.christies.com/s/christies-watches-online-time-travel/rolex-ceramic-daytona-ref-116500ln-242/71994",
+      "https://monochrome-watches.com/hands-on-review-steel-rolex-daytona-126500ln-everything-that-changed-specs-price",
+      "https://watchesbysjx.com/2016/03/introducing-the-rolex-daytona-in-steel-and-ceramic.html",
+      "https://watchesbysjx.com/2023/03/rolex-cosmograph-daytona-126500.html"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2023-01-01",
+      "person_or_event": "116500LN discontinued",
+      "description": "Rolex replaces the 116500LN with the 126500LN in March 2023, moving to a new movement and a subtly redesigned case. The 116500LN becomes the reference collectors cite when talking about the 2016-2022 waitlist era.",
+      "source_url": "https://www.hodinkee.com/articles/rolex-daytona-ref-126500ln"
+    },
+    {
+      "date": "2016-03-09",
+      "person_or_event": "Ceramic Daytona launch at Baselworld",
+      "description": "Rolex launches the 116500LN at Baselworld 2016 — the first steel Daytona with a ceramic bezel since the 116520. The release is a watershed for Asian collectors, with multi-year waitlists at ADs in Hong Kong, Singapore, and Tokyo by end of 2016.",
+      "source_url": "https://www.hodinkee.com/articles/rolex-daytona-ref-116500ln"
+    },
+    {
+      "date": "2016-01-01",
+      "person_or_event": "Ceramic Daytona 116500LN",
+      "description": "The 116500LN puts a black Cerachrom bezel on the steel Daytona, visually recalling the 6241 of the 1960s and immediately dating the outgoing 116520. The watch trades at a sustained premium for its entire 2016-2023 production run.",
+      "source_url": "https://www.hodinkee.com/articles/rolex-daytona-ref-116500ln-review"
+    }
+  ]
 }

@@ -4,12 +4,12 @@
   "identity": {
     "brand": "Patek Philippe",
     "reference": "5968G-001",
-    "name": "Nautilus Chronograph",
+    "name": "Aquanaut Chronograph",
     "nickname": null,
-    "collection": "Nautilus",
+    "collection": "Aquanaut",
     "tier": "trinity",
     "produced": {
-      "start_year": 2018,
+      "start_year": 2021,
       "end_year": null,
       "discontinued": false
     },
@@ -18,21 +18,34 @@
       "type": "automatic chronograph"
     },
     "case": {
-      "diameter_mm": 40.5,
+      "diameter_mm": 42.2,
       "material": "18k white gold",
-      "bezel": "octagonal polished"
+      "bezel": "rounded octagonal"
     },
-    "one_liner": "The first Nautilus chronograph since the 5980 was discontinued in 2012, re-released in 18k white gold with an orange-gradient dial — the sport watch collector's 2018 grail."
+    "one_liner": "The Aquanaut Chronograph in white gold with a midnight blue dial and strap, introduced in 2021."
   },
   "retail": {
     "msrp_history": [
       {
-        "effective_year": 2018,
-        "price_usd": 95600,
-        "source_url": "https://www.patek.com/en/collection/nautilus-5968g-001"
+        "effective_year": 2021,
+        "price_usd": 69194,
+        "source_url": "https://www.ablogtowatch.com/patek-philippe-debuts-first-ever-white-gold-aquanaut-chronograph-watches/"
+      },
+      {
+        "effective_year": 2026,
+        "price_usd": 88895,
+        "source_url": "https://wempe.com/en-us/watches/patek-philippe/aquanaut/aquanaut-men-s-5968g-001-5968g-001"
       }
     ],
-    "current_msrp_usd": 95600
+    "current_msrp_usd": 88895,
+    "unsourced_prices": [
+      {
+        "effective_year": 2018,
+        "price_usd": 95600,
+        "source_url": "https://www.patek.com/en/collection/nautilus-5968g-001",
+        "reason": "cited page does not load"
+      }
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -50,7 +63,7 @@
   },
   "provenance_events": [],
   "narrative": {
-    "story": "The 5968G is the first Nautilus chronograph Patek sold with an in-house movement; the 5980/1A-014 (steel, 2014) had used a modified Lemania base. The orange-gradient dial was a deliberate departure from the conservative 5712 palette, and it is the reason the 5968G is the most-photographed modern Patek chronograph. The 5968A (steel, 2023) is the current entry.",
+    "story": "The 5968G-001 is a white gold Aquanaut Chronograph with a midnight blue dial and strap, introduced in 2021. It followed the steel 5968A of 2018, which came in grey and orange. Its CH 28-520 C is an automatic flyback chronograph with a vertical clutch and a 60-minute counter at 6 o'clock.",
     "collector_notes": "",
     "starter_alternative": "rolex-126500ln"
   },
@@ -58,7 +71,10 @@
     "curated_by": "agent-popular-100",
     "curated_date": "2026-08-03",
     "sources": [
-      "https://www.patek.com/en/collection/nautilus-5968g-001"
+      "https://watchesbysjx.com/2021/05/patek-philippe-aquanaut-chronograph-white-gold-5968g.html",
+      "https://www.patek.com/en/collection/aquanaut/5968g-001",
+      "https://www.ablogtowatch.com/patek-philippe-debuts-first-ever-white-gold-aquanaut-chronograph-watches/",
+      "https://wempe.com/en-us/watches/patek-philippe/aquanaut/aquanaut-men-s-5968g-001-5968g-001"
     ]
   }
 }

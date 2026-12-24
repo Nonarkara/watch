@@ -28,12 +28,20 @@
   "retail": {
     "msrp_history": [
       {
-        "effective_year": 2020,
-        "price_usd": 32000,
-        "source_url": "https://www.fpjourne.com/en/collections/chronometre-souverain"
+        "effective_year": 2015,
+        "price_usd": 37600,
+        "source_url": "https://www.ablogtowatch.com/f-p-journe-chronometre-souverain-watch-review/"
       }
     ],
-    "current_msrp_usd": 32000
+    "current_msrp_usd": null,
+    "unsourced_prices": [
+      {
+        "effective_year": 2020,
+        "price_usd": 32000,
+        "source_url": "https://www.fpjourne.com/en/collections/chronometre-souverain",
+        "reason": "cited page does not load"
+      }
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -52,9 +60,9 @@
   "provenance_events": [
     {
       "date": "2005-01-01",
-      "person_or_event": "Chronomètre Souverain",
-      "description": "The Chronomètre Souverain is the watch that establishes F.P. Journe's reputation in the secondary market: a 40mm case, ruthenium or silver dial, and the in-house calibre 1304 with twin barrels. The 2021 \"Holland & Holland\" Damascus-dial limited edition sold 28 pieces at Phillips for charity.",
-      "source_url": "https://www.fpjourne.com/en/collections/horizon/chronometre-souverain"
+      "person_or_event": "Chronomètre Souverain debut",
+      "description": "The Chronomètre Souverain debuted in 2005. SJX calls it the simplest mechanical F.P. Journe watch, with a calibre 1304 conceived for chronometry.",
+      "source_url": "https://watchesbysjx.com/2025/06/fp-journe-chronometre-souverain-20th-anniversary.html"
     }
   ],
   "narrative": {
@@ -66,7 +74,16 @@
     "curated_by": "agent-popular-100",
     "curated_date": "2026-08-03",
     "sources": [
-      "https://www.fpjourne.com/en/collections/chronometre-souverain"
+      "https://www.ablogtowatch.com/f-p-journe-chronometre-souverain-watch-review/",
+      "https://watchesbysjx.com/2025/06/fp-journe-chronometre-souverain-20th-anniversary.html"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2005-01-01",
+      "person_or_event": "Chronomètre Souverain",
+      "description": "The Chronomètre Souverain is the watch that establishes F.P. Journe's reputation in the secondary market: a 40mm case, ruthenium or silver dial, and the in-house calibre 1304 with twin barrels. The 2021 \"Holland & Holland\" Damascus-dial limited edition sold 28 pieces at Phillips for charity.",
+      "source_url": "https://www.fpjourne.com/en/collections/horizon/chronometre-souverain"
+    }
+  ]
 }

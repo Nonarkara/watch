@@ -69,16 +69,16 @@
   },
   "provenance_events": [
     {
-      "date": "2006-01-01",
-      "person_or_event": "5712/1A launch",
-      "description": "The 5712/1A brings a small-seconds, power-reserve, and date sub-dial arrangement to the steel Nautilus case. Visually busier than the 5711, the 5712/1A is preferred by collectors who want complication without paying the chronograph premium.",
-      "source_url": "https://www.hodinkee.com/articles/three-patek-philippe-nautilus-5711-vs-5712-vs-5712-1a"
-    },
-    {
       "date": "2024-11-24",
       "person_or_event": "Phillips Hong Kong sale",
       "description": "A 2013 5712/1A-001 in steel, blue dial, sells at the Phillips Hong Kong Watch Auction XIX for HK$640,000 (~US$82,000) on an HK$300,000-600,000 estimate.",
       "source_url": "https://www.phillips.com/auction/HK080124"
+    },
+    {
+      "date": "2006-01-01",
+      "person_or_event": "5712/1A launch",
+      "description": "Patek Philippe introduced the Nautilus 5712/1A-001 in 2006, for the collection's 30th anniversary, as an evolution of the 3712/1A. Its calibre 240 movement shows moonphase, date, power reserve and small seconds.",
+      "source_url": "https://www.sothebys.com/en/articles/everything-about-the-discontinued-patek-philippe-nautilus-moonphase-5712-1a"
     }
   ],
   "narrative": {
@@ -93,5 +93,13 @@
       "https://www.sothebys.com/en/articles/everything-about-the-discontinued-patek-philippe-nautilus-moonphase-5712-1a",
       "https://www.phillips.com/detail/patek-philippe/NY080124/129"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2006-01-01",
+      "person_or_event": "5712/1A launch",
+      "description": "The 5712/1A brings a small-seconds, power-reserve, and date sub-dial arrangement to the steel Nautilus case. Visually busier than the 5711, the 5712/1A is preferred by collectors who want complication without paying the chronograph premium.",
+      "source_url": "https://www.hodinkee.com/articles/three-patek-philippe-nautilus-5711-vs-5712-vs-5712-1a"
+    }
+  ]
 }

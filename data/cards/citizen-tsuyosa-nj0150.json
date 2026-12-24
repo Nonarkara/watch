@@ -3,13 +3,13 @@
   "id": "citizen-tsuyosa-nj0150",
   "identity": {
     "brand": "Citizen",
-    "reference": "NJ0150-12L",
+    "reference": "NJ0150-56L",
     "name": "Tsuyosa",
     "nickname": "Tsuyosa",
-    "collection": "Series 8",
+    "collection": "Tsuyosa",
     "tier": "attainable",
     "produced": {
-      "start_year": 2021,
+      "start_year": 2022,
       "end_year": null,
       "discontinued": false
     },
@@ -20,19 +20,32 @@
     "case": {
       "diameter_mm": 40,
       "material": "stainless steel",
-      "bezel": "smooth integrated"
+      "bezel": "polished"
     },
-    "one_liner": "The sub-$400 integrated-bracelet automatic that brought the Royal Oak/Nautilus design language to the entry tier — Citizen's answer to the Tissot PRX."
+    "one_liner": "A 40mm integrated-bracelet automatic with a sunray blue dial, sapphire crystal and Citizen's caliber 8210."
   },
   "retail": {
     "msrp_history": [
       {
-        "effective_year": 2021,
-        "price_usd": 350,
-        "source_url": "https://www.citizenwatch.com/us/en/collections/tsuyosa/"
+        "effective_year": 2023,
+        "price_usd": 450,
+        "source_url": "https://ablogtowatch.com/hands-on-citizen-nj015-automatic-tsuyosa-watch"
+      },
+      {
+        "effective_year": 2026,
+        "price_usd": 495,
+        "source_url": "https://www.citizenwatch.com/us/en/product/NJ0150-56L.html"
       }
     ],
-    "current_msrp_usd": 350
+    "current_msrp_usd": 495,
+    "unsourced_prices": [
+      {
+        "effective_year": 2021,
+        "price_usd": 350,
+        "source_url": "https://www.citizenwatch.com/us/en/collections/tsuyosa/",
+        "reason": "cited page does not load"
+      }
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -50,15 +63,17 @@
   },
   "provenance_events": [],
   "narrative": {
-    "story": "The Tsuyosa (Japanese for \"strength\") is Citizen's integrated-bracelet entry, launched in Japan in 2021. The 40mm stainless steel case, the integrated bracelet, and the in-house 8210 automatic (40-hour reserve, 21,600 vph) give it the same design language as the Tissot PRX at a comparable price. The crown is integrated into the case side (a flush push-pull design). The Tsuyosa is the most-cited modern Citizen in the enthusiast community and the watch a collector cites when they want an integrated-bracelet automatic under $400.",
-    "collector_notes": "The Tsuyosa uses the 8210 — an older Citizen automatic caliber, not the newer 09X series. The integrated crown sits flush with the case side; pulling it out requires a fingernail.",
+    "story": "The NJ015 automatic, nicknamed Tsuyosa (\"strength\" in Japanese), is Citizen's line of budget-friendly integrated-bracelet watches. It was announced in June 2022, for sale from July. The NJ0150-56L has a 40mm stainless steel case with a matching bracelet, a sunray blue dial and a date window at 3 o'clock. The crown sits partly recessed into the case at 4 o'clock.",
+    "collector_notes": "Caliber 8210, with a hack feature and a 42-hour power reserve. Water resistance is 50 meters.",
     "starter_alternative": null
   },
   "meta": {
     "curated_by": "agent-global-coverage",
     "curated_date": "2026-08-04",
     "sources": [
-      "https://www.citizenwatch.com/us/en/collections/tsuyosa/"
+      "https://www.citizenwatch.com/us/en/product/NJ0150-56L.html",
+      "https://ablogtowatch.com/hands-on-citizen-nj015-automatic-tsuyosa-watch",
+      "https://monochrome-watches.com/introducing-citizen-tsuyosa-collection-accessible-automatic-watches-with-integrated-bracelet-nj0150-specs-price"
     ]
   }
 }

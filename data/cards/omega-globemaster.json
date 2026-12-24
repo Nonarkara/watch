@@ -44,10 +44,10 @@
   },
   "provenance_events": [
     {
-      "date": "2015-01-01",
+      "date": "2015-03-20",
       "person_or_event": "Globemaster release",
-      "description": "The Omega Constellation Globemaster launches with the Master Chronometer 8900 movement — the first mass-produced watch to pass METAS' antimagnetic and precision certification. The pie-pan dial and fluted bezel reference the 1952 Constellation.",
-      "source_url": "https://www.omegawatches.com/en-us/collection/constellation/globemaster"
+      "description": "Omega revived the Globemaster name in 2015 for a Constellation that was the first watch tested to METAS standards. It takes the pie-pan dial from vintage Constellations and the fluted bezel from the 1960s Constellation C.",
+      "source_url": "https://watchesbysjx.com/2015/03/introducing-the-omega-globemaster-a-modern-chronometer-with-a-retro-pie-pan-dial-with-specs-and-price.html"
     }
   ],
   "narrative": {
@@ -61,7 +61,16 @@
     "sources": [
       "https://monochrome-watches.com/omega-globemaster-review-fully-explained-baselworld-2015-price/",
       "https://www.fratellowatches.com/omega-globemaster/",
-      "https://www.luxurybazaar.com/grey-market/omega-globemaster/"
+      "https://www.luxurybazaar.com/grey-market/omega-globemaster/",
+      "https://watchesbysjx.com/2015/03/introducing-the-omega-globemaster-a-modern-chronometer-with-a-retro-pie-pan-dial-with-specs-and-price.html"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2015-01-01",
+      "person_or_event": "Globemaster release",
+      "description": "The Omega Constellation Globemaster launches with the Master Chronometer 8900 movement — the first mass-produced watch to pass METAS' antimagnetic and precision certification. The pie-pan dial and fluted bezel reference the 1952 Constellation.",
+      "source_url": "https://www.omegawatches.com/en-us/collection/constellation/globemaster"
+    }
+  ]
 }

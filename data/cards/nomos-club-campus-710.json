@@ -9,7 +9,7 @@
     "collection": "Club",
     "tier": "haute",
     "produced": {
-      "start_year": 2017,
+      "start_year": 2021,
       "end_year": null,
       "discontinued": false
     },
@@ -18,21 +18,29 @@
       "type": "manual"
     },
     "case": {
-      "diameter_mm": 36.4,
+      "diameter_mm": 36,
       "material": "stainless steel",
       "bezel": "smooth polished"
     },
-    "one_liner": "The entry Nomos — a 36.4mm hand-wound with the Alpha manufacture caliber, designed as the first serious mechanical watch for students and young collectors."
+    "one_liner": "The entry Nomos: a 36mm hand-wound watch with the in-house Alpha caliber, meant as a first mechanical watch for younger owners."
   },
   "retail": {
     "msrp_history": [
       {
-        "effective_year": 2017,
-        "price_usd": 1780,
-        "source_url": "https://nomos-glashuette.com/en/collections/club"
+        "effective_year": 2021,
+        "price_usd": 1500,
+        "source_url": "https://wornandwound.com/introducing-the-nomos-club-campus-in-absolute-gray-future-orange/"
       }
     ],
-    "current_msrp_usd": 1780
+    "current_msrp_usd": null,
+    "unsourced_prices": [
+      {
+        "effective_year": 2017,
+        "price_usd": 1780,
+        "source_url": "https://nomos-glashuette.com/en/collections/club",
+        "reason": "cited page does not load"
+      }
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -50,15 +58,19 @@
   },
   "provenance_events": [],
   "narrative": {
-    "story": "The Club Campus is the entry point to Nomos's manufacture lineup: the same Alpha hand-wind movement as the Tangente, in a smaller 36.4mm case with a more casual dial. Nomos designed the Campus line for students and first-time buyers, and the caseback is engravable — a deliberate gesture toward the graduation-gift market. The Club Campus is the most-cited entry German manufacture watch and the watch a collector cites when they want Glashütte watchmaking under $2,000.",
-    "collector_notes": "The Club line dates to 1992. The Campus variant (2017) uses the same Alpha movement but drops the date and simplifies the dial.",
+    "story": "The Club Campus is Nomos's first step into mechanical watches: the in-house Alpha hand-wound movement in a 36mm case with a California-style dial. Reference 710 is the Future Orange version, new for 2021. Nomos pitches the line as a graduation watch, and the solid caseback can be engraved.",
+    "collector_notes": "The Club Campus line arrived in 2017 with a California dial and the Alpha movement. The caseback can be engraved with up to 88 characters free of charge.",
     "starter_alternative": "orient-bambino-v4-ra-ac0900"
   },
   "meta": {
     "curated_by": "agent-global-coverage",
     "curated_date": "2026-08-04",
     "sources": [
-      "https://nomos-glashuette.com/en/collections/club"
+      "https://www.acejewelers.com/en/nomos-club-campus-710",
+      "https://monochrome-watches.com/introducing-nomos-club-campus-absolute-gray-future-orange-dials-2021-price/",
+      "https://watchesbysjx.com/2017/03/nomos-introduces-club-campus-the-affordable-graduates-watch-with-a-california-dial.html",
+      "https://escapementmagazine.com/articles/nomos-glashutte-club-campus-new-colours-for-2021/",
+      "https://wornandwound.com/introducing-the-nomos-club-campus-in-absolute-gray-future-orange/"
     ]
   }
 }

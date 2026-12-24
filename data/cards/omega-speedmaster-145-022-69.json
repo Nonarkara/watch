@@ -25,14 +25,16 @@
     "one_liner": "The 1969-1973 Speedmaster Professional with the caliber 861 — the reference worn on Apollo 11 and the first Moon landing."
   },
   "retail": {
-    "msrp_history": [
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 1969,
         "price_usd": 250,
-        "source_url": "https://www.omegawatches.com/watches/speedmaster/moonwatch/145-022-69"
+        "source_url": "https://www.omegawatches.com/watches/speedmaster/moonwatch/145-022-69",
+        "reason": "cited page does not load"
       }
-    ],
-    "current_msrp_usd": null
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -57,8 +59,6 @@
   "meta": {
     "curated_by": "agent-popular-100",
     "curated_date": "2026-08-03",
-    "sources": [
-      "https://www.omegawatches.com/watches/speedmaster/moonwatch/145-022-69"
-    ]
+    "sources": []
   }
 }

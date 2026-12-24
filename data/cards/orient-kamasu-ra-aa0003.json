@@ -3,7 +3,7 @@
   "id": "orient-kamasu-ra-aa0003",
   "identity": {
     "brand": "Orient",
-    "reference": "RA-AA0003R19B",
+    "reference": "RA-AA0003R19A",
     "name": "Kamasu",
     "nickname": "Kamasu",
     "collection": "Mako",
@@ -14,7 +14,7 @@
       "discontinued": false
     },
     "movement": {
-      "caliber": "F6724",
+      "caliber": "F6922",
       "type": "automatic"
     },
     "case": {
@@ -22,17 +22,30 @@
       "material": "stainless steel",
       "bezel": "unidirectional 60-min dive"
     },
-    "one_liner": "The sub-$250 automatic dive watch with sapphire crystal, 200m water resistance, and hacking — the most-recommended entry diver in Southeast Asia."
+    "one_liner": "An automatic dive watch with a sapphire crystal, 200m water resistance, hand-winding and hacking."
   },
   "retail": {
     "msrp_history": [
       {
         "effective_year": 2019,
-        "price_usd": 225,
-        "source_url": "https://orientwatch.com/collections/mako-kamasu"
+        "price_usd": 380,
+        "source_url": "https://www.fratellowatches.com/summer-special-hands-on-with-the-orient-kamasu/"
+      },
+      {
+        "effective_year": 2020,
+        "price_usd": 460,
+        "source_url": "https://web.archive.org/web/20200501225043id_/https://www.orientwatchusa.com/products/ra-aa0003r19a"
       }
     ],
-    "current_msrp_usd": 225
+    "current_msrp_usd": null,
+    "unsourced_prices": [
+      {
+        "effective_year": 2019,
+        "price_usd": 225,
+        "source_url": "https://orientwatch.com/collections/mako-kamasu",
+        "reason": "cited page does not load"
+      }
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -50,15 +63,17 @@
   },
   "provenance_events": [],
   "narrative": {
-    "story": "The Kamasu (Japanese for barracuda) pairs Orient's in-house F6724 automatic with a sapphire crystal and 200m water resistance at a price that undercuts Seiko and Citizen by a wide margin. Orient sells it in Asia under the Mako III name; the Kamasu designation is the one most collectors cite. It is the most-recommended sub-$300 automatic dive watch in the SEA market and the watch a first-time buyer lands on before graduating to a Seiko Prospex or a Tudor Black Bay.",
-    "collector_notes": "The Kamasu and the Mako III share the same F6724 movement and case; the naming varies by market. Sapphire crystal and a solid end-link bracelet distinguish it from the older Mako II.",
+    "story": "Kamasu is the Japanese word for barracuda, and the triangular hour marker and arrow hands resemble teeth. The 41.8mm stainless steel case has a flat sapphire crystal, a screw-down crown, a 120-click unidirectional bezel and 200m water resistance. It is also called the Mako III.",
+    "collector_notes": "It runs on Orient's caliber F6922, which hand-winds and hacks, with day and date and about 40 hours of power reserve.",
     "starter_alternative": null
   },
   "meta": {
     "curated_by": "agent-global-coverage",
     "curated_date": "2026-08-04",
     "sources": [
-      "https://orientwatch.com/collections/mako-kamasu"
+      "https://web.archive.org/web/20200501225043id_/https://www.orientwatchusa.com/products/ra-aa0003r19a",
+      "https://deployant.com/review-the-new-dark-green-mako-iii-kamasu-by-orient/",
+      "https://www.fratellowatches.com/summer-special-hands-on-with-the-orient-kamasu/"
     ]
   }
 }

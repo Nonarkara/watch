@@ -11,7 +11,8 @@
     "produced": {
       "start_year": 1994,
       "end_year": null,
-      "discontinued": false
+      "discontinued": true,
+      "end_year_note": "The sources we found say it is discontinued but give no year."
     },
     "movement": {
       "caliber": "L901.0",
@@ -19,20 +20,22 @@
     },
     "case": {
       "diameter_mm": 38.5,
-      "material": "18k yellow gold",
+      "material": "950 platinum",
       "bezel": "fixed, polished"
     },
-    "one_liner": "The Lange 1 — the watch that announced A. Lange & Söhne's return to the world in 1994, the 38.5mm yellow-gold case, the off-centre dial layout, the outsize date."
+    "one_liner": "Lange 1 reference 101.025: 38.5mm platinum case, hand-wound calibre L901.0, off-centre dial and outsize date."
   },
   "retail": {
-    "msrp_history": [
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 1994,
         "price_usd": 38000,
-        "source_url": "https://www.alange-soehne.com/en/collection/lange-1"
+        "source_url": "https://www.alange-soehne.com/en/collection/lange-1",
+        "reason": "cited page does not load"
       }
-    ],
-    "current_msrp_usd": 38000
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -52,20 +55,30 @@
     {
       "date": "1994-10-24",
       "person_or_event": "Lange 1 launch",
-      "description": "Walter Lange presents the Lange 1 in Dresden on 24 October 1994, four years after German reunification.",
-      "source_url": "https://www.alange-soehne.com/en/collection/lange-1"
+      "description": "A. Lange & Söhne presented the Lange 1 at the Residential Palace in Dresden on 24 October 1994. It was one of the first four wristwatches of the brand's new era.",
+      "source_url": "https://www.alange-soehne.com/en/stories/lange1-25th-anniversary"
     }
   ],
   "narrative": {
-    "story": "The Lange 1 is the watch that announced A. Lange & Söhne's return to the world after the fall of the Berlin Wall. The off-centre dial layout (with the main dial at 9, a small seconds subdial at 5, and a power-reserve indicator at 3) is the most-cited watchmaking layout of the post-1994 era.",
-    "collector_notes": "The 101.025 is the original Lange 1 in 18k yellow gold with the silver dial.",
+    "story": "The Lange 1 was one of the first four wristwatches A. Lange & Söhne presented in Dresden on 24 October 1994, at the start of its new era. It has an off-centre dial layout and an outsize date.",
+    "collector_notes": "The 101.025 is the Lange 1 in 950 platinum with a rhodié dial. It is not part of the current Lange collection.",
     "starter_alternative": null
   },
   "meta": {
     "curated_by": "agent-asia-coverage",
     "curated_date": "2026-08-02",
     "sources": [
-      "https://www.alange-soehne.com/en/collection/lange-1"
+      "https://www.alange-soehne.com/us-en/timepieces/lange-1/lange-1/lange-1-in-950-platinum-101-025",
+      "https://www.alange-soehne.com/en/stories/lange1-25th-anniversary",
+      "https://timeandtidewatches.com/a-lange-sohne-lange-1-the-icons/"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "1994-10-24",
+      "person_or_event": "Lange 1 launch",
+      "description": "Walter Lange presents the Lange 1 in Dresden on 24 October 1994, four years after German reunification.",
+      "source_url": "https://www.alange-soehne.com/en/collection/lange-1"
+    }
+  ]
 }

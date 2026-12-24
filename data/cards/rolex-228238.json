@@ -46,8 +46,8 @@
     {
       "date": "2015-01-01",
       "person_or_event": "Day-Date 40 228238",
-      "description": "The 228238 is the modern 40mm yellow-gold Day-Date 40 — the 36mm 118238 replaced by the larger 40mm case that became the brand's most-photographed Day-Date.",
-      "source_url": "https://www.hodinkee.com/articles/rolex-day-date-40-buying-guide"
+      "description": "Rolex introduced the Day-Date 40, including the yellow gold 228238, in 2015 with calibre 3255. It replaced the 41 mm Day-Date II, and the 36 mm Day-Date stayed on sale.",
+      "source_url": "https://bobswatches.com/rolex-blog/?p=15262"
     }
   ],
   "narrative": {
@@ -58,6 +58,17 @@
   "meta": {
     "curated_by": "agent-rolex",
     "curated_date": "2026-07-31",
-    "sources": []
-  }
+    "sources": [
+      "https://bobswatches.com/rolex-blog/?p=15262",
+      "https://timeandtidewatches.com/?p=781"
+    ]
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2015-01-01",
+      "person_or_event": "Day-Date 40 228238",
+      "description": "The 228238 is the modern 40mm yellow-gold Day-Date 40 — the 36mm 118238 replaced by the larger 40mm case that became the brand's most-photographed Day-Date.",
+      "source_url": "https://www.hodinkee.com/articles/rolex-day-date-40-buying-guide"
+    }
+  ]
 }

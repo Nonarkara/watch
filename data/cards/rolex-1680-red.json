@@ -4,12 +4,12 @@
   "identity": {
     "brand": "Rolex",
     "reference": "1680",
-    "name": "Submariner Date",
+    "name": "Submariner Date, red dial",
     "nickname": "Red Sub",
     "collection": "Submariner",
     "tier": "crown",
     "produced": {
-      "start_year": 1969,
+      "start_year": 1967,
       "end_year": 1975,
       "discontinued": true
     },
@@ -22,7 +22,7 @@
       "material": "stainless steel",
       "bezel": "black aluminum insert"
     },
-    "one_liner": "The first Submariner with a date, wearing red 'Submariner' dial text for roughly its first six years of production."
+    "one_liner": "The first Submariner with a date, with red 'Submariner' dial text until about 1975."
   },
   "retail": {
     "msrp_history": [],
@@ -86,10 +86,10 @@
   },
   "provenance_events": [
     {
-      "date": "1975-01-01",
-      "person_or_event": "Submariner Date 1680 release",
-      "description": "The 1680 is the first Submariner Date, with a cyclops, and runs 1975-1979. The \"Red Submariner\" text below 6 o'clock identifies Mk1 examples and remains the most-cited variant among vintage Submariner Date collectors.",
-      "source_url": "https://www.hodinkee.com/articles/rolex-submariner-1680-buying-guide"
+      "date": "1967-01-01",
+      "person_or_event": "First Submariner with a date",
+      "description": "Rolex introduced the 1680 in 1967 as its first Submariner with a date. Dials up to about 1975 print \"Submariner\" in red.",
+      "source_url": "https://www.bobswatches.com/rolex-blog/watch-review/5-facts-red-submariner-1680.html"
     }
   ],
   "narrative": {
@@ -102,7 +102,16 @@
     "curated_date": "2026-07-31",
     "sources": [
       "https://onlineonly.christies.com/s/christies-watches-online-watch-out-summer/rolex-red-submariner-ref-1680-4/42077",
-      "https://onlineonly.christies.com/s/christies-watches-online-play-time/rolex-tropical-red-submariner-ref-1680-97/62209"
+      "https://onlineonly.christies.com/s/christies-watches-online-play-time/rolex-tropical-red-submariner-ref-1680-97/62209",
+      "https://www.bobswatches.com/rolex-blog/watch-review/5-facts-red-submariner-1680.html"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "1975-01-01",
+      "person_or_event": "Submariner Date 1680 release",
+      "description": "The 1680 is the first Submariner Date, with a cyclops, and runs 1975-1979. The \"Red Submariner\" text below 6 o'clock identifies Mk1 examples and remains the most-cited variant among vintage Submariner Date collectors.",
+      "source_url": "https://www.hodinkee.com/articles/rolex-submariner-1680-buying-guide"
+    }
+  ]
 }

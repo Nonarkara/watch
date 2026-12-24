@@ -44,10 +44,10 @@
   },
   "provenance_events": [
     {
-      "date": "2021-09-01",
-      "person_or_event": "PRX 40 reissue",
-      "description": "Tissot reissues the 1978 PRX 40 in steel with the integrated bracelet. The 2021 reissue is the first Tissot PRX with a Powermatic 80 automatic movement, at a $700 retail price. The release is the most-cited entry-luxury integrated-bracelet launch of the 2020s.",
-      "source_url": "https://www.tissot.com/en-us/watches/t-classic/t137-407-11-051-00"
+      "date": "2021-02-26",
+      "person_or_event": "PRX quartz revival",
+      "description": "Tissot brought back the PRX on 26 February 2021 as a 40 mm quartz watch based on a 1978 design with an integrated bracelet. An automatic version followed in August.",
+      "source_url": "https://openers.jp/en/watch-and-jewelry/watch-and-jewelry_watch-news/k4GU7"
     }
   ],
   "narrative": {
@@ -58,6 +58,18 @@
   "meta": {
     "curated_by": "main-session",
     "curated_date": "2026-07-31",
-    "sources": []
-  }
+    "sources": [
+      "https://openers.jp/en/watch-and-jewelry/watch-and-jewelry_watch-news/k4GU7",
+      "https://hypebeast.com/2021/3/tissot-revives-1970s-slimline-integrated-bracelet-prx-collection",
+      "https://openers.jp/en/watch-and-jewelry/watch-and-jewelry_watch-news/DcATm"
+    ]
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2021-09-01",
+      "person_or_event": "PRX 40 reissue",
+      "description": "Tissot reissues the 1978 PRX 40 in steel with the integrated bracelet. The 2021 reissue is the first Tissot PRX with a Powermatic 80 automatic movement, at a $700 retail price. The release is the most-cited entry-luxury integrated-bracelet launch of the 2020s.",
+      "source_url": "https://www.tissot.com/en-us/watches/t-classic/t137-407-11-051-00"
+    }
+  ]
 }
