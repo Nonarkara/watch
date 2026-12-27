@@ -8,20 +8,33 @@
     "nickname": null,
     "collection": "Grand Complications",
     "tier": "trinity",
-    "produced": { "start_year": 2017, "end_year": null, "discontinued": false },
-    "movement": { "caliber": "324 S Q", "type": "automatic" },
-    "case": { "diameter_mm": 40, "material": "white gold", "bezel": "polished, stepped lugs" },
+    "produced": {
+      "start_year": 2017,
+      "end_year": null,
+      "discontinued": false
+    },
+    "movement": {
+      "caliber": "324 S Q",
+      "type": "automatic"
+    },
+    "case": {
+      "diameter_mm": 40,
+      "material": "white gold",
+      "bezel": "polished, stepped lugs"
+    },
     "one_liner": "A 1940s-styled perpetual calendar — cream lacquer dial, syringe hands, triple-stepped lugs — on a current automatic caliber."
   },
   "retail": {
-    "msrp_history": [
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 2017,
         "price_usd": 78000,
-        "source_url": "https://static.patek.com/pdf/pressreleases/en/2017_PatekPhilippe_Perpetual_Calendar_Ref_5320G.pdf"
+        "source_url": "https://static.patek.com/pdf/pressreleases/en/2017_PatekPhilippe_Perpetual_Calendar_Ref_5320G.pdf",
+        "reason": "cited page does not state this price"
       }
-    ],
-    "current_msrp_usd": null
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -29,7 +42,11 @@
   },
   "scarcity_inputs": {
     "brand_production_est": null,
-    "limited_edition": { "is_limited": false, "stated_size": null, "source_url": null },
+    "limited_edition": {
+      "is_limited": false,
+      "stated_size": null,
+      "source_url": null
+    },
     "waitlist_evidence": [],
     "auction_appearances_5y": null
   },

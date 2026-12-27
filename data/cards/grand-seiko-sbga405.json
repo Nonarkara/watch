@@ -25,14 +25,16 @@
     "one_liner": "The titanium Snowflake — same textured dial and 9R65 Spring Drive movement as the steel SBGA211, in a 41mm titanium case for half the weight."
   },
   "retail": {
-    "msrp_history": [
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 2017,
         "price_usd": 6300,
-        "source_url": "https://www.grandseiko.com/us-en/collections/sbga405"
+        "source_url": "https://www.grandseiko.com/us-en/collections/sbga405",
+        "reason": "cited page does not load"
       }
-    ],
-    "current_msrp_usd": 6300
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -48,20 +50,7 @@
     "waitlist_evidence": [],
     "auction_appearances_5y": null
   },
-  "provenance_events": [
-    {
-      "date": "2017-04-15",
-      "person_or_event": "SBGA405 release",
-      "description": "Grand Seiko releases the titanium Snowflake (SBGA405) — 41mm titanium case, 9R65 Spring Drive movement, textured dial.",
-      "source_url": "https://www.grandseiko.com/us-en/collections/sbga405"
-    },
-    {
-      "date": "2017-01-01",
-      "person_or_event": "Snowflake Titanium release",
-      "description": "Grand Seiko releases the SBGA405 titanium Snowflake — 41mm titanium case, 9R65 Spring Drive movement, textured dial. The titanium case is the most-cited Asian-market Grand Seiko because of the lighter weight and the cleaner dial reading in low light.",
-      "source_url": "https://www.grandseiko.com/us-en/collections/sbga405"
-    }
-  ],
+  "provenance_events": [],
   "narrative": {
     "story": "The SBGA405 is the titanium version of the most-cited modern Grand Seiko — the Snowflake. Same 41mm case dimensions as the steel SBGA211, but in titanium for half the weight. The dial is the same textured white pattern that catches light like falling snow.",
     "collector_notes": "The titanium case is 41mm but wears 40mm because of the lugs. The dial is the most-cited modern Grand Seiko pattern.",
@@ -73,5 +62,21 @@
     "sources": [
       "https://www.grandseiko.com/us-en/collections/sbga405"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2017-04-15",
+      "person_or_event": "SBGA405 release",
+      "description": "Grand Seiko releases the titanium Snowflake (SBGA405) — 41mm titanium case, 9R65 Spring Drive movement, textured dial.",
+      "source_url": "https://www.grandseiko.com/us-en/collections/sbga405",
+      "reason": "cited page does not load"
+    },
+    {
+      "date": "2017-01-01",
+      "person_or_event": "Snowflake Titanium release",
+      "description": "Grand Seiko releases the SBGA405 titanium Snowflake — 41mm titanium case, 9R65 Spring Drive movement, textured dial. The titanium case is the most-cited Asian-market Grand Seiko because of the lighter weight and the cleaner dial reading in low light.",
+      "source_url": "https://www.grandseiko.com/us-en/collections/sbga405",
+      "reason": "cited page does not load"
+    }
+  ]
 }

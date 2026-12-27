@@ -8,16 +8,33 @@
     "nickname": "Batgirl",
     "collection": "GMT-Master II",
     "tier": "crown",
-    "produced": { "start_year": 2019, "end_year": null, "discontinued": false },
-    "movement": { "caliber": "3285", "type": "automatic" },
-    "case": { "diameter_mm": 40, "material": "Oystersteel", "bezel": "blue-black Cerachrom" },
+    "produced": {
+      "start_year": 2019,
+      "end_year": null,
+      "discontinued": false
+    },
+    "movement": {
+      "caliber": "3285",
+      "type": "automatic"
+    },
+    "case": {
+      "diameter_mm": 40,
+      "material": "Oystersteel",
+      "bezel": "blue-black Cerachrom"
+    },
     "one_liner": "The blue-black GMT-Master II reissued in 2019 with caliber 3285 and a Jubilee bracelet."
   },
   "retail": {
-    "msrp_history": [
-      { "effective_year": 2025, "price_usd": 11100, "source_url": "https://atlasluxury.us/rolex-price-guide-2025/" }
-    ],
-    "current_msrp_usd": 11100
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
+      {
+        "effective_year": 2025,
+        "price_usd": 11100,
+        "source_url": "https://atlasluxury.us/rolex-price-guide-2025/",
+        "reason": "cited page does not state this price"
+      }
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -25,7 +42,11 @@
   },
   "scarcity_inputs": {
     "brand_production_est": null,
-    "limited_edition": { "is_limited": false, "stated_size": null, "source_url": null },
+    "limited_edition": {
+      "is_limited": false,
+      "stated_size": null,
+      "source_url": null
+    },
     "waitlist_evidence": [],
     "auction_appearances_5y": null
   },

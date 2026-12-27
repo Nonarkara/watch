@@ -25,14 +25,16 @@
     "one_liner": "The 2022 full-metal G-Shock that became a horological moment — the same octagonal case as the 2100 Casioak, in a 40mm stainless steel body with Tough Solar and Bluetooth."
   },
   "retail": {
-    "msrp_history": [
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 2022,
         "price_usd": 500,
-        "source_url": "https://www.casio.com/products/watches/g-shock/gm-b2100d-1a"
+        "source_url": "https://www.casio.com/products/watches/g-shock/gm-b2100d-1a",
+        "reason": "cited page does not load"
       }
-    ],
-    "current_msrp_usd": 500
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -48,16 +50,9 @@
     "waitlist_evidence": [],
     "auction_appearances_5y": null
   },
-  "provenance_events": [
-    {
-      "date": "2022-04-15",
-      "person_or_event": "GM-B2100 release",
-      "description": "Casio releases the GM-B2100 in stainless steel with the same octagonal 2100 case as the 2019 Casioak GA-2100 — full metal, Tough Solar, Bluetooth, 200m water resistance.",
-      "source_url": "https://www.casio.com/products/watches/g-shock/gm-b2100d-1a"
-    }
-  ],
+  "provenance_events": [],
   "narrative": {
-    "story": "The 2019 GA-2100 Casioak was Casio's most-cited 21st-century G-Shock. The 2022 GM-B2100 brought the same case in full stainless steel with Tough Solar radio-controlled accuracy and Bluetooth, at $500. The result: a $500 watch that wears like a Royal Oak and ticks like a Casio.",
+    "story": "The 2019 GA-2100 Casioak was Casio's most-cited 21st-century G-Shock. The 2022 GM-B2100 brought the same case in full stainless steel with Tough Solar radio-controlled accuracy and Bluetooth. The result: a watch that wears like a Royal Oak and ticks like a Casio.",
     "collector_notes": "The full-metal case weighs 167g — about 3x the resin 2100. The dial is a black sunray with applied indices.",
     "starter_alternative": null
   },
@@ -67,5 +62,14 @@
     "sources": [
       "https://www.casio.com/products/watches/g-shock/gm-b2100d-1a"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2022-04-15",
+      "person_or_event": "GM-B2100 release",
+      "description": "Casio releases the GM-B2100 in stainless steel with the same octagonal 2100 case as the 2019 Casioak GA-2100 — full metal, Tough Solar, Bluetooth, 200m water resistance.",
+      "source_url": "https://www.casio.com/products/watches/g-shock/gm-b2100d-1a",
+      "reason": "cited page does not load"
+    }
+  ]
 }

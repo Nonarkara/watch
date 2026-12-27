@@ -25,14 +25,16 @@
     "one_liner": "The 2023 Carrera Glassbox — the 1963 Heuer Carrera reissue with the domed sapphire crystal and the in-house Heuer 02 caliber. The most-cited modern TAG Heuer sport chronograph."
   },
   "retail": {
-    "msrp_history": [
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 2023,
         "price_usd": 7400,
-        "source_url": "https://www.tagheuer.com/us/en/timepieces/collection-carrera/cbs2210"
+        "source_url": "https://www.tagheuer.com/us/en/timepieces/collection-carrera/cbs2210",
+        "reason": "cited page does not load"
       }
-    ],
-    "current_msrp_usd": 7400
+    ]
   },
   "market_evidence": {
     "comps": [],

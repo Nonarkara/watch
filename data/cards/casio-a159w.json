@@ -25,14 +25,16 @@
     "one_liner": "The 1987 A159 — the chrome-and-resin square watch that defined the affordable digital category. The F-91W's slightly fancier sibling."
   },
   "retail": {
-    "msrp_history": [
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 1987,
         "price_usd": 30,
-        "source_url": "https://www.casio.com/products/watches/vintage/a159w-1"
+        "source_url": "https://www.casio.com/products/watches/vintage/a159w-1",
+        "reason": "cited page does not load"
       }
-    ],
-    "current_msrp_usd": 30
+    ]
   },
   "market_evidence": {
     "comps": [],

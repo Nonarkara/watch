@@ -25,14 +25,16 @@
     "one_liner": "The 42mm square-instrument three-hand watch — the 1990s cockpit-panel design language that has defined Bell & Ross since the BR 01."
   },
   "retail": {
-    "msrp_history": [
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 2017,
         "price_usd": 3500,
-        "source_url": "https://www.bell-ross.com/en/collection/br-03"
+        "source_url": "https://www.bell-ross.com/en/collection/br-03",
+        "reason": "cited page does not load"
       }
-    ],
-    "current_msrp_usd": 3500
+    ]
   },
   "market_evidence": {
     "comps": [],

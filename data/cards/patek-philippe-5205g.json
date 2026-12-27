@@ -25,14 +25,16 @@
     "one_liner": "The 2013 annual calendar with the in-house 324 S QA LU 24H, the day/date/month/moon phase/24-hour in a concentric sub-dial, the most popular Patek complications piece in Asia."
   },
   "retail": {
-    "msrp_history": [
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 2013,
         "price_usd": 44000,
-        "source_url": "https://www.patek.com/en/collection/complications/5205G-013"
+        "source_url": "https://www.patek.com/en/collection/complications/5205G-013",
+        "reason": "cited page does not state this price"
       }
-    ],
-    "current_msrp_usd": 44000
+    ]
   },
   "market_evidence": {
     "comps": [],

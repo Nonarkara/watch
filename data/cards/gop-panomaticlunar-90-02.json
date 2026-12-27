@@ -25,14 +25,16 @@
     "one_liner": "The PanoMaticLunar with the asymmetric panodate dial layout and an in-house moon-phase — the most-cited Glashütte Original complication."
   },
   "retail": {
-    "msrp_history": [
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 2016,
         "price_usd": 10000,
-        "source_url": "https://www.glashuette-original.com/en/collections/pano"
+        "source_url": "https://www.glashuette-original.com/en/collections/pano",
+        "reason": "cited page does not state this price"
       }
-    ],
-    "current_msrp_usd": 10000
+    ]
   },
   "market_evidence": {
     "comps": [],

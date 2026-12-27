@@ -25,14 +25,16 @@
     "one_liner": "The Citizen Attesa Chrono Satellite Wave — 43.5mm titanium, GPS satellite time sync, eco-drive solar, perpetual calendar, chronograph."
   },
   "retail": {
-    "msrp_history": [
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 2023,
         "price_usd": 1800,
-        "source_url": "https://www.citizenwatch-global.com/watches/attesa/at8185-71e/"
+        "source_url": "https://www.citizenwatch-global.com/watches/attesa/at8185-71e/",
+        "reason": "cited page does not state this price"
       }
-    ],
-    "current_msrp_usd": 1800
+    ]
   },
   "market_evidence": {
     "comps": [],

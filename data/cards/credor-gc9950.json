@@ -25,14 +25,16 @@
     "one_liner": "Credor's hand-finished Spring Drive with a hand-painted porcelain dial — a high-end Seiko sub-brand, not Grand Seiko, the quietest haute horlogerie from a Japanese company."
   },
   "retail": {
-    "msrp_history": [
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 2014,
         "price_usd": 38000,
-        "source_url": "https://www.credor.com/"
+        "source_url": "https://www.credor.com/",
+        "reason": "cited page does not state this price"
       }
-    ],
-    "current_msrp_usd": 38000
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -48,14 +50,7 @@
     "waitlist_evidence": [],
     "auction_appearances_5y": null
   },
-  "provenance_events": [
-    {
-      "date": "2014-01-01",
-      "person_or_event": "Eichi II release",
-      "description": "Credor (Seiko's hand-finished sub-brand) releases the Eichi II with a 7R14 hand-wound Spring Drive movement and a hand-painted Arita porcelain dial, in a 39mm white-gold case.",
-      "source_url": "https://www.credor.com/"
-    }
-  ],
+  "provenance_events": [],
   "narrative": {
     "story": "Credor is the in-house hand-finished line within the Seiko group. The Eichi II is Credor's most-photographed piece: a 39mm white-gold case, a hand-painted Arita porcelain dial with a single Arabic \"12\" numeral, and a 7R14 hand-wound Spring Drive movement.",
     "collector_notes": "The Arita porcelain dial is hand-painted by a single artisan — each dial is a one-off work. The power-reserve indicator wanders across the dial in 60 minutes, like a slow minute hand.",
@@ -67,5 +62,14 @@
     "sources": [
       "https://www.credor.com/"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2014-01-01",
+      "person_or_event": "Eichi II release",
+      "description": "Credor (Seiko's hand-finished sub-brand) releases the Eichi II with a 7R14 hand-wound Spring Drive movement and a hand-painted Arita porcelain dial, in a 39mm white-gold case.",
+      "source_url": "https://www.credor.com/",
+      "reason": "cited page does not state this"
+    }
+  ]
 }

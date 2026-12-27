@@ -22,17 +22,19 @@
       "material": "stainless steel",
       "bezel": "fixed steel"
     },
-    "one_liner": "The 1995 Casio MTP — the $30 stainless-steel quartz that defined \"an affordable dress watch you do not have to think about\". The most-cited entry into the watch world."
+    "one_liner": "The 1995 Casio MTP — the stainless-steel quartz that defined \"an affordable dress watch you do not have to think about\". The most-cited entry into the watch world."
   },
   "retail": {
-    "msrp_history": [
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 1995,
         "price_usd": 30,
-        "source_url": "https://www.casio.com/products/watches/standard/mtp-v002d-1b3"
+        "source_url": "https://www.casio.com/products/watches/standard/mtp-v002d-1b3",
+        "reason": "cited page does not load"
       }
-    ],
-    "current_msrp_usd": 30
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -50,7 +52,7 @@
   },
   "provenance_events": [],
   "narrative": {
-    "story": "The MTP-V002D was introduced in 1995 as the stainless-steel dress watch at the bottom of the Casio catalogue. The 1330 quartz module is the standard Casio three-hand quartz. The case is 38mm stainless steel with a mineral crystal. The result: a $30 watch that does not look like a $30 watch, with a 3-year battery and a 50m water resistance. The MTP is the most-cited entry into the watch world, and the watch a collector buys as their first watch before they know anything about watches.",
+    "story": "The MTP-V002D was introduced in 1995 as the stainless-steel dress watch at the bottom of the Casio catalogue. The 1330 quartz module is the standard Casio three-hand quartz. The case is 38mm stainless steel with a mineral crystal. The result: an inexpensive watch that does not look inexpensive, with a 3-year battery and a 50m water resistance. The MTP is the most-cited entry into the watch world, and the watch a collector buys as their first watch before they know anything about watches.",
     "collector_notes": "The MTP-V002D-1B3 has a black dial with gold-tone hands and markers. The matching day-date version (MTP-VD01) is the most-cited budget watch in the world.",
     "starter_alternative": "casio-f-91w"
   },

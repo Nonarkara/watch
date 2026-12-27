@@ -42,14 +42,7 @@
     "waitlist_evidence": [],
     "auction_appearances_5y": null
   },
-  "provenance_events": [
-    {
-      "date": "2020-09-01",
-      "person_or_event": "Marine Master 300 reinterpretation",
-      "description": "The SLA023 is the 2020 reinterpretation of the 1968 62.5-600 Marine Master — a 44mm titanium-cased diver with a ceramic bezel, sold at 1,968-piece limited release worldwide.",
-      "source_url": "https://www.seikowatches.com/us-en/products/prospex/sla023j1"
-    }
-  ],
+  "provenance_events": [],
   "narrative": {
     "story": "The SLA023 continues the Marine Master 300 lineage that traces back to Seiko's 1968 professional diver, running caliber 8L35 — a manually assembled, 192-part automatic built at the Shizukuishi Watch Studio using techniques shared with Grand Seiko's caliber 9S. It uses a monobloc case with no separate caseback, the movement accessed through the crystal, paired with a ceramic 120-click bezel and 300m water resistance. Seiko finished it in a blue sunburst dial rather than the black dial of the original 1968 reference.",
     "collector_notes": "Currently shown as sold out at multiple authorized dealers rather than formally discontinued by Seiko; confirm current availability before assuming it's off the market for good.",
@@ -62,5 +55,14 @@
       "https://atelierdegriff.com/2020/05/14/hands-on-seiko-sla023/",
       "https://www.cwwatchshop.com/products/seiko-prospex-marine-master-300m-blue-dial-ref-sla023"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2020-09-01",
+      "person_or_event": "Marine Master 300 reinterpretation",
+      "description": "The SLA023 is the 2020 reinterpretation of the 1968 62.5-600 Marine Master — a 44mm titanium-cased diver with a ceramic bezel, sold at 1,968-piece limited release worldwide.",
+      "source_url": "https://www.seikowatches.com/us-en/products/prospex/sla023j1",
+      "reason": "cited page does not load"
+    }
+  ]
 }

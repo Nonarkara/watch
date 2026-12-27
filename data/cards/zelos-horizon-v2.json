@@ -22,17 +22,19 @@
       "material": "CuSn6 bronze case",
       "bezel": "unidirectional ceramic dive bezel"
     },
-    "one_liner": "A Singaporean microbrand's bronze dive watch — 300m water resistance, ceramic bezel, and the patina bronze in a 40mm case for under $600."
+    "one_liner": "A Singaporean microbrand's bronze dive watch — 300m water resistance, ceramic bezel, and the patina bronze in a 40mm case."
   },
   "retail": {
-    "msrp_history": [
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 2023,
         "price_usd": 549,
-        "source_url": "https://zeloswatches.com/products/horizon-v2-bronze"
+        "source_url": "https://zeloswatches.com/products/horizon-v2-bronze",
+        "reason": "cited page does not load"
       }
-    ],
-    "current_msrp_usd": 549
+    ]
   },
   "market_evidence": {
     "comps": [],

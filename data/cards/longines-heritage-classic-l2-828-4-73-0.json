@@ -25,14 +25,16 @@
     "one_liner": "The 38.5mm Heritage Classic Sector — the 1930s Longines sector-dial reissue with the L893 caliber. The most-cited modern Longines dress watch."
   },
   "retail": {
-    "msrp_history": [
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 2019,
         "price_usd": 2300,
-        "source_url": "https://www.longines.com/en-us/watch-heritage-classic-l2-828-4-73-0"
+        "source_url": "https://www.longines.com/en-us/watch-heritage-classic-l2-828-4-73-0",
+        "reason": "cited page does not state this price"
       }
-    ],
-    "current_msrp_usd": 2300
+    ]
   },
   "market_evidence": {
     "comps": [],

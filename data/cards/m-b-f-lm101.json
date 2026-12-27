@@ -25,14 +25,16 @@
     "one_liner": "The MB&F watch that hangs the balance wheel above the dial on a vertical arch — a 14mm balance with a 2.5Hz oscillation, visible from the front. The most-cited contemporary haute horlogerie design of the 2010s."
   },
   "retail": {
-    "msrp_history": [
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 2014,
         "price_usd": 75000,
-        "source_url": "https://www.mbandf.com/en/legacy-machine/lm101"
+        "source_url": "https://www.mbandf.com/en/legacy-machine/lm101",
+        "reason": "cited page does not load"
       }
-    ],
-    "current_msrp_usd": 75000
+    ]
   },
   "market_evidence": {
     "comps": [],

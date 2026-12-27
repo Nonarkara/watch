@@ -8,16 +8,33 @@
     "nickname": null,
     "collection": "Aquaracer",
     "tier": "attainable",
-    "produced": { "start_year": 2005, "end_year": 2021, "discontinued": true },
-    "movement": { "caliber": "Quartz (ETA-based)", "type": "quartz" },
-    "case": { "diameter_mm": 43, "material": "stainless steel", "bezel": "unidirectional black aluminum dive bezel, brushed and polished steel case with six grip studs" },
+    "produced": {
+      "start_year": 2005,
+      "end_year": 2021,
+      "discontinued": true
+    },
+    "movement": {
+      "caliber": "Quartz (ETA-based)",
+      "type": "quartz"
+    },
+    "case": {
+      "diameter_mm": 43,
+      "material": "stainless steel",
+      "bezel": "unidirectional black aluminum dive bezel, brushed and polished steel case with six grip studs"
+    },
     "one_liner": "The Aquaracer line's mid-2000s quartz three-hand: the watch on the founder's wrist, gifted by his father in 2005, still running 20 years later."
   },
   "retail": {
-    "msrp_history": [
-      { "effective_year": 2005, "price_usd": 1100, "source_url": "https://www.tagheuer.com/us/en/collection/aquaracer.html" }
-    ],
-    "current_msrp_usd": null
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
+      {
+        "effective_year": 2005,
+        "price_usd": 1100,
+        "source_url": "https://www.tagheuer.com/us/en/collection/aquaracer.html",
+        "reason": "cited page does not load"
+      }
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -25,7 +42,11 @@
   },
   "scarcity_inputs": {
     "brand_production_est": null,
-    "limited_edition": { "is_limited": false, "stated_size": null, "source_url": null },
+    "limited_edition": {
+      "is_limited": false,
+      "stated_size": null,
+      "source_url": null
+    },
     "waitlist_evidence": [],
     "auction_appearances_5y": null
   },
@@ -34,7 +55,7 @@
       "date": "2005-07-30",
       "person_or_event": "Founder's father gifts the watch on the day the founder received his MIT admission letter",
       "description": "The watch was bought in Bangkok in July 2005. The founder's father, a technical engineer, was the one who taught him to read a movement by holding it up to the light. The photo in /about/founder-2005.jpg is from that day. The watch was worn through the founder's four years at MIT and through fifteen years of travel since. It has been serviced three times (battery, gaskets) and is still running. The 20-year battery life of the quartz movement is not an accident; it is the design.",
-      "source_url": "https://www.tagheuer.com/us/en/collection/aquaracer.html"
+      "source_url": "https://watch.nonarkara.org/about/founder-2005.jpg"
     }
   ],
   "narrative": {

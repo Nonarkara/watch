@@ -25,14 +25,16 @@
     "one_liner": "Minase's hand-made 41mm case with seven sapphire windows in the side that show the movement — a small atelier in Akita, Japan, with a five-axis CNC case and a hand-finished movement."
   },
   "retail": {
-    "msrp_history": [
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 2020,
         "price_usd": 5500,
-        "source_url": "https://minase-watches.com/"
+        "source_url": "https://minase-watches.com/",
+        "reason": "cited page does not state this price"
       }
-    ],
-    "current_msrp_usd": 5500
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -48,14 +50,7 @@
     "waitlist_evidence": [],
     "auction_appearances_5y": null
   },
-  "provenance_events": [
-    {
-      "date": "2020-06-01",
-      "person_or_event": "7 Windows release",
-      "description": "Minase releases the 7 Windows in Akita, Japan — a 41mm steel case with seven sapphire windows in the sides that show the hand-finished movement.",
-      "source_url": "https://minase-watches.com/"
-    }
-  ],
+  "provenance_events": [],
   "narrative": {
     "story": "Minase is a small atelier in Akita, Japan, run by Yoshihiro Satoh. The 7 Windows is their most-photographed piece: a 41mm steel case with seven sapphire windows in the sides that show the hand-finished movement.",
     "collector_notes": "The case is milled from a single block of steel using a five-axis CNC — the angular cuts at the lugs are not stamped or moulded but milled.",
@@ -67,5 +62,14 @@
     "sources": [
       "https://minase-watches.com/"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2020-06-01",
+      "person_or_event": "7 Windows release",
+      "description": "Minase releases the 7 Windows in Akita, Japan — a 41mm steel case with seven sapphire windows in the sides that show the hand-finished movement.",
+      "source_url": "https://minase-watches.com/",
+      "reason": "cited page does not state this"
+    }
+  ]
 }

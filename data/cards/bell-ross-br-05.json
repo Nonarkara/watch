@@ -22,17 +22,19 @@
       "material": "stainless steel",
       "bezel": "integrated square with rounded bezel ring"
     },
-    "one_liner": "The 2019 BR 05 — Bell & Ross's integrated-bracelet sport watch, the case that competes with the Royal Oak and the Nautilus at the sub-$5,000 price point."
+    "one_liner": "The 2019 BR 05 — Bell & Ross's integrated-bracelet sport watch, the case that competes with the Royal Oak and the Nautilus."
   },
   "retail": {
-    "msrp_history": [
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 2019,
         "price_usd": 4200,
-        "source_url": "https://www.bell-ross.com/en/collection/br-05"
+        "source_url": "https://www.bell-ross.com/en/collection/br-05",
+        "reason": "cited page does not load"
       }
-    ],
-    "current_msrp_usd": 4200
+    ]
   },
   "market_evidence": {
     "comps": [],

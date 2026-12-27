@@ -25,14 +25,16 @@
     "one_liner": "A Thailand-based microbrand built around a single product: a 38mm steel dress watch with a hand-fumed gradient dial. One of the most-cited fumé dials in the microbrand collector world."
   },
   "retail": {
-    "msrp_history": [
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 2022,
         "price_usd": 1650,
-        "source_url": "https://anordain.com/collections/model-1"
+        "source_url": "https://anordain.com/collections/model-1",
+        "reason": "cited page does not state this price"
       }
-    ],
-    "current_msrp_usd": 1650
+    ]
   },
   "market_evidence": {
     "comps": [],

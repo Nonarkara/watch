@@ -25,14 +25,16 @@
     "one_liner": "The 40mm Senator Excellence with the in-house Calibre 36 — the German manufacture dress watch with a 100-hour reserve and a Glashütte three-quarter plate."
   },
   "retail": {
-    "msrp_history": [
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 2016,
         "price_usd": 9000,
-        "source_url": "https://www.glashuette-original.com/en/collections/senator"
+        "source_url": "https://www.glashuette-original.com/en/collections/senator",
+        "reason": "cited page does not state this price"
       }
-    ],
-    "current_msrp_usd": 9000
+    ]
   },
   "market_evidence": {
     "comps": [],

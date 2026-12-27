@@ -22,17 +22,19 @@
       "material": "resin case and strap",
       "bezel": "fixed resin (4-screw)"
     },
-    "one_liner": "The $25 digital field watch nicknamed for its James Bond resemblance — the most feature-rich Casio at the bottom of the catalogue, with world time and a 10-year battery."
+    "one_liner": "The digital field watch nicknamed for its James Bond resemblance — the most feature-rich Casio at the bottom of the catalogue, with world time and a 10-year battery."
   },
   "retail": {
-    "msrp_history": [
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 2008,
         "price_usd": 25,
-        "source_url": "https://www.casio.com/us/watches/casio/ae1200wh-1av"
+        "source_url": "https://www.casio.com/us/watches/casio/ae1200wh-1av",
+        "reason": "cited page does not load"
       }
-    ],
-    "current_msrp_usd": 25
+    ]
   },
   "market_evidence": {
     "comps": [],

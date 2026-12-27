@@ -22,17 +22,19 @@
       "material": "resin case and strap",
       "bezel": "fixed resin (round)"
     },
-    "one_liner": "The $15 analog quartz — the cheapest watch in the Casio catalogue, and the most-cited \"just a watch\" in the affordable-collecting conversation."
+    "one_liner": "The analog quartz — the cheapest watch in the Casio catalogue, and the most-cited \"just a watch\" in the affordable-collecting conversation."
   },
   "retail": {
-    "msrp_history": [
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 2003,
         "price_usd": 15,
-        "source_url": "https://www.casio.com/us/watches/casio/mq24-7b"
+        "source_url": "https://www.casio.com/us/watches/casio/mq24-7b",
+        "reason": "cited page does not load"
       }
-    ],
-    "current_msrp_usd": 15
+    ]
   },
   "market_evidence": {
     "comps": [],

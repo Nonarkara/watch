@@ -25,14 +25,16 @@
     "one_liner": "The Master Control Date in steel with the new in-house 899/1 calibre — JLC's most-cited Asian entry-haute watch, with a clean sector dial and the Master Control 1000-hour chronometer certification."
   },
   "retail": {
-    "msrp_history": [
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 2020,
         "price_usd": 8400,
-        "source_url": "https://www.jaeger-lecoultre.com/us-en/watches/master-control"
+        "source_url": "https://www.jaeger-lecoultre.com/us-en/watches/master-control",
+        "reason": "cited page does not state this price"
       }
-    ],
-    "current_msrp_usd": 8400
+    ]
   },
   "market_evidence": {
     "comps": [],

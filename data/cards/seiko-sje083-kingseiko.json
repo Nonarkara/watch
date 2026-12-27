@@ -8,14 +8,29 @@
     "nickname": "KSK",
     "collection": "King Seiko",
     "tier": "attainable",
-    "produced": { "start_year": 2020, "end_year": null, "discontinued": false },
-    "movement": { "caliber": "6L35", "type": "automatic" },
-    "case": { "diameter_mm": 38.1, "material": "stainless steel with super-hard coating", "bezel": "none — dress case" },
+    "produced": {
+      "start_year": 2020,
+      "end_year": null,
+      "discontinued": false
+    },
+    "movement": {
+      "caliber": "6L35",
+      "type": "automatic"
+    },
+    "case": {
+      "diameter_mm": 38.1,
+      "material": "stainless steel with super-hard coating",
+      "bezel": "none — dress case"
+    },
     "one_liner": "A numbered 3,000-piece recreation of King Seiko's 1965 reference 44-9990, reviving the King Seiko name as a modern limited edition."
   },
   "retail": {
     "msrp_history": [
-      { "effective_year": 2026, "price_usd": 3300, "source_url": "https://seikoluxe.com/products/sje083/" }
+      {
+        "effective_year": 2024,
+        "price_usd": 3300,
+        "source_url": "https://web.archive.org/web/20240418132751/https://seikoluxe.com/products/sje083/"
+      }
     ],
     "current_msrp_usd": 3300
   },
@@ -25,7 +40,11 @@
   },
   "scarcity_inputs": {
     "brand_production_est": null,
-    "limited_edition": { "is_limited": true, "stated_size": 3000, "source_url": "https://www.seikowatches.com/sg-en/products/kingseiko/sje083j1" },
+    "limited_edition": {
+      "is_limited": true,
+      "stated_size": 3000,
+      "source_url": "https://www.seikowatches.com/sg-en/products/kingseiko/sje083j1"
+    },
     "waitlist_evidence": [],
     "auction_appearances_5y": null
   },

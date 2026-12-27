@@ -25,14 +25,16 @@
     "one_liner": "The 38mm Chronomaster Original — the 2021 reissue of the 1969 A386 with the El Primero 3600 caliber. The hi-beat chronograph that defined the 1969 automatic chronograph race."
   },
   "retail": {
-    "msrp_history": [
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 2021,
         "price_usd": 8400,
-        "source_url": "https://www.zenith-watches.com/en/chronomaster/03-3200-3600-52-c903"
+        "source_url": "https://www.zenith-watches.com/en/chronomaster/03-3200-3600-52-c903",
+        "reason": "cited page does not load"
       }
-    ],
-    "current_msrp_usd": 8400
+    ]
   },
   "market_evidence": {
     "comps": [],

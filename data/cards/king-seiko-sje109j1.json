@@ -25,14 +25,16 @@
     "one_liner": "The 2022 revival of the King Seiko 44KS line, 39.4mm, 100m water resistance, 6L35 hi-beat movement — Grand Seiko's mid-tier dress line with its own independent design language."
   },
   "retail": {
-    "msrp_history": [
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 2022,
         "price_usd": 1900,
-        "source_url": "https://www.seikowatches.com/us-en/products/kingseiko/sje109j1"
+        "source_url": "https://www.seikowatches.com/us-en/products/kingseiko/sje109j1",
+        "reason": "cited page does not state this price"
       }
-    ],
-    "current_msrp_usd": 1900
+    ]
   },
   "market_evidence": {
     "comps": [],

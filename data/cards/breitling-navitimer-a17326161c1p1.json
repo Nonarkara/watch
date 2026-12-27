@@ -25,14 +25,16 @@
     "one_liner": "The 43mm Navitimer B01 Chronograph — the 1952 slide-rule bezel chronograph with the in-house B01 caliber. The most-cited modern Breitling pilot chronograph."
   },
   "retail": {
-    "msrp_history": [
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 2018,
         "price_usd": 8800,
-        "source_url": "https://www.breitling.com/us-en/watches/navitimer/navitimer-b01-chronograph/a17326161c1p1"
+        "source_url": "https://www.breitling.com/us-en/watches/navitimer/navitimer-b01-chronograph/a17326161c1p1",
+        "reason": "cited page does not state this price"
       }
-    ],
-    "current_msrp_usd": 8800
+    ]
   },
   "market_evidence": {
     "comps": [],

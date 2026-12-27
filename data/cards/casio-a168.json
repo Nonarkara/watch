@@ -25,14 +25,16 @@
     "one_liner": "The 1989 A168 — the chrome-and-resin round watch that defined the 1990s schoolkid digital. The watch that defined \"wearing a watch\" for a generation."
   },
   "retail": {
-    "msrp_history": [
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 1989,
         "price_usd": 40,
-        "source_url": "https://www.casio.com/products/watches/vintage/a168wa-1"
+        "source_url": "https://www.casio.com/products/watches/vintage/a168wa-1",
+        "reason": "cited page does not load"
       }
-    ],
-    "current_msrp_usd": 40
+    ]
   },
   "market_evidence": {
     "comps": [],

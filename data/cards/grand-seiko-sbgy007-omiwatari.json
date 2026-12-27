@@ -25,14 +25,16 @@
     "one_liner": "The 38.5mm Spring Drive dress watch in 18k yellow gold with the Omiwatari dial — a horizontal texture named for the trails said to be left by a god crossing a frozen lake in Japanese folklore."
   },
   "retail": {
-    "msrp_history": [
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 2020,
         "price_usd": 34000,
-        "source_url": "https://www.grand-seiko.com/us-en/collections/sbgy007"
+        "source_url": "https://www.grand-seiko.com/us-en/collections/sbgy007",
+        "reason": "cited page does not load"
       }
-    ],
-    "current_msrp_usd": 34000
+    ]
   },
   "market_evidence": {
     "comps": [],

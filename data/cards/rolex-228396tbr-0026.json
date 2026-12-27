@@ -25,14 +25,16 @@
     "one_liner": "The Day-Date 40 in platinum with a baguette-diamond bezel and an ice-blue dial — the most-cited modern Day-Date and the watch that made \"President\" a Rolex-tier synonym."
   },
   "retail": {
-    "msrp_history": [
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 2022,
         "price_usd": 87500,
-        "source_url": "https://www.rolex.com/watches/day-date/m228396tbr-0026"
+        "source_url": "https://www.rolex.com/watches/day-date/m228396tbr-0026",
+        "reason": "cited page does not state this price"
       }
-    ],
-    "current_msrp_usd": 87500
+    ]
   },
   "market_evidence": {
     "comps": [],

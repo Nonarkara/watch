@@ -22,17 +22,19 @@
       "material": "stainless steel",
       "bezel": "fixed steel"
     },
-    "one_liner": "The 2006 Edifice chronograph with the 4344 quartz caliber — the affordable Casio chronograph that defined \"a steel sport chronograph under $300\"."
+    "one_liner": "The 2006 Edifice chronograph with the 4344 quartz caliber — the affordable Casio chronograph that defined \"an affordable steel sport chronograph\"."
   },
   "retail": {
-    "msrp_history": [
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 2006,
         "price_usd": 200,
-        "source_url": "https://www.casio.com/products/watches/edifice/ef-527d-1av"
+        "source_url": "https://www.casio.com/products/watches/edifice/ef-527d-1av",
+        "reason": "cited page does not load"
       }
-    ],
-    "current_msrp_usd": 200
+    ]
   },
   "market_evidence": {
     "comps": [],

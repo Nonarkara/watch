@@ -25,14 +25,16 @@
     "one_liner": "The hand-wound 38mm dress watch that marked Grand Seiko's 9SA4 caliber landing — and a quiet comeback for manual wind in the brand's catalogue."
   },
   "retail": {
-    "msrp_history": [
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 2024,
         "price_usd": 8200,
-        "source_url": "https://www.grandseiko.com/us-en/collections/slgw003"
+        "source_url": "https://www.grandseiko.com/us-en/collections/slgw003",
+        "reason": "cited page does not load"
       }
-    ],
-    "current_msrp_usd": 8200
+    ]
   },
   "market_evidence": {
     "comps": [],

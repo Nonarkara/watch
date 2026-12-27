@@ -25,14 +25,16 @@
     "one_liner": "The Longines Spirit Zulu Time — 39mm, GMT, bi-directional ceramic bezel, 72-hour reserve, COSC-certified. The most-cited Asian entry-luxury GMT of the early 2020s."
   },
   "retail": {
-    "msrp_history": [
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 2022,
         "price_usd": 2150,
-        "source_url": "https://www.longines.com/en-us/watch-spirit-zulu-time-l3-821-1-53-2"
+        "source_url": "https://www.longines.com/en-us/watch-spirit-zulu-time-l3-821-1-53-2",
+        "reason": "cited page does not load"
       }
-    ],
-    "current_msrp_usd": 2150
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -48,20 +50,7 @@
     "waitlist_evidence": [],
     "auction_appearances_5y": null
   },
-  "provenance_events": [
-    {
-      "date": "2022-01-01",
-      "person_or_event": "Spirit Zulu Time release",
-      "description": "Longines releases the Spirit Zulu Time as a 39mm GMT with a 24-hour ceramic bezel, L844.4 calibre.",
-      "source_url": "https://www.longines.com/en-us/watch-spirit-zulu-time-l3-821-1-53-2"
-    },
-    {
-      "date": "2022-03-01",
-      "person_or_event": "Spirit Zulu Time release",
-      "description": "Longines releases the Spirit Zulu Time 39mm with a bidirectional ceramic bezel, the L844.4 caliber (72-hour reserve, COSC-certified chronometer, GMT with independent jumping hour hand). The Spirit Zulu Time is the cleanest GMT under $3,000 and the modern revival of the 1925 Longines Zulu Time, the first dual-time wristwatch.",
-      "source_url": "https://www.longines.com/en-us/watch-spirit-l3-821-1-53-2"
-    }
-  ],
+  "provenance_events": [],
   "narrative": {
     "story": "The Spirit Zulu Time is Longines's modern GMT — a 39mm steel case, a 24-hour ceramic bezel, a black or blue dial, the in-house L844.4 automatic with 72 hours of reserve and COSC certification.",
     "collector_notes": "The L844.4 is one of the most-cited entry-luxury GMT movements: COSC-certified, 72-hour reserve, flyable.",
@@ -73,5 +62,21 @@
     "sources": [
       "https://www.longines.com/en-us/watch-spirit-zulu-time-l3-821-1-53-2"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2022-01-01",
+      "person_or_event": "Spirit Zulu Time release",
+      "description": "Longines releases the Spirit Zulu Time as a 39mm GMT with a 24-hour ceramic bezel, L844.4 calibre.",
+      "source_url": "https://www.longines.com/en-us/watch-spirit-zulu-time-l3-821-1-53-2",
+      "reason": "cited page does not load"
+    },
+    {
+      "date": "2022-03-01",
+      "person_or_event": "Spirit Zulu Time release",
+      "description": "Longines releases the Spirit Zulu Time 39mm with a bidirectional ceramic bezel, the L844.4 caliber (72-hour reserve, COSC-certified chronometer, GMT with independent jumping hour hand). The Spirit Zulu Time is the cleanest GMT under $3,000 and the modern revival of the 1925 Longines Zulu Time, the first dual-time wristwatch.",
+      "source_url": "https://www.longines.com/en-us/watch-spirit-l3-821-1-53-2",
+      "reason": "cited page does not load"
+    }
+  ]
 }

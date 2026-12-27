@@ -22,17 +22,19 @@
       "material": "stainless steel",
       "bezel": "ceramic unidirectional dive"
     },
-    "one_liner": "The 39mm modern Prospex diver with the 36,000 vph hi-beat movement, 200m water resistance, and a 70-hour power reserve at $1,900."
+    "one_liner": "The 39mm modern Prospex diver with the 36,000 vph hi-beat movement, 200m water resistance, and a 70-hour power reserve."
   },
   "retail": {
-    "msrp_history": [
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 2022,
         "price_usd": 1900,
-        "source_url": "https://www.seikowatches.com/us-en/products/prospex/spb313j1"
+        "source_url": "https://www.seikowatches.com/us-en/products/prospex/spb313j1",
+        "reason": "cited page does not load"
       }
-    ],
-    "current_msrp_usd": 1900
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -48,14 +50,7 @@
     "waitlist_evidence": [],
     "auction_appearances_5y": null
   },
-  "provenance_events": [
-    {
-      "date": "2022-01-01",
-      "person_or_event": "SPB313 launch",
-      "description": "Seiko splits the 1965 62MAS family into 39mm (SPB313) and 40.5mm (SPB453) versions with the 6L37 hi-beat movement.",
-      "source_url": "https://www.seikowatches.com/us-en/products/prospex/spb313j1"
-    }
-  ],
+  "provenance_events": [],
   "narrative": {
     "story": "The Prospex 1965 Heritage SPB313 is the most-cited modern Seiko diver: 39mm steel, 200m, ceramic bezel, sapphire crystal, hi-beat 36,000 vph, 70 hours of power reserve.",
     "collector_notes": "The dial is matte black with applied indices; hands are polished. Lume is Seiko's proprietary Lumibrite.",
@@ -67,5 +62,14 @@
     "sources": [
       "https://www.seikowatches.com/us-en/products/prospex/spb313j1"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2022-01-01",
+      "person_or_event": "SPB313 launch",
+      "description": "Seiko splits the 1965 62MAS family into 39mm (SPB313) and 40.5mm (SPB453) versions with the 6L37 hi-beat movement.",
+      "source_url": "https://www.seikowatches.com/us-en/products/prospex/spb313j1",
+      "reason": "cited page does not load"
+    }
+  ]
 }

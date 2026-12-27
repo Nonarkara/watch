@@ -8,20 +8,42 @@
     "nickname": "Batman",
     "collection": "GMT-Master II",
     "tier": "crown",
-    "produced": { "start_year": 2013, "end_year": 2019, "discontinued": true },
-    "movement": { "caliber": "3186", "type": "automatic" },
-    "case": { "diameter_mm": 40, "material": "stainless steel", "bezel": "blue-black Cerachrom" },
+    "produced": {
+      "start_year": 2013,
+      "end_year": 2019,
+      "discontinued": true
+    },
+    "movement": {
+      "caliber": "3186",
+      "type": "automatic"
+    },
+    "case": {
+      "diameter_mm": 40,
+      "material": "stainless steel",
+      "bezel": "blue-black Cerachrom"
+    },
     "one_liner": "The 2013-2019 blue-black GMT that proved a two-color ceramic bezel could be made in one piece."
   },
   "retail": {
     "msrp_history": [
-      { "effective_year": 2013, "price_usd": 8950, "source_url": "https://www.chrono24.com/magazine/your-collections-hidden-cash-cow-the-rolex-gmt-master-ii-lunette-noire-p_44217/" }
+      {
+        "effective_year": 2013,
+        "price_usd": 8950,
+        "source_url": "https://www.chrono24.com/magazine/your-collections-hidden-cash-cow-the-rolex-gmt-master-ii-lunette-noire-p_44217/"
+      }
     ],
     "current_msrp_usd": null
   },
   "market_evidence": {
     "comps": [
-      { "date": "2024-06-08", "price_usd": 13970, "venue": "phillips", "url": "https://www.phillips.com/detail/rolex/NY080124/2", "condition": "Circa 2018 steel Oyster-bracelet watch, case 21N2N293, with guarantee and presentation box.", "box_papers": "full_set" },
+      {
+        "date": "2024-06-08",
+        "price_usd": 13970,
+        "venue": "phillips",
+        "url": "https://www.phillips.com/detail/rolex/NY080124/2",
+        "condition": "Circa 2018 steel Oyster-bracelet watch, case 21N2N293, with guarantee and presentation box.",
+        "box_papers": "full_set"
+      },
       {
         "date": "2026-10",
         "price_usd": 15240,
@@ -46,7 +68,11 @@
   },
   "scarcity_inputs": {
     "brand_production_est": null,
-    "limited_edition": { "is_limited": false, "stated_size": null, "source_url": null },
+    "limited_edition": {
+      "is_limited": false,
+      "stated_size": null,
+      "source_url": null
+    },
     "waitlist_evidence": [],
     "auction_appearances_5y": null
   },

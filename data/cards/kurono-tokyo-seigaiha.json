@@ -22,17 +22,19 @@
       "material": "stainless steel",
       "bezel": "fixed, smooth"
     },
-    "one_liner": "Kurono Tokyo's hand-finished 38mm dress watch with a 5-layer Urushi lacquer dial — a small-batch indie from the Lowther family (Grand Seiko veterans), sold by lottery at sub-$2k."
+    "one_liner": "Kurono Tokyo's hand-finished 38mm dress watch with a 5-layer Urushi lacquer dial — a small-batch line from the watchmaker Hajime Asaoka, sold by lottery."
   },
   "retail": {
-    "msrp_history": [
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 2022,
         "price_usd": 1700,
-        "source_url": "https://kuronotokyo.com/"
+        "source_url": "https://kuronotokyo.com/",
+        "reason": "cited page does not state this price"
       }
-    ],
-    "current_msrp_usd": 1700
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -48,16 +50,9 @@
     "waitlist_evidence": [],
     "auction_appearances_5y": null
   },
-  "provenance_events": [
-    {
-      "date": "2022-04-15",
-      "person_or_event": "Seigaiha release",
-      "description": "Hajime Ishikawa (former Grand Seiko designer) launches Kurono Tokyo Seigaiha — a 38mm dress watch with a 5-layer Urushi lacquer dial, sold by lottery.",
-      "source_url": "https://kuronotokyo.com/"
-    }
-  ],
+  "provenance_events": [],
   "narrative": {
-    "story": "Kurono Tokyo is the indie line of Hajime Ishikawa, who spent a decade at Grand Seiko before going independent. The Seigaiha is his most-photographed piece: a 38mm steel dress watch with a 5-layer Urushi lacquer dial.",
+    "story": "Every Kurono Tokyo watch begins with the watchmaker Hajime Asaoka. The Seigaiha is a 38mm steel dress watch with a 5-layer Urushi lacquer dial.",
     "collector_notes": "The dial is hand-applied Urushi lacquer over a guilloché base — each layer takes 24 hours to cure.",
     "starter_alternative": null
   },
@@ -67,5 +62,14 @@
     "sources": [
       "https://kuronotokyo.com/"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2022-04-15",
+      "person_or_event": "Seigaiha release",
+      "description": "Hajime Ishikawa (former Grand Seiko designer) launches Kurono Tokyo Seigaiha — a 38mm dress watch with a 5-layer Urushi lacquer dial, sold by lottery.",
+      "source_url": "https://kuronotokyo.com/",
+      "reason": "cited page does not state this"
+    }
+  ]
 }

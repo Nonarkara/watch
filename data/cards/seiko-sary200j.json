@@ -25,14 +25,16 @@
     "one_liner": "The Presage Sharp Edged GMT — angular case lines, asymmetric dial pattern, 6R64 flyable GMT movement."
   },
   "retail": {
-    "msrp_history": [
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 2022,
         "price_usd": 1500,
-        "source_url": "https://www.seikowatches.com/us-en/products/presage/sary200j"
+        "source_url": "https://www.seikowatches.com/us-en/products/presage/sary200j",
+        "reason": "cited page does not load"
       }
-    ],
-    "current_msrp_usd": 1500
+    ]
   },
   "market_evidence": {
     "comps": [],
@@ -48,14 +50,7 @@
     "waitlist_evidence": [],
     "auction_appearances_5y": null
   },
-  "provenance_events": [
-    {
-      "date": "2022-04-15",
-      "person_or_event": "SARY200 release",
-      "description": "Seiko adds a GMT to the Presage Sharp Edged family — a 42.2mm steel case, asymmetric dial, 6R64 flyable GMT movement.",
-      "source_url": "https://www.seikowatches.com/us-en/products/presage/sary200j"
-    }
-  ],
+  "provenance_events": [],
   "narrative": {
     "story": "The Presage Sharp Edged line is Seiko's more angular dress line — narrower lugs, more aggressive case bevels, and a dial pattern inspired by traditional Japanese textile. The SARY200 adds a true GMT on the 6R64 movement.",
     "collector_notes": "The sapphire bezel insert is a step up from the standard Presage aluminium insert. The 6R64 is a 70-hour reserve movement with a flyable GMT.",
@@ -67,5 +62,14 @@
     "sources": [
       "https://www.seikowatches.com/us-en/products/presage/sary200j"
     ]
-  }
+  },
+  "provenance_unsourced": [
+    {
+      "date": "2022-04-15",
+      "person_or_event": "SARY200 release",
+      "description": "Seiko adds a GMT to the Presage Sharp Edged family — a 42.2mm steel case, asymmetric dial, 6R64 flyable GMT movement.",
+      "source_url": "https://www.seikowatches.com/us-en/products/presage/sary200j",
+      "reason": "cited page does not load"
+    }
+  ]
 }

@@ -30,14 +30,17 @@
         "effective_year": 2023,
         "price_usd": 15100,
         "source_url": "https://professionalwatches.com/the-next-generation-rolex-daytona/"
-      },
+      }
+    ],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 2025,
         "price_usd": 15500,
-        "source_url": "https://atlasluxury.us/rolex-price-guide-2025/"
+        "source_url": "https://atlasluxury.us/rolex-price-guide-2025/",
+        "reason": "cited page does not state this price"
       }
-    ],
-    "current_msrp_usd": 15500
+    ]
   },
   "market_evidence": {
     "comps": [

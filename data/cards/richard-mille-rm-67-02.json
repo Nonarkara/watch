@@ -25,14 +25,16 @@
     "one_liner": "The 38.7mm extra-flat Richard Mille — the brand's most wearable entry, designed with sprinter Wayde van Niekerk. Carbon-TPT case, 7.8mm thin, the RM that does not look like an RM."
   },
   "retail": {
-    "msrp_history": [
+    "msrp_history": [],
+    "current_msrp_usd": null,
+    "unsourced_prices": [
       {
         "effective_year": 2018,
         "price_usd": 145000,
-        "source_url": "https://www.richardmille.com/collections/rm-67-02"
+        "source_url": "https://www.richardmille.com/collections/rm-67-02",
+        "reason": "cited page does not state this price"
       }
-    ],
-    "current_msrp_usd": 145000
+    ]
   },
   "market_evidence": {
     "comps": [

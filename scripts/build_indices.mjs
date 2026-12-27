@@ -173,7 +173,9 @@ for (const f of files) {
         .sort((a, b) => b.date.localeCompare(a.date)),
     } : {}),
     computed,
-    meta: { ...card.meta, build_date: buildDate },
+    meta: { ...card.meta, sources: [...new Set([...card.meta.sources,
+      ...[...card.retail.msrp_history, ...card.provenance_events].map((entry) => entry.source_url)])]
+      .filter((url) => !shared.dead_links.has(url)), build_date: buildDate },
   });
 }
 
