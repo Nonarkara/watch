@@ -1,0 +1,53 @@
+/* Photo identifier in the home hero. Ruled ledger, content-sized, no new sizes. */
+.identify { grid-column: 2; }
+/* once there is an answer it takes the whole ledger, not half of it */
+.identify:has(.identify-result) { grid-column: 1 / -1; }
+.home-page .timepop-hero-copy:has(.identify-result) .hero-actions { grid-column: 1 / -1; }
+.identify p { margin: 0; line-height: 1.5; max-width: 65ch; }
+.identify .identify-ask { font-weight: 700; margin-bottom: 8px; }
+.identify-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+.identify-actions .btn { min-height: 44px; }
+.identify .btn.identify-camera, .identify .btn.identify-upload { background: var(--coral); border-color: var(--coral); color: #0A0A0A; }
+/* a mouse has no camera button to press; the upload does the job */
+@media (hover: hover) and (pointer: fine) { .identify-camera { display: none; } }
+
+.identify-result { margin-top: 12px; border-top: 1px solid var(--rule); }
+.identify-status { display: flex; gap: 12px; align-items: center; padding: 12px 0; }
+.identify-credit { display: block; padding-bottom: 8px; }
+.identify .btn.identify-back { min-height: 44px; margin: 8px 0; }
+.identify-report a, .identify-search a, .identify-credit { text-decoration: underline; }
+.identify-status img { width: 72px; height: 72px; object-fit: cover; flex: none; }
+.identify-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
+.identify-list li { border-bottom: 1px solid var(--rule); }
+.identify-list button {
+  display: flex; gap: 12px; align-items: center; width: 100%; min-height: 44px; padding: 8px 0;
+  background: none; border: 0; color: inherit; font: inherit; text-align: left; cursor: pointer;
+}
+.identify-list button:hover strong { text-decoration: underline; }
+.identify-list img { width: 56px; height: 56px; object-fit: contain; flex: none; }
+.identify-list .micro { display: block; }
+
+.identify-report { padding-top: 16px; }
+.identify-report h2 { font-family: var(--font-display); font-size: var(--text-display); line-height: 1.1; margin: 0 0 4px; }
+.identify-report section { border-top: 1px solid var(--rule); margin-top: 12px; padding-top: 12px; }
+.identify-report h3 { font-size: var(--text-body); font-weight: 700; margin: 0 0 8px; }
+.identify-report p + p, .identify-report ul { margin-top: 8px; }
+.identify-report ul { padding-left: 18px; line-height: 1.5; }
+.identify-figure { font-size: var(--text-display); line-height: 1.1; }
+.identify-verdict.is-sell h3, .identify-verdict.is-keep h3 { color: var(--coral-text); }
+
+.identify-search { padding-top: 12px; }
+.identify-search label { display: block; margin-bottom: 4px; }
+.identify-search input {
+  width: 100%; max-width: 40ch; min-height: 44px; padding: 0 12px; margin-bottom: 8px;
+  border: 1px solid var(--rule); background: var(--paper); color: var(--ink); font: inherit;
+}
+@media (min-width: 880px) {
+  .identify-result .identify-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 24px; }
+  .identify-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; align-items: start; }
+}
+@media (max-width: 639px) {
+  .identify { margin-top: 12px; }
+  .identify-privacy { margin-bottom: 0; }
+}
+.identify-venue { text-transform: capitalize; }

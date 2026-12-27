@@ -31,3 +31,6 @@ worker/live/wrangler.dryrun.toml
 
 # non-slop render screenshots
 non-slop-shots/
+
+# identifier model, fetched and checksum-verified by scripts/fetch_model.mjs
+public/model/

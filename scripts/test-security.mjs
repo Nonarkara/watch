@@ -13,7 +13,8 @@ for (const [, script] of html.matchAll(/<script>([\s\S]*?)<\/script>/g)) {
 assert.match(headers, /object-src 'none'/);
 assert.match(headers, /frame-ancestors 'none'/);
 const scriptPolicy = headers.match(/script-src ([^;]+)/)[1];
-assert(!scriptPolicy.includes('unsafe-inline') && !scriptPolicy.includes('unsafe-eval'));
+// quoted: 'wasm-unsafe-eval' (the photo identifier's model) is allowed, JavaScript eval is not
+assert(!scriptPolicy.includes("'unsafe-inline'") && !scriptPolicy.includes("'unsafe-eval'"));
 
 // HSTS must be present: the domain 301s to HTTPS, but without HSTS a returning
 // visitor can be downgraded on the first hop of an unsecured network.

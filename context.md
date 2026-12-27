@@ -135,6 +135,22 @@ register is 72 screens on a phone (was 183) via a two-column ruled grid; dense c
 baseline stores self-written waiver reasons, which §11.12(b) forbids, and it was never
 validated end to end.
 
+## Photo identifier (2026-12-28)
+
+Home hero. A CLIP vision model (`Xenova/clip-vit-base-patch16`, pinned in
+`src/lib/identify-shared.ts`) runs in the visitor's browser against one text
+vector per watch in `public/data/identify.json`. No server, no key, no upload.
+
+- Added or renamed watches: run `npm run data:identify` (`npm test` fails until you do).
+- `npm run build` fetches the 87 MB model from Hugging Face, checks its SHA-256
+  and writes four pieces to `public/model/` (not committed).
+- Accuracy on the register's 126 photos: right collection in the top six about
+  75%, right maker first about 68%. The same photos chose the wording, so treat
+  it as a guide. The visitor always confirms before any price is shown.
+- Prices: only this exact watch's sales and the sourced list-price row. The keep
+  or sell lean needs a current estimate and a list price; today that is one watch.
+- Not yet tried on a real iPhone (the tab used about 720 MB in desktop Chromium).
+
 ## Anti-Regression
 
 **Dossier design read (missing portrait):** A MoMA object label names the object

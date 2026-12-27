@@ -84,6 +84,12 @@ export default function Legal() {
           session to count readership. Comparison selections are stored in your own browser and never
           leave it.
         </p>
+        <p>
+          The photo identifier on the home page runs in your browser: your photo is never uploaded.
+          It uses OpenAI’s CLIP model and ONNX Runtime, both MIT-licensed. Its thumbnails and the
+          note about a maker are fetched from Wikimedia, which sees your IP address as any website
+          you visit does.
+        </p>
 
         <h2>No warranty</h2>
         <p>

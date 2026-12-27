@@ -21,11 +21,11 @@
 }
 .home-page .timepop-hero-copy > .eyebrow { grid-column: 1 / -1; margin: 0; }
 .home-page .timepop-title {
-  grid-row: 2 / 4; margin: 0; font-size: clamp(32px, 3.2vw, 44px);
+  grid-row: 2 / 5; margin: 0; font-size: clamp(32px, 3.2vw, 44px);
   line-height: 1; align-self: start;
 }
 .home-page .timepop-hero-copy .home-lede { max-width: 60ch; line-height: 1.4; }
-.home-page .timepop-hero-copy .hero-actions { margin: 0; gap: 8px; align-self: start; }
+.home-page .timepop-hero-copy .hero-actions { margin: 0; gap: 8px; align-self: start; grid-column: 2; }
 .home-page .hero-ledger { background: var(--paper); color: var(--ink); border-block: 1px solid var(--rule); }
 .home-page .hero-ledger-head {
   animation: none; padding: 8px 16px 0; color: var(--dim); opacity: 1; margin: 0;

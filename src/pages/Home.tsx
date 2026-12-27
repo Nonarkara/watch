@@ -10,6 +10,7 @@ import { hasExactReferenceMedia } from '../lib/media-coverage.ts'
 import ArtBand from '../components/ArtBand.tsx'
 import Spotlight from '../components/Spotlight.tsx'
 import { ARTICLES } from './GuideArticles.tsx'
+import { Identify } from '../components/Identify'
 import './home.css'
 
 /**
@@ -257,8 +258,9 @@ export default function Home() {
             references. Cited comps, sourced story, credited on-screen stills —
             and the honesty ladder that shows where we refuse to estimate.
           </p>
+          <Identify cards={data.cards} />
           <div className="hero-actions">
-            <Link className="btn" to="/learn">START WITH A QUESTION ABOUT TIME →</Link>
+            <Link className="btn secondary" to="/learn">START WITH A QUESTION ABOUT TIME →</Link>
             <Link className="btn secondary" to="/register">BROWSE THE {data.count} OBJECTS</Link>
           </div>
         </div>

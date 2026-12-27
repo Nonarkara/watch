@@ -111,7 +111,7 @@ export interface Resellability {
 export interface Card {
   id: string;
   identity: {
-    brand: string; reference: string; name: string; nickname: string | null; collection: string;
+    brand: string; reference: string; name: string; nickname: string | null; collection: string | null;
     tier: 'trinity' | 'crown' | 'haute' | 'core' | 'attainable';
     produced: { start_year: number; start_year_unverified?: boolean; end_year: number | null; discontinued: boolean };
     movement: { caliber: string; type: string };
