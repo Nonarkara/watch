@@ -356,7 +356,7 @@ h1, h2, h3 { text-wrap: balance; font-weight: 600; letter-spacing: -0.02em; }
    (rectangles are never equal) and also the only way every label fits. */
 .nav {
   display: grid;
-  grid-template-columns: 0.7fr 1.2fr 0.95fr 1.2fr;
+  grid-template-columns: 1fr 0.8fr 0.8fr 1.15fr;
   gap: var(--mg-rule-fine);
   background: var(--ink);
   border-top: var(--mg-rule-fine) solid var(--ink);
@@ -384,9 +384,9 @@ h1, h2, h3 { text-wrap: balance; font-weight: 600; letter-spacing: -0.02em; }
 }
 /* the live section is the one colour block in the band: a rectangle of warm
    yellow, not an underline */
-.nav-a.on { background: var(--mg-warm); color: var(--ink); }
+/* fixed ink: the yellow is light in both themes */
+.nav-a.on, .nav-a.on:hover { background: var(--mg-warm); color: #0A0A0A; }
 @media (hover: hover) and (pointer: fine) { .nav-a:hover { color: var(--ink); background: var(--surface); } }
-.nav-a.on:hover { background: var(--mg-warm); }
 
 /* search / saved / theme: three full-height cells, ruled from each other and
    from the name. No frame around them — the band is the frame. */

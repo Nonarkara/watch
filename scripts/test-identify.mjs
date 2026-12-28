@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { pack, unpack, unit, rank, notAWatch, REVISION } from '../src/lib/identify-shared.ts'
+import { better, caseOf, fit, funFacts, pocket, purposeOf, QUESTIONS, wearer, widthOf, windOf } from '../src/lib/wearer.ts'
 import { keepOrSell, line, listPrice, searchCards } from '../src/lib/verdict.ts'
 
 // the index must cover every watch, built with the model the page runs
@@ -43,4 +44,48 @@ const names = (q) => searchCards(cards, q).map((c) => c.identity.brand)
 for (const [q, brand] of [['glashutte', 'Glashütte Original'], ['gronefeld', 'Grönefeld'], ['a lange sohne', 'A. Lange & Söhne'], ['nomos glashutte', 'Nomos Glashütte']])
   assert(names(q).includes(brand), q)
 assert.deepEqual(searchCards(cards, '  '), [])
+
+// who wears it, and does it fit you: rules over the record, never a guess
+const get = (id) => cards.find((c) => c.id === id)
+assert.equal(caseOf(get('rolex-126710blro-pepsi')), 'steel')
+assert.equal(caseOf(get('rolex-126333')), 'mixed')
+assert.equal(caseOf(get('casio-g-shock-dw5600') ?? cards.find((c) => c.identity.case.material === 'resin')), 'resin')
+const watch = (o) => ({ ...cards[0], identity: { ...cards[0].identity, name: 'X', collection: null, one_liner: '', ...o } })
+assert.equal(purposeOf(watch({ one_liner: 'A steel case with no dive bezel.' })), null, 'a denial is not a purpose')
+assert.equal(purposeOf(watch({ one_liner: 'Built on a non-chronograph caliber.' })), null)
+assert.equal(caseOf(watch({ case: { material: 'stainless steel (also in rose gold)', diameter_mm: 40 } })), 'steel', 'other versions are not this watch')
+assert.equal(windOf(watch({ movement: { type: 'spring drive' } })), 'other')
+assert.equal(windOf(get('credor-gc9950')), 'hand')
+assert(cards.every((c) => windOf(c) !== 'other'), 'every movement on file is known to wind or not')
+const purposes = { dive: ['tudor-pelagos-25600tn', 'seiko-sla023-mm300', 'omega-2531-80', 'tudor-bb58-79030b', 'tudor-bb58-79030n', 'tagheuer-aquaracer-way101a'],
+  tough: ['casio-dw-5600', 'casio-mrg-b5000'], pilot: ['oris-big-crown-pointer-date'], null: ['casio-mq-24', 'casio-f-91w', 'citizen-attesa-at8185-71e', 'omega-aqua-terra-150m'] }
+for (const [p, ids] of Object.entries(purposes)) for (const id of ids) assert.equal(String(purposeOf(get(id))), p, id)
+// a splash-only watch is never called a sports watch, and no answer claims what the record lacks
+assert.notEqual(fit(get('casio-mq-24'), { days: 'hard' }).readings[0].fits, 'yes')
+// a figure that may be a length is never called a width
+assert.equal(widthOf(get('journe-elegante-48')), 40)
+for (const id of ['cartier-tank-cintree', 'jlc-reverso-tribute-duoface', 'richardmille-rm011'])
+  assert(widthOf(get(id)) === null && fit(get(id), { wrist: 'small' }).readings[0].fits === 'unknown', id)
+assert.deepEqual(cards.filter(pocket).map((c) => c.id), ['louis-richard-triple-detent-tourbillon'])
+const blank = watch({ case: { material: 'tantalum', diameter_mm: null }, movement: { type: 'electromechanical' } })
+assert.deepEqual(fit(blank, { wrist: 'mid', days: 'hard', care: 'none' }).readings.map((r) => r.fits), ['unknown', 'unknown', 'unknown'], 'a silent record says it cannot tell')
+for (const c of cards) {
+  assert(wearer(c).title, c.id)
+  const text = [...funFacts(c, cards), ...wearer(c).lines].join(' ')
+  assert(!/undefined|NaN|null|Infinity|\b1 years|dearest|maker stated/.test(text), `${c.id}: ${text}`)
+  assert(wearer(c).lines.length, c.id)
+  // recount the age claim the slow way
+  const age = funFacts(c, cards).find((t) => t.startsWith('It dates from')), older = cards.filter((o) => (o.identity.produced.start_year || 9999) < c.identity.produced.start_year).length
+  if (age) assert(age.includes(older ? `Only ${older} of` : 'No watch in our register'), `${c.id}: ${older} older, says "${age}"`)
+}
+const sets = QUESTIONS.reduce((all, q) => all.flatMap((a) => q.options.map(([v]) => ({ ...a, [q.id]: v }))), [{}])
+assert.equal(sets.length, 36)
+for (const a of sets) for (const c of cards) {
+  const { title, readings } = fit(c, a), no = readings.filter((r) => r.fits === 'no').length
+  assert.equal(readings.length, 4)
+  if (title === 'Yes, with one catch') assert(no === 1 && readings.filter((r) => r.fits === 'yes').length > 1, c.id)
+  assert(no ? !/^It (suits|could)/.test(title) : !/not yours|catch/.test(title), `${c.id} ${title}`)
+}
+for (const a of sets) for (const c of better(cards[0], cards, a))
+  assert(c.id !== cards[0].id && !fit(c, a).readings.some((r) => r.fits === 'no'))
 console.log('✓ identifier index, ranking and keep/sell rules')

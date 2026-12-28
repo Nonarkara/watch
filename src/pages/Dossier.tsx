@@ -32,7 +32,7 @@ export default function Dossier() {
 
   useEffect(() => {
     if (c) document.title = `${c.identity.brand} ${c.identity.reference} — Time Pop`
-    return () => { document.title = 'Time Pop — Watches, Stories & Screen' }
+    return () => { document.title = 'Show me your watch — Time Pop' }
   }, [c])
 
   useEffect(() => {
@@ -186,6 +186,7 @@ export default function Dossier() {
           )}
         </p>
       )}
+        <p className="dsr-yours"><Link className="src-a" to={`/?watch=${c.id}`}>Is this yours? See who wears it, and whether it fits you →</Link></p>
         <div className="dsr-actions">
           <div className="dsr-action-group" role="group" aria-label="Collection actions">
           <button

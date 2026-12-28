@@ -45,10 +45,16 @@ async function modelBytes(): Promise<Uint8Array<ArrayBuffer>> {
   return bytes
 }
 
+// the camera and the photo share one download, however quickly the picture is taken
+let bytes: Promise<Uint8Array<ArrayBuffer>> | null = null
+const fetched = () => bytes ??= modelBytes().catch((e) => { bytes = null; throw e })
+/** start the download while the visitor is still lining up the shot */
+export const prefetch = () => { if (!session) fetched().catch(() => {}) }
+
 let session: Promise<ort.InferenceSession> | null = null
 function load() {
-  session ??= modelBytes()
-    .then((bytes) => ort.InferenceSession.create(bytes).catch(async (e) => {
+  session ??= fetched()
+    .then((model) => ort.InferenceSession.create(model).finally(() => { bytes = null }).catch(async (e) => {
       // never keep a copy that will not run: the next try downloads it again
       await globalThis.caches?.delete(CACHE).catch(() => {})
       throw e

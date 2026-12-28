@@ -46,7 +46,7 @@ export default function Rehome() {
     <>
       <p className="eyebrow">Responsible rehoming</p>
       <h1 className="pagetitle">Pass a watch on</h1>
-      <p className="lede">Make a brief for the next owner. Drafts aren’t posted or saved.</p>
+      <p className="lede">Make a brief for the next owner. Drafts aren’t posted or saved.{!card && <> Not sure of the reference? <Link className="src-a" to="/">Show me your watch →</Link></>}</p>
 
       <div className={'rehome-layout' + (card ? ' rehome-layout--selected' : '')}>
         <form className="rehome-form" onSubmit={(event) => event.preventDefault()}>

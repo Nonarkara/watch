@@ -120,6 +120,7 @@ export default function Saved() {
             <strong>Your watchlist lives on this device.</strong>
             <span>Open any dossier and tap <span className="mono">☆ SAVE</span> at the top. The list appears here.
               It is private to your browser — we don’t see it, we don’t send it anywhere.</span>
+            <Link to="/" className="src-a">SHOW ME YOUR WATCH →</Link>
             <Link to="/register" className="src-a">BROWSE THE {data.count} OBJECTS →</Link>
           </div>
         </section>

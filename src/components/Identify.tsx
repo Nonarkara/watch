@@ -1,11 +1,14 @@
 // Photograph a watch, get what the register knows about it. The visitor confirms the
 // match; everything after that is read off the record, never guessed.
-import { useEffect, useMemo, useRef, useState, type ChangeEvent } from 'react'
-import { Link } from 'react-router-dom'
+import { useEffect, useMemo, useRef, useState, type ChangeEvent, type ReactNode } from 'react'
+import { Link, useSearchParams } from 'react-router-dom'
 import type { Card } from '../lib/data'
 import type { Family } from '../lib/identify-shared'
 import { keepOrSell, line, listPrice, searchCards } from '../lib/verdict'
-import { usd } from '../lib/format'
+import { better, fit, funFacts, pocket, QUESTIONS, wearer, widthOf, type Answers, type Fits } from '../lib/wearer'
+import { usd, yearsLabel } from '../lib/format'
+import { useSaved } from '../lib/saved-store'
+import { Ring, Viewfinder } from './Viewfinder'
 import './identify.css'
 
 // English Wikipedia article for the maker, checked by hand; no entry, no excerpt.
@@ -28,6 +31,7 @@ const small = (url: string) => url.startsWith('https://upload.wikimedia.org/')
 
 type State =
   | { step: 'idle' }
+  | { step: 'camera' }
   | { step: 'working'; share: number }
   | { step: 'error'; message: string }
   | { step: 'choose'; watch: boolean; families: Family[] }
@@ -43,28 +47,58 @@ function Credit({ card }: { card: Card }) {
   return <a className="identify-credit micro dim" href={m.source_url} target="_blank" rel="noreferrer">Photo: {m.credit}{m.license ? `, ${m.license}` : ''} ↗</a>
 }
 
-export function Identify({ cards }: { cards: Card[] }) {
-  const camera = useRef<HTMLInputElement>(null)
+export function Identify({ cards, children }: { cards: Card[]; children: ReactNode }) {
   const upload = useRef<HTMLInputElement>(null)
   const run = useRef(0)
   const [photo, setPhoto] = useState<string | null>(null)
   const [state, setState] = useState<State>({ step: 'idle' })
   const [family, setFamily] = useState<string[] | null>(null)
-  const [picked, setPicked] = useState<string | null>(null)
   const [query, setQuery] = useState('')
+  // the chosen watch lives in the address, so a report can be linked, shared and backed out of
+  const [params, setParams] = useSearchParams()
   const byId = useMemo(() => new Map(cards.map((c) => [c.id, c])), [cards])
+  const card = byId.get(params.get('watch') ?? '')
+  const choose = (id: string | null) => {
+    if (id || params.has('watch')) setParams(id ? { watch: id } : {}, { preventScrollReset: true })
+  }
   const status = useRef<HTMLDivElement>(null)
+  const lens = useRef<HTMLDivElement>(null)
   useEffect(() => () => { if (photo) URL.revokeObjectURL(photo) }, [photo])
-  // on a phone the answer lands below the fold: bring it up
-  useEffect(() => { if (state.step !== 'idle') status.current?.scrollIntoView({ block: 'start' }) }, [state.step])
+  // Each step replaces the button that was pressed, so focus follows the step. The camera must be
+  // in view while it runs, and the matches must be on screen when they arrive.
+  const last = useRef<State['step']>('idle')
+  useEffect(() => {
+    const from = last.current
+    last.current = state.step
+    if (state.step === 'camera') lens.current?.scrollIntoView({ block: 'nearest' })
+    else if (state.step !== 'idle') {
+      status.current?.focus({ preventScroll: true })
+      if (state.step !== 'working') status.current?.scrollIntoView({ block: state.step === 'choose' ? 'start' : 'nearest' })
+    } else if (from === 'camera') lens.current?.querySelector<HTMLElement>('.lens-open')?.focus({ preventScroll: true })
+  }, [state.step])
+  // Back from the camera to a report: the report is the page, so the camera closes
+  // Back from a report removes the title that held focus, so hand focus to what is left
+  const shown = useRef(false)
+  useEffect(() => {
+    if (card?.id) setState((s) => s.step === 'camera' ? { step: 'idle' } : s)
+    else if (shown.current) (status.current ?? lens.current?.querySelector<HTMLElement>('.lens-open'))?.focus({ preventScroll: true })
+    shown.current = !!card?.id
+  }, [card?.id])
   const which = useRef<HTMLParagraphElement>(null)
   useEffect(() => { which.current?.focus() }, [family])
   const search = useRef<HTMLInputElement>(null)
 
-  async function start(file: File | undefined) {
+  function openCamera() {
+    run.current++
+    setPhoto(null); setFamily(null); choose(null)
+    setState({ step: 'camera' })
+    void import('../lib/identify').then((m) => m.prefetch()).catch(() => {})
+  }
+
+  async function start(file: Blob | undefined) {
     if (!file) return
     const id = ++run.current
-    setPhoto(URL.createObjectURL(file)); setFamily(null); setPicked(null); setQuery('')
+    setPhoto(URL.createObjectURL(file)); setFamily(null); setQuery(''); choose(null)
     setState({ step: 'working', share: 0 })
     try {
       const { identify } = await import('../lib/identify')
@@ -78,7 +112,7 @@ export function Identify({ cards }: { cards: Card[] }) {
         step: 'error',
         message: e instanceof DOMException && /source image|decode/i.test(e.message)
           ? 'We could not read that picture. Try a JPEG or PNG.'
-          : 'The identifier could not run on this device or connection. You can still search by name below.',
+          : 'The identifier could not run on this device or connection. You can still search by name.',
       })
     }
   }
@@ -87,56 +121,81 @@ export function Identify({ cards }: { cards: Card[] }) {
     void start(e.target.files?.[0]); e.target.value = ''
   }
 
-  function choose(ids: string[]) {
-    setFamily(ids)
-    setPicked(ids.length === 1 ? ids[0] : null)
-  }
-
-  function back() { setFamily(null); setPicked(null); status.current?.focus() }
-
   const found = searchCards(cards, query)
-  const card = picked ? byId.get(picked) : undefined
+  const answered = state.step === 'choose' && !card
+  const open = state.step === 'working' || state.step === 'error' || answered || !!card
+
+  const ways = (
+    <>
+      <button type="button" className="btn lens-open" onClick={openCamera}>{photo ? 'TAKE ANOTHER' : 'OPEN THE CAMERA'}</button>
+      <button type="button" className={photo ? 'btn secondary lens-upload' : 'btn lens-upload'} onClick={() => upload.current?.click()}>UPLOAD A PHOTO</button>
+    </>
+  )
 
   return (
     <div className="identify">
-      <p className="identify-ask">Got a watch? Photograph it.</p>
-      <div className="identify-actions">
-        <button type="button" className="btn identify-camera" onClick={() => camera.current?.click()}>TAKE A PHOTO</button>
-        <button type="button" className="btn identify-upload" onClick={() => upload.current?.click()}>UPLOAD A PHOTO</button>
-        <input ref={camera} type="file" accept="image/*" capture="environment" hidden onChange={pick} />
+      <div className="identify-intro">{children}</div>
+
+      <div className="identify-lens" ref={lens}>
+        {state.step === 'camera'
+          ? <Viewfinder onPhoto={(b) => void start(b)} onFail={(message) => setState({ step: 'error', message })} onClose={() => setState({ step: 'idle' })} />
+          : (
+            <>
+              <div className="lens">
+                {photo ? <img className="lens-view" src={photo} alt="Your photo" /> : <><Ring /><div className="lens-ask">{ways}</div></>}
+              </div>
+              {photo ? <div className="lens-bar">{ways}</div>
+                : <p className="micro dim identify-privacy">Your photo stays on your device. First use downloads an 87 MB model.</p>}
+            </>
+          )}
         <input ref={upload} type="file" accept="image/*" hidden onChange={pick} />
       </div>
-      <p className="micro dim identify-privacy">Your photo stays on your device. First use downloads an 87 MB model.</p>
 
-      {state.step !== 'idle' && (
+      <div className="identify-search">
+        <label htmlFor="identify-q">Or search by brand, model or reference</label>
+        <input id="identify-q" ref={search} type="search" value={query} onChange={(e) => setQuery(e.target.value)} autoComplete="off" />
+        <div aria-live="polite">
+          {query.trim() && (
+            <ul className="identify-list">
+              {found.map((c) => (
+                <li key={c.id}><button type="button" onClick={() => { if (state.step !== 'choose') { run.current++; setState({ step: 'idle' }) } setFamily(null); setQuery(''); choose(c.id) }}>
+                  <span><strong>{c.identity.brand}</strong> {name(c)} <span className="micro dim">{c.identity.reference}</span></span>
+                </button></li>
+              ))}
+              {!found.length && <li>No match in our register. <a href={`https://en.wikipedia.org/w/index.php?search=${encodeURIComponent(query + ' watch')}`} target="_blank" rel="noreferrer">Search Wikipedia ↗</a></li>}
+            </ul>
+          )}
+        </div>
+      </div>
+
+      {open && (
         <div className="identify-result">
           <div className="identify-status" role="status" ref={status} tabIndex={-1}>
-            {photo && state.step !== 'error' && <img src={photo} alt="Your photo" />}
             <p>
               {state.step === 'working' && (state.share < 1
                 ? `Getting the identifier ready… ${Math.round(state.share * 100)}%`
                 : `Comparing with ${cards.length} watches…`)}
               {state.step === 'error' && state.message}
               {state.step === 'choose' && (card
-                ? `${card.identity.brand} ${line(card)}. Check the reference on your watch matches ${card.identity.reference}.`
+                ? `Check the reference on your watch matches ${card.identity.reference}.`
                 : state.watch
                   ? `Visual guesses from our ${cards.length} watches, often wrong on the exact model. Which is yours?`
                   : 'This does not look like a wristwatch. Try a straight, close photo of the dial, or search by name.')}
             </p>
           </div>
 
-          {state.step === 'choose' && family && (
-            <button type="button" className="btn secondary identify-back" onClick={back}>{state.watch ? '← BACK TO MATCHES' : '← START THE SEARCH AGAIN'}</button>
+          {state.step === 'choose' && state.watch && (card || family) && (
+            <button type="button" className="btn secondary identify-back" onClick={() => { setFamily(null); choose(null); status.current?.focus() }}>← BACK TO MATCHES</button>
           )}
 
-          {state.step === 'choose' && state.watch && !family && (
+          {answered && state.watch && !family && (
             <>
               <ul className="identify-list">
                 {state.families.slice(0, 6).map((f) => {
                   const lead = f.ids.map((id) => byId.get(id)!).find(photoOf) ?? byId.get(f.ids[0])!
                   return (
                     <li key={f.family}>
-                      <button type="button" onClick={() => choose(f.ids)}>
+                      <button type="button" onClick={() => f.ids.length === 1 ? choose(f.ids[0]) : setFamily(f.ids)}>
                         {photoOf(lead) && <img src={small(lead.media[0].url)} alt="" loading="lazy" />}
                         <span><strong>{lead.identity.brand}</strong> {line(lead)}
                           <span className="micro dim">{f.ids.length === 1 ? lead.identity.reference : `${f.ids.length} references`}</span></span>
@@ -150,7 +209,7 @@ export function Identify({ cards }: { cards: Card[] }) {
             </>
           )}
 
-          {family && family.length > 1 && !card && (
+          {answered && family && (
             <>
               <p ref={which} tabIndex={-1}>Which reference? It is usually on the case back, the papers or between the lugs.</p>
               <ul className="identify-list">
@@ -158,7 +217,7 @@ export function Identify({ cards }: { cards: Card[] }) {
                   const c = byId.get(id)!
                   return (
                     <li key={id}>
-                      <button type="button" onClick={() => setPicked(id)}>
+                      <button type="button" onClick={() => choose(id)}>
                         {photoOf(c) && <img src={small(c.media[0].url)} alt="" loading="lazy" />}
                         <span><strong>{c.identity.reference}</strong> {name(c)}</span>
                       </button>
@@ -171,25 +230,6 @@ export function Identify({ cards }: { cards: Card[] }) {
           )}
 
           {card && <Report card={card} cards={cards} />}
-
-          {state.step !== 'working' && (
-            <div className="identify-search">
-              <label htmlFor="identify-q">Not it? Search by brand, model or reference</label>
-              <input id="identify-q" ref={search} type="search" value={query} onChange={(e) => setQuery(e.target.value)} autoComplete="off" />
-              <div aria-live="polite">
-                {query.trim() && (
-                  <ul className="identify-list">
-                    {found.map((c) => (
-                      <li key={c.id}><button type="button" onClick={() => { setFamily([c.id]); setPicked(c.id); setQuery('') }}>
-                        <span><strong>{c.identity.brand}</strong> {name(c)} <span className="micro dim">{c.identity.reference}</span></span>
-                      </button></li>
-                    ))}
-                    {!found.length && <li>No match in our register. <a href={`https://en.wikipedia.org/w/index.php?search=${encodeURIComponent(query + ' watch')}`} target="_blank" rel="noreferrer">Search Wikipedia ↗</a></li>}
-                  </ul>
-                )}
-              </div>
-            </div>
-          )}
         </div>
       )}
     </div>
@@ -209,17 +249,27 @@ function Report({ card: c, cards }: { card: Card; cards: Card[] }) {
   ].filter((e, i, all) => all.findIndex((x) => x.description === e.description) === i).slice(0, 4)
   const search = encodeURIComponent(`${c.identity.brand} ${c.identity.reference}`)
   const title = useRef<HTMLHeadingElement>(null)
-  useEffect(() => { title.current?.focus() }, [c.id])
+  // a frame late: arriving from another page, the app scrolls to the top first
+  useEffect(() => { const f = requestAnimationFrame(() => { title.current?.focus({ preventScroll: true }); title.current?.scrollIntoView({ block: 'start' }) }); return () => cancelAnimationFrame(f) }, [c.id])
+  const saved = useSaved()
+  const { title: who, lines } = wearer(c)
+  const facts = funFacts(c, cards)
+  const { case: body, movement, produced } = c.identity
 
   return (
     <article className="identify-report">
       <h2 ref={title} tabIndex={-1}>{c.identity.brand} {name(c)}</h2>
-      <p className="micro dim">REFERENCE {c.identity.reference} · <Link to={`/w/${c.id}`}>FULL DOSSIER →</Link></p>
+      <p>{c.identity.one_liner}</p>
+      <p className="micro dim identify-spec">REFERENCE {c.identity.reference} · {widthOf(c) ? `${widthOf(c)} MM · ` : ''}{body.material.toUpperCase()} · {movement.type.toUpperCase()} · {yearsLabel(produced)}</p>
+      <nav className="identify-jump" aria-label="In this report">
+        {[['worth', 'Worth'], ['facts', 'Fun facts'], ['notes', 'Collectors’ notes'], ['wearer', 'Who wears it'], ['fit', 'Does it fit you']].map(([id, label]) =>
+          (id !== 'notes' || c.narrative.collector_notes) && (id !== 'fit' || !pocket(c)) && <a key={id} href={`#${id}`}>{label}</a>)}
+      </nav>
 
       <div className="identify-columns">
       <div>
-      <section>
-        <h3>Price range</h3>
+      <section id="worth">
+        <h3>What is it worth?</h3>
         {estimate.value != null ? (
           <>
             <p><strong className="identify-figure">{estimate.band ? `${usd(estimate.band[0])}–${usd(estimate.band[1])}` : usd(estimate.value)}</strong>
@@ -243,27 +293,86 @@ function Report({ card: c, cards }: { card: Card; cards: Card[] }) {
       </section>
 
       <section className={`identify-verdict is-${verdict.lean}`}>
-        <h3>Keep or sell? {verdict.title}</h3>
-        <p>{verdict.why}</p>
+        <h3>Keep or sell?</h3>
+        <p><strong>{verdict.title}.</strong> {verdict.why}</p>
         <p className="micro dim">A reading of the record, not financial advice. Condition, box and papers move the price, and we have not seen your watch.</p>
       </section>
 
       </div>
-      <section>
-        <h3>Stories</h3>
+      <section id="facts" className="identify-facts">
+        <h3>Fun facts</h3>
+        {facts.length > 0 && <ul>{facts.map((f) => <li key={f}>{f}</li>)}</ul>}
         {c.narrative.story && <p>{c.narrative.story}</p>}
-        {c.narrative.collector_notes && <p>{c.narrative.collector_notes}</p>}
         {events.map((e) => (
           <p key={e.description}><strong>{e.date.slice(0, 4)}{e.from.id !== c.id ? ` · ${e.from.identity.reference}` : ''}</strong> {e.description}{' '}
             <a href={e.source_url} target="_blank" rel="noreferrer">source ↗</a>{e.source_gone && <span className="dim"> (that page no longer loads)</span>}</p>
         ))}
+        <Maker brand={c.identity.brand} />
+      </section>
+
+      {c.narrative.collector_notes && (
+        <section id="notes">
+          <h3>Collectors’ notes</h3>
+          <p>{c.narrative.collector_notes}</p>
+        </section>
+      )}
+      </div>
+
+      <div className="identify-columns">
+      <section id="wearer">
+        <h3>Who wears it?</h3>
+        <p className="identify-figure">{who}</p>
+        <ul>{lines.map((l) => <li key={l}>{l}</li>)}</ul>
         {c.screen_events.slice(0, 3).map((s) => (
           <p key={s.id}><strong>On screen · {s.title}{s.release_year ? ` (${s.release_year})` : ''}</strong> {s.identification === 'tentative' ? '(Tentative identification.) ' : ''}{s.description} <a href={s.source_url} target="_blank" rel="noreferrer">source ↗</a></p>
         ))}
-        <Maker brand={c.identity.brand} />
+        <p className="micro dim">Our reading of the specification, not a survey of owners.</p>
       </section>
+      {!pocket(c) && <Fit card={c} cards={cards} />}
+      </div>
+      <div className="identify-next">
+        <button type="button" className="btn secondary" aria-pressed={saved.has(c.id)} onClick={() => saved.toggle(c.id)}>{saved.has(c.id) ? '★ SAVED' : '☆ SAVE IT'}</button>
+        <Link className="btn secondary" to={`/w/${c.id}`}>FULL DOSSIER →</Link>
+        <Link className="btn secondary" to={`/rehome?watch=${c.id}`}>PASS IT ON →</Link>
       </div>
     </article>
+  )
+}
+
+const MARK: Record<Fits, string> = { yes: '✓', partly: '~', no: '✕', unknown: '?' }
+const SAYS: Record<Fits, string> = { yes: 'Fits.', partly: 'Partly.', no: 'Does not fit.', unknown: 'Can’t tell.' }
+
+/** four questions about the wearer, answered on this page and kept nowhere */
+function Fit({ card, cards }: { card: Card; cards: Card[] }) {
+  const [answers, setAnswers] = useState<Answers>({})
+  const { readings, done, title } = fit(card, answers)
+  const others = done && title !== 'It suits you' ? better(card, cards, answers) : []
+  return (
+    <section id="fit" className="identify-fit">
+      <h3>Does it fit you?</h3>
+      <p className="identify-figure" role="status">{title}</p>
+      {QUESTIONS.map((q) => {
+        const r = readings.find((x) => x.id === q.id)
+        return (
+          <fieldset key={q.id}>
+            <legend>{q.ask}</legend>
+            {q.options.map(([value, label]) => (
+              <label key={value}>
+                <input type="radio" name={`fit-${q.id}`} checked={answers[q.id] === value} onChange={() => setAnswers({ ...answers, [q.id]: value })} />
+                {label}
+              </label>
+            ))}
+            {r && <p className={`identify-fits is-${r.fits}`}><strong><span aria-hidden="true">{MARK[r.fits]}</span> {SAYS[r.fits]}</strong> {r.why}</p>}
+          </fieldset>
+        )
+      })}
+      {others.length > 0 && (
+        <p>Closer to your answers: {others.map((o, i) => (
+          <span key={o.id}>{i > 0 && ', '}<Link to={`/?watch=${o.id}`}>{o.identity.brand} {name(o)} {o.identity.reference}</Link></span>
+        ))}.</p>
+      )}
+      <p className="micro dim">Rules of thumb over width, metal, movement and what it was built for. We hold no lug-to-lug length, so try it on. Your answers are not saved or sent.</p>
+    </section>
   )
 }
 
@@ -281,7 +390,9 @@ function Maker({ brand }: { brand: string }) {
   }, [brand])
   if (text?.brand !== brand) return null
   return (
-    <p><strong>About {brand}</strong> {text.extract}{' '}
-      <span className="micro dim">From <a href={text.url} target="_blank" rel="noreferrer">Wikipedia</a>, CC BY-SA 4.0.</span></p>
+    <details className="identify-maker">
+      <summary>About {brand}</summary>
+      <p>{text.extract} <span className="micro dim">From <a href={text.url} target="_blank" rel="noreferrer">Wikipedia</a>, CC BY-SA 4.0.</span></p>
+    </details>
   )
 }

@@ -170,6 +170,8 @@ assert.ok(homeSrc.includes('/img/hero/time-pop-banner.png'),
   'Home must render the load-bearing pop-art banner asset');
 assert.ok(!homeSrc.includes('24 references'),
   'Home ticker count must come from ticker.length, not a hardcoded "24 references"');
+assert.ok(/<h1[^>]*>Show me<br \/>your watch\.<\/h1>/.test(homeSrc) && homeSrc.includes('<Identify cards={data.cards}>'),
+  'Home must open on "Show me your watch" with the camera under it');
 console.log("✓ home pop-art banner fold is wired");
 
 // ─── starter ladders must resolve on card.id ────────────────────────────────

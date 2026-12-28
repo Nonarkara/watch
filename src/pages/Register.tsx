@@ -112,6 +112,7 @@ export default function Register() {
         {data && <p className="register-coverage">
           <strong>{cards.length} references</strong> · {cards.filter((c) => c.comp_summary).length} with cited sales · {cards.filter((c) => c.computed.estimate.value == null).length} without publishable estimates
         </p>}
+        <p><Link className="src-a" to="/">Not sure which one you have? Show me your watch →</Link></p>
         <details className="register-method">
           <summary>How we price watches</summary>
           <p>Market figures come from verified public sales. The indices show their sources and limits. Where evidence is thin, the register leaves the price blank.</p>

@@ -23,6 +23,8 @@ assert.match(headers, /Strict-Transport-Security:\s*max-age=\d{5,}/,
 
 // No window.opener link to a cross-origin page: this site opens none, and a
 // compromised linked origin must not be able to reach back into it.
+// the hero needs the camera on this origin; nothing on the site needs the rest
+assert.match(headers, /Permissions-Policy: camera=\(self\), microphone=\(\), geolocation=\(\), payment=\(\)/)
 assert.match(headers, /Cross-Origin-Opener-Policy:\s*same-origin/, 'COOP same-origin missing from _headers');
 
 // CI supply chain: every third-party Action is pinned to a full commit SHA (a

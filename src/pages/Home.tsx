@@ -235,8 +235,8 @@ export default function Home() {
 
   return (
     <div className="home-page">
-      {/* Conservation: first fold = brand banner + thesis + eight ledger facts;
-          invented prices = 0. Banner is full-bleed ground. Copy is cream slab.
+      {/* Conservation: first fold = brand banner + the camera; then thesis + eight
+          ledger facts, invented prices = 0. Banner is full-bleed ground. Copy is cream slab.
           Ledger is the floor. Do not demote the banner to HeroBanner (no image). */}
       <div className="timepop-hero-stage">
         <img
@@ -251,14 +251,25 @@ export default function Home() {
         />
         <section className="timepop-hero" aria-label="Time Pop — home">
         <div className="timepop-hero-copy">
-          <p className="eyebrow">TIME POP · A LIVING ARCHIVE OF WATCHES</p>
-          <h1 className="timepop-title">Watches,<br />on their own terms.</h1>
+          <Identify cards={data.cards}>
+            <p className="eyebrow">TIME POP · A LIVING ARCHIVE OF WATCHES</p>
+            <h1 className="timepop-title">Show me<br />your watch.</h1>
+            <p className="home-lede">
+              Hold it up to the camera. We take the picture, then tell you what it
+              is, what it is worth, its stories, what collectors note, who wears
+              one, and whether it fits you.
+            </p>
+          </Identify>
+        </div>
+        <div className="home-thesis">
+          <div>
+          <h2>Watches, on their own terms.</h2>
           <p className="home-lede">
             A free, evidence-first register of {data.count} luxury and collectible
             references. Cited comps, sourced story, credited on-screen stills —
             and the honesty ladder that shows where we refuse to estimate.
           </p>
-          <Identify cards={data.cards} />
+          </div>
           <div className="hero-actions">
             <Link className="btn secondary" to="/learn">START WITH A QUESTION ABOUT TIME →</Link>
             <Link className="btn secondary" to="/register">BROWSE THE {data.count} OBJECTS</Link>
@@ -284,20 +295,118 @@ export default function Home() {
         </section>
       </div>
 
-      <section className="home-questions" aria-label="Twelve questions about time">
-        <h2 className="sect-h"><span>Twelve questions about time</span><Link to="/learn" className="mono">ALL TWELVE →</Link></h2>
-        <QuestionIndex cards={data.cards} />
+      {/* The page answers the same questions, in the same order, as the report
+          the camera gives: what, worth, stories, wearer, proof. */}
+
+      <div className="home-part"><h2>What is it?</h2><Link to="/register">ALL {data.count} OBJECTS →</Link></div>
+
+      <section className="reference-ticker" aria-label="A taste of the archive">
+        <div className="ticker-head">
+          <p className="eyebrow">A TASTE OF THE ARCHIVE</p>
+          <p className="ticker-meta mono">{ticker.length} selected · register: {brandCount} brands · built {data.built}</p>
+        </div>
+        <div className="archive-lead">
+          {archiveLead.map((c) => <ArchiveReference key={c.id} card={c} />)}
+        </div>
+        {archiveMore.length > 0 && (
+          <details className="archive-more">
+            <summary>{archiveMore.length} more references</summary>
+            <div className="archive-list">
+              {archiveMore.map((c) => <ArchiveReference key={c.id} card={c} />)}
+            </div>
+          </details>
+        )}
       </section>
 
-      {/* State the subject first; keep all four evidence commitments nearby. */}
-      <details className="home-commitments">
-      <summary>What these numbers rest on <span className="dim">Sources, images and the honesty ladder</span></summary>
-      <div className="home-why-band" aria-label="What these numbers rest on">
-        <span className="home-why-band-item"><span className="home-why-num mono">01</span><span className="home-why-text">Every number is cited or refused.</span></span>
-        <span className="home-why-band-item"><span className="home-why-num mono">02</span><span className="home-why-text">No invented prices. The ladder publishes what it has and declines what it does not.</span></span>
-        <span className="home-why-band-item"><span className="home-why-num mono">03</span><span className="home-why-text">Every image links to its source and license.</span></span>
-        <span className="home-why-band-item"><span className="home-why-num mono">04</span><span className="home-why-text">The catalogue rebuilds on the live build — every count is computed, never faked.</span></span>
+      <div className="home-entry-grid">
+      {brassTacks.length > 0 && (
+        <section className="starter-row" aria-label="Five fully-stocked dossiers to start with">
+          <div className="section-rule">
+            <h2>Five dossiers worth starting with.</h2>
+            <span className="sticker-inline mono">SOURCED COMPS · SOURCED STORY</span>
+          </div>
+          <ul className="starter-list">
+            {brassTacks.map((c, idx) => (
+              <li key={c.id}>
+                <Link to={`/w/${c.id}`} className="starter-link">
+                  <span className="starter-num mono">{String(idx + 1).padStart(2, '0')}</span>
+                  <span className="starter-id">
+                    <span className="eyebrow">{c.identity.brand.toUpperCase()} · {c.identity.reference}</span>
+                    <span className="starter-name">{c.identity.name}</span>
+                  </span>
+                  <span className="starter-stats mono">
+                    {c.comp_summary?.n ?? '—'} COMPS · {c.provenance_events.length} EVENTS
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      {asiaPicks.length > 0 && (
+        <section className="asia-spotlight" aria-label="References from Asian watchmakers">
+          <div className="section-rule">
+            <h2>Asia on Time Pop.</h2>
+            <span className="sticker-inline mono">MAKERS IN THE REGISTER</span>
+          </div>
+          <div className="asia-spotlight-grid">
+            {asiaPicks.map((c) => (
+              <Link key={c.id} to={`/w/${c.id}`} className="asia-spotlight-card">
+                <ReferencePhoto card={c} className="asia-spotlight-media" />
+                <span className="asia-spotlight-id mono">{c.identity.brand.toUpperCase()} · {c.identity.reference}</span>
+                <span className="asia-spotlight-name">{c.identity.name}</span>
+                {c.identity.nickname && <span className="asia-spotlight-nick">“{c.identity.nickname}”</span>}
+                <span className="asia-spotlight-tier mono">{c.identity.tier.toUpperCase()}</span>
+              </Link>
+            ))}
+          </div>
+            <Link to="/register?region=asia" className="asia-spotlight-all">
+              <span className="asia-spotlight-all-eyebrow mono">FILTER</span>
+              <span className="asia-spotlight-all-title">SEE ALL ASIA</span>
+              <span className="asia-spotlight-all-body">
+                Casio, Citizen, Credor, Grand Seiko, Seiko, King Seiko, Kurono, Minase, Naoya Hida, Hajime Asaoka.
+              </span>
+              <span className="asia-spotlight-all-link mono">→ REGISTER (REGION: ASIA)</span>
+            </Link>
+        </section>
+      )}
       </div>
+
+      <details className="home-more">
+      <summary>More makers <span className="dim">Asia and the independents</span></summary>
+      <section className="hot-row" aria-label="Editorial picks from the register">
+        <div className="section-rule">
+          <h2>Further into the register.</h2>
+          <span className="sticker-inline mono">EDITORIAL PICKS</span>
+        </div>
+        <div className="hot-grid">
+          <div className="hot-col">
+            <h3 className="hot-col-eyebrow mono">More from Asia</h3>
+            <div className="hot-col-grid">
+              {moreAsia.map((c) => (
+                <Link key={c.id} to={`/w/${c.id}`} className="hot-col-card">
+                  <ReferencePhoto card={c} className="hot-col-media" showMissing={false} />
+                  <span className="hot-col-id mono">{c.identity.brand.toUpperCase()} · {c.identity.reference}</span>
+                  <span className="hot-col-name">{c.identity.name}</span>
+                </Link>
+              ))}
+            </div>
+          </div>
+          <div className="hot-col">
+            <h3 className="hot-col-eyebrow mono">Independent makers</h3>
+            <div className="hot-col-grid">
+              {independentPicks.map((c) => (
+                <Link key={c.id} to={`/w/${c.id}`} className="hot-col-card">
+                  <ReferencePhoto card={c} className="hot-col-media" showMissing={false} />
+                  <span className="hot-col-id mono">{c.identity.brand.toUpperCase()} · {c.identity.reference}</span>
+                  <span className="hot-col-name">{c.identity.name}</span>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
       </details>
 
       {topTrending.length > 0 && trends && (
@@ -429,164 +538,7 @@ export default function Home() {
         </details>
       )}
 
-      {brassTacks[0] && (
-        <Spotlight
-          card={brassTacks[0]}
-          eyebrow="FEATURED DOSSIER · STORY-RICH"
-          reason={`${brassTacks[0].comp_summary?.n ?? 0} cited comps · ${brassTacks[0].provenance_events.length} sourced events`}
-          trend={spotlightTrend && trends ? { ...spotlightTrend, snapshotDate: trends.as_of } : null}
-        />
-      )}
-
-      <section className="reference-ticker" aria-label="A taste of the archive">
-        <div className="ticker-head">
-          <p className="eyebrow">A TASTE OF THE ARCHIVE</p>
-          <p className="ticker-meta mono">{ticker.length} selected · register: {brandCount} brands · built {data.built}</p>
-        </div>
-        <div className="archive-lead">
-          {archiveLead.map((c) => <ArchiveReference key={c.id} card={c} />)}
-        </div>
-        {archiveMore.length > 0 && (
-          <details className="archive-more">
-            <summary>{archiveMore.length} more references</summary>
-            <div className="archive-list">
-              {archiveMore.map((c) => <ArchiveReference key={c.id} card={c} />)}
-            </div>
-          </details>
-        )}
-      </section>
-
-      <div className="home-entry-grid">
-      {brassTacks.length > 0 && (
-        <section className="starter-row" aria-label="Five fully-stocked dossiers to start with">
-          <div className="section-rule">
-            <h2>Five dossiers worth starting with.</h2>
-            <span className="sticker-inline mono">SOURCED COMPS · SOURCED STORY</span>
-          </div>
-          <ul className="starter-list">
-            {brassTacks.map((c, idx) => (
-              <li key={c.id}>
-                <Link to={`/w/${c.id}`} className="starter-link">
-                  <span className="starter-num mono">{String(idx + 1).padStart(2, '0')}</span>
-                  <span className="starter-id">
-                    <span className="eyebrow">{c.identity.brand.toUpperCase()} · {c.identity.reference}</span>
-                    <span className="starter-name">{c.identity.name}</span>
-                  </span>
-                  <span className="starter-stats mono">
-                    {c.comp_summary?.n ?? '—'} COMPS · {c.provenance_events.length} EVENTS
-                  </span>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
-
-      {asiaPicks.length > 0 && (
-        <section className="asia-spotlight" aria-label="References from Asian watchmakers">
-          <div className="section-rule">
-            <h2>Asia on Time Pop.</h2>
-            <span className="sticker-inline mono">MAKERS IN THE REGISTER</span>
-          </div>
-          <div className="asia-spotlight-grid">
-            {asiaPicks.map((c) => (
-              <Link key={c.id} to={`/w/${c.id}`} className="asia-spotlight-card">
-                <ReferencePhoto card={c} className="asia-spotlight-media" />
-                <span className="asia-spotlight-id mono">{c.identity.brand.toUpperCase()} · {c.identity.reference}</span>
-                <span className="asia-spotlight-name">{c.identity.name}</span>
-                {c.identity.nickname && <span className="asia-spotlight-nick">“{c.identity.nickname}”</span>}
-                <span className="asia-spotlight-tier mono">{c.identity.tier.toUpperCase()}</span>
-              </Link>
-            ))}
-          </div>
-            <Link to="/register?region=asia" className="asia-spotlight-all">
-              <span className="asia-spotlight-all-eyebrow mono">FILTER</span>
-              <span className="asia-spotlight-all-title">SEE ALL ASIA</span>
-              <span className="asia-spotlight-all-body">
-                Casio, Citizen, Credor, Grand Seiko, Seiko, King Seiko, Kurono, Minase, Naoya Hida, Hajime Asaoka.
-              </span>
-              <span className="asia-spotlight-all-link mono">→ REGISTER (REGION: ASIA)</span>
-            </Link>
-        </section>
-      )}
-      </div>
-
-      <section className="hot-row" aria-label="Editorial picks from the register">
-        <div className="section-rule">
-          <h2>Further into the register.</h2>
-          <span className="sticker-inline mono">EDITORIAL PICKS</span>
-        </div>
-        <div className="hot-grid">
-          <div className="hot-col">
-            <h3 className="hot-col-eyebrow mono">More from Asia</h3>
-            <div className="hot-col-grid">
-              {moreAsia.map((c) => (
-                <Link key={c.id} to={`/w/${c.id}`} className="hot-col-card">
-                  <ReferencePhoto card={c} className="hot-col-media" showMissing={false} />
-                  <span className="hot-col-id mono">{c.identity.brand.toUpperCase()} · {c.identity.reference}</span>
-                  <span className="hot-col-name">{c.identity.name}</span>
-                </Link>
-              ))}
-            </div>
-          </div>
-          <div className="hot-col">
-            <h3 className="hot-col-eyebrow mono">Independent makers</h3>
-            <div className="hot-col-grid">
-              {independentPicks.map((c) => (
-                <Link key={c.id} to={`/w/${c.id}`} className="hot-col-card">
-                  <ReferencePhoto card={c} className="hot-col-media" showMissing={false} />
-                  <span className="hot-col-id mono">{c.identity.brand.toUpperCase()} · {c.identity.reference}</span>
-                  <span className="hot-col-name">{c.identity.name}</span>
-                </Link>
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="guides-row">
-        <div className="section-rule">
-          <h2>Read a guide.</h2>
-          <span className="sticker-inline mono">3 ARTICLES · ANTI-MARKETING · NO BULLSHIT</span>
-        </div>
-        <div className="guides-grid">
-          {ARTICLES.map((a) => (
-            <Link key={a.slug} to={`/bible#reader-${a.slug}`} className={`guide-card guide-card--${a.hue}`}>
-              <span className="guide-card-num mono">ARTICLE {a.number}</span>
-              <h3 className="guide-card-title">{a.title}</h3>
-              <p className="guide-card-subtitle">{a.subtitle}</p>
-              <span className="guide-card-mins mono">{a.minutes} MIN READ</span>
-              <span className="guide-card-cta mono">READ IN THE BIBLE →</span>
-            </Link>
-          ))}
-        </div>
-      </section>
-
-      <section className="lookbook-paths">
-        <div className="section-rule">
-          <h2>Choose a curiosity.</h2>
-          <span className="sticker-inline mono">PLAY FIRST · NUMBERS SECOND</span>
-        </div>
-        <div className="lookbook-grid">
-          {PATHS.map((path) => (
-            <Link className="lookbook-card" to={path.to} key={path.to}>
-              <span className="eyebrow">{path.label}</span>
-              <h3>{path.title}</h3>
-              <p>{path.body}</p>
-              <span className="lookbook-stat mono">{path.stat}</span>
-              <span className="mono micro">{path.action} →</span>
-            </Link>
-          ))}
-        </div>
-      </section>
-
-      <ArtBand
-        id="willebeeck-vanity-fruit"
-        tint="coral"
-        height="md"
-        eyebrow="PETRUS WILLEBEECK · 1632–1648"
-        line="Fruit rots on a schedule. The watch is the schedule."
-      />
+      <div className="home-part"><h2>What is it worth?</h2><Link to="/marketplaces">WHERE THEY SELL →</Link></div>
 
       <section className="brass-tacks" aria-label="Where to start">
         <div className="section-rule">
@@ -621,6 +573,72 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="guides-row">
+        <div className="section-rule">
+          <h2>Read a guide.</h2>
+          <span className="sticker-inline mono">3 ARTICLES · ANTI-MARKETING · NO BULLSHIT</span>
+        </div>
+        <div className="guides-grid">
+          {ARTICLES.map((a) => (
+            <Link key={a.slug} to={`/bible#reader-${a.slug}`} className={`guide-card guide-card--${a.hue}`}>
+              <span className="guide-card-num mono">ARTICLE {a.number}</span>
+              <h3 className="guide-card-title">{a.title}</h3>
+              <p className="guide-card-subtitle">{a.subtitle}</p>
+              <span className="guide-card-mins mono">{a.minutes} MIN READ</span>
+              <span className="guide-card-cta mono">READ IN THE BIBLE →</span>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      <div className="home-part"><h2>What are its stories?</h2><Link to="/bible">THE BIBLE →</Link></div>
+
+      {brassTacks[0] && (
+        <Spotlight
+          card={brassTacks[0]}
+          eyebrow="FEATURED DOSSIER · STORY-RICH"
+          reason={`${brassTacks[0].comp_summary?.n ?? 0} cited comps · ${brassTacks[0].provenance_events.length} sourced events`}
+          trend={spotlightTrend && trends ? { ...spotlightTrend, snapshotDate: trends.as_of } : null}
+        />
+      )}
+
+      <section className="home-questions" aria-label="Twelve questions about time">
+        <h2 className="sect-h"><span>Twelve questions about time</span><Link to="/learn" className="mono">ALL TWELVE →</Link></h2>
+        <QuestionIndex cards={data.cards} />
+      </section>
+
+
+      <details className="home-more">
+      <summary>Six more ways in <span className="dim">Film, the Rolex atlas, economics, rehoming, method, watchmaking</span></summary>
+      <section className="lookbook-paths">
+        <div className="section-rule">
+          <h2>Choose a curiosity.</h2>
+          <span className="sticker-inline mono">PLAY FIRST · NUMBERS SECOND</span>
+        </div>
+        <div className="lookbook-grid">
+          {PATHS.map((path) => (
+            <Link className="lookbook-card" to={path.to} key={path.to}>
+              <span className="eyebrow">{path.label}</span>
+              <h3>{path.title}</h3>
+              <p>{path.body}</p>
+              <span className="lookbook-stat mono">{path.stat}</span>
+              <span className="mono micro">{path.action} →</span>
+            </Link>
+          ))}
+        </div>
+      </section>
+      </details>
+
+      <ArtBand
+        id="willebeeck-vanity-fruit"
+        tint="coral"
+        height="md"
+        eyebrow="PETRUS WILLEBEECK · 1632–1648"
+        line="Fruit rots on a schedule. The watch is the schedule."
+      />
+
+      <div className="home-part"><h2>Who wears it?</h2><Link to="/screen">ON SCREEN →</Link></div>
+
       {screenPicks.length > 0 && (
         <section className="screen-marquee" aria-label="On screen right now">
           <div className="section-rule">
@@ -645,6 +663,19 @@ export default function Home() {
           </ul>
         </section>
       )}
+
+      <div className="home-part"><h2>How do we know?</h2><Link to="/methodology">THE METHOD →</Link></div>
+
+      {/* State the subject first; keep all four evidence commitments nearby. */}
+      <details className="home-commitments">
+      <summary>What these numbers rest on <span className="dim">Sources, images and the honesty ladder</span></summary>
+      <div className="home-why-band" aria-label="What these numbers rest on">
+        <span className="home-why-band-item"><span className="home-why-num mono">01</span><span className="home-why-text">Every number is cited or refused.</span></span>
+        <span className="home-why-band-item"><span className="home-why-num mono">02</span><span className="home-why-text">No invented prices. The ladder publishes what it has and declines what it does not.</span></span>
+        <span className="home-why-band-item"><span className="home-why-num mono">03</span><span className="home-why-text">Every image links to its source and license.</span></span>
+        <span className="home-why-band-item"><span className="home-why-num mono">04</span><span className="home-why-text">The catalogue rebuilds on the live build — every count is computed, never faked.</span></span>
+      </div>
+      </details>
 
       <section className="research-ledger">
         <div>

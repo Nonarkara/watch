@@ -135,9 +135,25 @@ register is 72 screens on a phone (was 183) via a two-column ruled grid; dense c
 baseline stores self-written waiver reasons, which §11.12(b) forbids, and it was never
 validated end to end.
 
+## Show me your watch (2026-12-28, owner's theme)
+
+The home hero, and the order of everything else. A visitor opens the camera, the
+page takes the picture once the view holds still, and the report answers: what is
+it, what is it worth, fun facts, collectors' notes, who wears it, does it fit you.
+The home sections and the masthead follow the same questions in the same order.
+
+- `src/components/Viewfinder.tsx`: the camera opens on a tap only, and its tracks
+  stop on capture, close and unmount. `_headers` allows `camera=(self)`, nothing else.
+- `src/lib/wearer.ts`: fun facts are counted from the register; "who wears it" and
+  "does it fit you" are stated rules over width, metal, movement and purpose, and say
+  so on the page. A silent record answers "can't tell". Nothing is read from the
+  visitor's photo except which watch it resembles, and answers are not stored.
+- A report has an address: `/?watch=<card id>`. Dossiers link to it.
+- The previous headline and introduction now lead the register band below.
+
 ## Photo identifier (2026-12-28)
 
-Home hero. A CLIP vision model (`Xenova/clip-vit-base-patch16`, pinned in
+A CLIP vision model (`Xenova/clip-vit-base-patch16`, pinned in
 `src/lib/identify-shared.ts`) runs in the visitor's browser against one text
 vector per watch in `public/data/identify.json`. No server, no key, no upload.
 
@@ -199,6 +215,7 @@ Attention KV and daily Worker cron are provisioned; see `docs/LIVE-PIPELINE.md`.
 MiniMax's untracked waiver gate remains deliberately excluded.
 
 - Home hero pop-art banner (`/img/hero/time-pop-banner.png`) — keep; named brand surface.
+- Home opens on "Show me your watch" and the camera ring; never ask for the camera on load.
 - Labs workshop art (`/img/hero/time-pop-banner-alt.png` + `/img/labs/*.jpg`) — Labs-only mood plates; do not demote to text-only cards or reuse as Screen stills.
 - Honesty ladder: no market price without ≥3 sourced comps; missing data renders "—" + reason.
 - Masked publish: full comps never ship to the client.

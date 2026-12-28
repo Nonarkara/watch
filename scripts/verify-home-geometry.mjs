@@ -18,7 +18,7 @@ const measure = `(() => {
     header:rect('header'),stage:rect('.timepop-hero-stage'),intro:rect('.timepop-hero-copy'),ledger:rect('.hero-ledger'),
     stats:[...document.querySelectorAll('.hero-ledger-grid > div')].map(e=>e.getBoundingClientRect().width),
     guides:rect('.guides-row'),hot:rect('.hot-row'),paths:rect('.lookbook-paths'),
-    action:rect('.hero-actions a'),sections:[...document.querySelectorAll('main > section,.home-page > section')].map(e=>({name:e.className,x:e.getBoundingClientRect().x,width:e.getBoundingClientRect().width}))};})()`
+    action:rect('.lens-open'),sections:[...document.querySelectorAll('main > section,.home-page > section')].map(e=>({name:e.className,x:e.getBoundingClientRect().x,width:e.getBoundingClientRect().width}))};})()`
 const receipt = []
 try {
   for (const width of [375, 390, 639, 640, 768, 1024, 1280, 1440, 1728]) {
@@ -31,6 +31,7 @@ try {
       evaluate('document.fonts.ready.then(()=>true)')
       run('wait', '.trending-now')
       run('wait', '.art-band-stage')
+      evaluate("document.querySelectorAll('.home-more').forEach(d => { d.open = true })")
       const m = evaluate(measure)
       receipt.push({name,...m})
       if (name === 'after') {
@@ -63,7 +64,7 @@ try {
         }
         assert(m.stats.every(w=>w<=125), `stretch-to-fill stat returned at ${width}`)
         assert(m.ledger.height <= (width<880 ? 190 : 140), `ledger too tall ${width}`)
-        assert(m.action.bottom <= (width===1280 ? 720 : 844), `browse action below first screen ${width}`)
+        assert(m.action.bottom <= (width===1280 ? 720 : 844), `camera action below first screen ${width}`)
         assert(m.guides.height <= (width<640 ? 700 : 440), `guide padding returned ${width}`)
         assert(m.hot.height <= (width<640 ? 920 : 600), `image stacks returned ${width}`)
         const middle = evaluate(`(() => {

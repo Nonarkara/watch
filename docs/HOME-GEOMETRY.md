@@ -75,3 +75,20 @@ These are default-text budgets, not height limits in the UI: enlarged text
 and additional evidence remain free to wrap. Screenshots and real-browser
 checks cover phone, tablet, desktop and breakpoint neighbors. The site-wide
 receipt remains unchanged; these task budgets supplement rather than waive it.
+
+## December 28: the camera leads
+
+The owner made "Show me your watch" the hero. Attention order is now: headline →
+the lens and its one coral button → evidence. This replaces the browse action as
+the first action; `verify:home` measures `.lens-open`.
+
+- Words and lens share a row from 550px. The lens is a third of the screen width,
+  between 200px and 380px, so the headline never runs under it. From 420px to 549px
+  the resting lens is a 280px band; below that it is a square.
+- Sections follow the report's five questions under `h2.home-part` heads: What is
+  it, What is it worth, What are its stories, Who wears it, How do we know. This
+  supersedes "keep section sequence" above. No section was removed.
+- "More makers" and "Six more ways in" open on demand (`.home-more`). The gate opens
+  them before it measures their contents.
+- The spatial check has no finding for `/` at its 104 widths, against the baseline
+  recorded before this change.

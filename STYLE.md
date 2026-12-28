@@ -102,6 +102,15 @@ the site's own text is the whole point.
 
 ---
 
+## The lens
+
+Home opens on one navy square with a white dial ring in it, and the ring is the
+instrument: it frames the watch and fills in coral while the view holds still.
+Navy is structure and coral is the signal, so the one coral button on the first
+screen is the camera.
+
+---
+
 ## What is NOT ours to change
 
 - The rules, the ledger, the mono labels, the four axis hues, the hard

@@ -16,20 +16,21 @@ import { SearchPalette } from './lib/SearchPalette.tsx'
 
 // Top-bar nav. Kept short on purpose — the footer carries the rest. Seven
 // items is the most that fits the masthead without scrolling on a 1280px
-// viewport. About, Data, and Uncle Pom live in the footer; nothing is hidden.
+// viewport. The order follows the report: what it is, what it is worth, its
+// stories, who wears it. Watchmaking, About, Data and Uncle Pom live in the footer.
 const NAV = [
-  { to: '/learn', label: 'Learn' },
+  { to: '/', label: 'Your watch' },
   { to: '/register', label: 'Objects' },
   { to: '/brands', label: 'Brands' },
   { to: '/marketplaces', label: 'Marketplaces' },
-  { to: '/bible', label: 'Bible' },
-  { to: '/watchmaking', label: 'Watchmaking' },
-  { to: '/screen', label: 'On Screen' },
   { to: '/economy', label: 'Economy' },
+  { to: '/bible', label: 'Bible' },
+  { to: '/learn', label: 'Learn' },
+  { to: '/screen', label: 'On Screen' },
 ]
 
 const PAGE_TITLES: Record<string, string> = {
-  '/': 'Time Pop — Watches, Stories & Screen',
+  '/': 'Show me your watch — Time Pop',
   '/register': 'Object Archive — Time Pop',
   '/brands': 'Brand Directory — Time Pop',
   '/marketplaces': 'Global Marketplaces & Venues — Time Pop',
@@ -147,7 +148,9 @@ export default function App() {
             Prices are evidence, not financial advice. A Dr Non system.
           </p>
           <p className="micro mono ftr-links">
+            <NavLink to="/" end>YOUR WATCH</NavLink>
             <NavLink to="/about">ABOUT</NavLink>
+            <NavLink to="/learn">TWELVE QUESTIONS</NavLink>
             <NavLink to="/brands">BRANDS</NavLink>
             <NavLink to="/watchmaking">WATCHMAKING</NavLink>
             <NavLink to="/bible">BIBLE</NavLink>
