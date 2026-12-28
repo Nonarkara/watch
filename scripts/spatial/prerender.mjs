@@ -292,7 +292,9 @@ try {
       expression: '"<!doctype html>\\n" + document.documentElement.outerHTML',
       returnByValue: true,
     });
-    const out = html.result.value;
+    // Vite writes a lazy route's stylesheet link with this server's own origin.
+    // The gate serves the copy from another port, so that sheet never loaded.
+    const out = html.result.value.replaceAll(`http://127.0.0.1:${PORT}`, '');
     const file = route === '/' ? join(DIR, 'index.html') : join(DIR, route, 'index.html');
     mkdirSync(join(file, '..'), { recursive: true });
     writeFileSync(file, withLoadEvent(out), 'utf8');

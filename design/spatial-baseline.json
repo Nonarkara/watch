@@ -130,11 +130,38 @@
   "exempt": [],
   "provenance": {
     "measuredAt": "2026-11-20T16:45:14.340Z",
-    "measurements": 2496,
-    "routes": 26,
+    "splicedAt": "2026-12-28T07:33:55.498Z",
+    "measurements": 2592,
+    "routes": 27,
     "widths": 96,
-    "measuredTogether": true,
-    "carriedOver": []
+    "measuredTogether": false,
+    "carriedOver": [
+      "/",
+      "/about/",
+      "/auction-census/",
+      "/auction/",
+      "/bible/",
+      "/brands/",
+      "/compare/",
+      "/data/",
+      "/discover/",
+      "/economy/",
+      "/glossary/",
+      "/labs/",
+      "/legal/",
+      "/marketplaces/",
+      "/methodology/",
+      "/paper/",
+      "/patterns/",
+      "/photos/",
+      "/register/",
+      "/rehome/",
+      "/resources/",
+      "/screen/",
+      "/signals/",
+      "/starter/",
+      "/watchmaking/"
+    ]
   },
   "routes": {
     "/": {
@@ -27809,6 +27836,2312 @@
         }
       }
     },
+    "/learn/": {
+      "239": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 844,
+          "top": 231,
+          "topPct": 27.4,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "240": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 844,
+          "top": 231,
+          "topPct": 27.4,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "241": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 844,
+          "top": 231,
+          "topPct": 27.4,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "271": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 844,
+          "top": 231,
+          "topPct": 27.4,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "272": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 844,
+          "top": 231,
+          "topPct": 27.4,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "273": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 844,
+          "top": 231,
+          "topPct": 27.4,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "318": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 844,
+          "top": 231,
+          "topPct": 27.4,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "319": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 844,
+          "top": 231,
+          "topPct": 27.4,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "320": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 844,
+          "top": 141,
+          "topPct": 16.7,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "321": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 844,
+          "top": 141,
+          "topPct": 16.7,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "341": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 844,
+          "top": 141,
+          "topPct": 16.7,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "342": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 844,
+          "top": 141,
+          "topPct": 16.7,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "343": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 844,
+          "top": 141,
+          "topPct": 16.7,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "359": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 844,
+          "top": 141,
+          "topPct": 16.7,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "360": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 844,
+          "top": 141,
+          "topPct": 16.7,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "361": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 844,
+          "top": 141,
+          "topPct": 16.7,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "390": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 844,
+          "top": 141,
+          "topPct": 16.7,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "459": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 844,
+          "top": 141,
+          "topPct": 16.7,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "460": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 844,
+          "top": 141,
+          "topPct": 16.7,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "461": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 844,
+          "top": 141,
+          "topPct": 16.7,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "462": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 844,
+          "top": 141,
+          "topPct": 16.7,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "479": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 844,
+          "top": 141,
+          "topPct": 16.7,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "480": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 844,
+          "top": 141,
+          "topPct": 16.7,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "481": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 141,
+          "topPct": 14.1,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "511": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 141,
+          "topPct": 14.1,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "512": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 141,
+          "topPct": 14.1,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "513": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 141,
+          "topPct": 14.1,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "558": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 141,
+          "topPct": 14.1,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "559": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 141,
+          "topPct": 14.1,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "560": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 141,
+          "topPct": 14.1,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "561": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 141,
+          "topPct": 14.1,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "579": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 141,
+          "topPct": 14.1,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "580": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 141,
+          "topPct": 14.1,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "581": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 141,
+          "topPct": 14.1,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "598": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 141,
+          "topPct": 14.1,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "599": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 141,
+          "topPct": 14.1,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "600": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 141,
+          "topPct": 14.1,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "601": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 141,
+          "topPct": 14.1,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "619": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 141,
+          "topPct": 14.1,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "620": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 141,
+          "topPct": 14.1,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "621": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 141,
+          "topPct": 14.1,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "638": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 141,
+          "topPct": 14.1,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "639": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 141,
+          "topPct": 14.1,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "640": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 141,
+          "topPct": 14.1,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "641": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 141,
+          "topPct": 14.1,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "718": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 141,
+          "topPct": 14.1,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "719": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 141,
+          "topPct": 14.1,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "720": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 141,
+          "topPct": 14.1,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "721": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 141,
+          "topPct": 14.1,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "722": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 141,
+          "topPct": 14.1,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "758": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 141,
+          "topPct": 14.1,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "759": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 141,
+          "topPct": 14.1,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "760": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 141,
+          "topPct": 14.1,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "761": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 141,
+          "topPct": 14.1,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "767": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 141,
+          "topPct": 14.1,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "768": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 141,
+          "topPct": 14.1,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "769": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 141,
+          "topPct": 14.1,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "799": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 141,
+          "topPct": 14.1,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "800": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 141,
+          "topPct": 14.1,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "801": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 141,
+          "topPct": 14.1,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "878": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 141,
+          "topPct": 14.1,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "879": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 141,
+          "topPct": 14.1,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "880": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 108,
+          "topPct": 10.8,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "881": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 108,
+          "topPct": 10.8,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "899": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 108,
+          "topPct": 10.8,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "900": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 108,
+          "topPct": 10.8,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "901": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 108,
+          "topPct": 10.8,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "919": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 108,
+          "topPct": 10.8,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "920": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 108,
+          "topPct": 10.8,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "921": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 108,
+          "topPct": 10.8,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "959": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 108,
+          "topPct": 10.8,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "960": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 108,
+          "topPct": 10.8,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "961": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 108,
+          "topPct": 10.8,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "998": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 108,
+          "topPct": 10.8,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "999": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 108,
+          "topPct": 10.8,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "1000": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 108,
+          "topPct": 10.8,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "1001": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 108,
+          "topPct": 10.8,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "1023": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 108,
+          "topPct": 10.8,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "1024": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 108,
+          "topPct": 10.8,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "1025": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 108,
+          "topPct": 10.8,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "1069": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 108,
+          "topPct": 10.8,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "1070": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 108,
+          "topPct": 10.8,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "1071": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 108,
+          "topPct": 10.8,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "1099": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 108,
+          "topPct": 10.8,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "1100": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 108,
+          "topPct": 10.8,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "1101": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 108,
+          "topPct": 10.8,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "1199": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 1000,
+          "top": 108,
+          "topPct": 10.8,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "1200": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 900,
+          "top": 108,
+          "topPct": 12,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "1201": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 900,
+          "top": 108,
+          "topPct": 12,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "1279": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 900,
+          "top": 108,
+          "topPct": 12,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "1280": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 900,
+          "top": 108,
+          "topPct": 12,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "1281": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 900,
+          "top": 108,
+          "topPct": 12,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "1440": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 900,
+          "top": 108,
+          "topPct": 12,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "1535": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 900,
+          "top": 108,
+          "topPct": 12,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "1536": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 900,
+          "top": 108,
+          "topPct": 12,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      },
+      "1537": {
+        "findings": [],
+        "firstAction": {
+          "y": null,
+          "sel": null
+        },
+        "chrome": {
+          "vh": 900,
+          "top": 108,
+          "topPct": 12,
+          "bottom": 0,
+          "bottomPct": 0,
+          "stacked": 1,
+          "topSel": "header.hdr",
+          "bottomSel": null
+        },
+        "hierarchy": {
+          "h1": 32,
+          "largest": 14,
+          "ratio": 2.29,
+          "peers": 0,
+          "share": 0
+        }
+      }
+    },
     "/legal/": {
       "239": {
         "findings": [],
@@ -41666,8 +43999,8 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "240": {
@@ -41690,8 +44023,8 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "241": {
@@ -41714,14 +44047,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "271": {
         "findings": [],
         "firstAction": {
-          "y": 708,
+          "y": 598,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -41738,14 +44071,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "272": {
         "findings": [],
         "firstAction": {
-          "y": 708,
+          "y": 598,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -41762,14 +44095,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "273": {
         "findings": [],
         "firstAction": {
-          "y": 708,
+          "y": 598,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -41786,14 +44119,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "318": {
         "findings": [],
         "firstAction": {
-          "y": 650,
+          "y": 540,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -41810,14 +44143,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "319": {
         "findings": [],
         "firstAction": {
-          "y": 650,
+          "y": 540,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -41834,14 +44167,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "320": {
         "findings": [],
         "firstAction": {
-          "y": 560,
+          "y": 450,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -41858,14 +44191,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "321": {
         "findings": [],
         "firstAction": {
-          "y": 560,
+          "y": 450,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -41882,14 +44215,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "341": {
         "findings": [],
         "firstAction": {
-          "y": 560,
+          "y": 450,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -41906,14 +44239,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "342": {
         "findings": [],
         "firstAction": {
-          "y": 560,
+          "y": 450,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -41930,14 +44263,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "343": {
         "findings": [],
         "firstAction": {
-          "y": 560,
+          "y": 450,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -41954,14 +44287,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "359": {
         "findings": [],
         "firstAction": {
-          "y": 539,
+          "y": 450,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -41978,14 +44311,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "360": {
         "findings": [],
         "firstAction": {
-          "y": 539,
+          "y": 429,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -42002,14 +44335,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "361": {
         "findings": [],
         "firstAction": {
-          "y": 539,
+          "y": 429,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -42026,14 +44359,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "390": {
         "findings": [],
         "firstAction": {
-          "y": 522,
+          "y": 412,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -42050,14 +44383,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "459": {
         "findings": [],
         "firstAction": {
-          "y": 468,
+          "y": 358,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -42074,14 +44407,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "460": {
         "findings": [],
         "firstAction": {
-          "y": 468,
+          "y": 358,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -42098,14 +44431,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "461": {
         "findings": [],
         "firstAction": {
-          "y": 468,
+          "y": 358,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -42122,14 +44455,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "462": {
         "findings": [],
         "firstAction": {
-          "y": 468,
+          "y": 358,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -42146,14 +44479,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "479": {
         "findings": [],
         "firstAction": {
-          "y": 447,
+          "y": 358,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -42170,14 +44503,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "480": {
         "findings": [],
         "firstAction": {
-          "y": 447,
+          "y": 358,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -42194,14 +44527,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "481": {
         "findings": [],
         "firstAction": {
-          "y": 447,
+          "y": 358,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -42218,14 +44551,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "511": {
         "findings": [],
         "firstAction": {
-          "y": 447,
+          "y": 358,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -42242,14 +44575,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "512": {
         "findings": [],
         "firstAction": {
-          "y": 447,
+          "y": 358,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -42266,14 +44599,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "513": {
         "findings": [],
         "firstAction": {
-          "y": 447,
+          "y": 358,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -42290,14 +44623,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "558": {
         "findings": [],
         "firstAction": {
-          "y": 447,
+          "y": 358,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -42314,14 +44647,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "559": {
         "findings": [],
         "firstAction": {
-          "y": 447,
+          "y": 358,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -42338,14 +44671,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "560": {
         "findings": [],
         "firstAction": {
-          "y": 447,
+          "y": 358,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -42362,14 +44695,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "561": {
         "findings": [],
         "firstAction": {
-          "y": 447,
+          "y": 358,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -42386,14 +44719,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "579": {
         "findings": [],
         "firstAction": {
-          "y": 447,
+          "y": 358,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -42410,14 +44743,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "580": {
         "findings": [],
         "firstAction": {
-          "y": 447,
+          "y": 358,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -42434,14 +44767,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "581": {
         "findings": [],
         "firstAction": {
-          "y": 447,
+          "y": 358,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -42458,14 +44791,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "598": {
         "findings": [],
         "firstAction": {
-          "y": 447,
+          "y": 358,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -42482,14 +44815,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "599": {
         "findings": [],
         "firstAction": {
-          "y": 447,
+          "y": 358,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -42506,14 +44839,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "600": {
         "findings": [],
         "firstAction": {
-          "y": 447,
+          "y": 358,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -42530,14 +44863,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "601": {
         "findings": [],
         "firstAction": {
-          "y": 447,
+          "y": 358,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -42554,14 +44887,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "619": {
         "findings": [],
         "firstAction": {
-          "y": 447,
+          "y": 358,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -42578,14 +44911,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "620": {
         "findings": [],
         "firstAction": {
-          "y": 447,
+          "y": 358,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -42602,14 +44935,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "621": {
         "findings": [],
         "firstAction": {
-          "y": 447,
+          "y": 358,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -42626,14 +44959,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "638": {
         "findings": [],
         "firstAction": {
-          "y": 430,
+          "y": 341,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -42650,14 +44983,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "639": {
         "findings": [],
         "firstAction": {
-          "y": 430,
+          "y": 341,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -42674,14 +45007,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "640": {
         "findings": [],
         "firstAction": {
-          "y": 430,
+          "y": 341,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -42698,14 +45031,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "641": {
         "findings": [],
         "firstAction": {
-          "y": 430,
+          "y": 341,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -42722,14 +45055,14 @@
           "h1": 32,
           "largest": 50,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "718": {
         "findings": [],
         "firstAction": {
-          "y": 430,
+          "y": 341,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -42746,14 +45079,14 @@
           "h1": 32,
           "largest": 50.26,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "719": {
         "findings": [],
         "firstAction": {
-          "y": 430,
+          "y": 341,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -42770,14 +45103,14 @@
           "h1": 32,
           "largest": 50.33,
           "ratio": 0.64,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "720": {
         "findings": [],
         "firstAction": {
-          "y": 430,
+          "y": 341,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -42794,14 +45127,14 @@
           "h1": 32,
           "largest": 50.4,
           "ratio": 0.63,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "721": {
         "findings": [],
         "firstAction": {
-          "y": 430,
+          "y": 341,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -42818,14 +45151,14 @@
           "h1": 32,
           "largest": 50.47,
           "ratio": 0.63,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "722": {
         "findings": [],
         "firstAction": {
-          "y": 430,
+          "y": 341,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -42842,14 +45175,14 @@
           "h1": 32,
           "largest": 50.54,
           "ratio": 0.63,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "758": {
         "findings": [],
         "firstAction": {
-          "y": 430,
+          "y": 341,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -42866,14 +45199,14 @@
           "h1": 32,
           "largest": 53.06,
           "ratio": 0.6,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "759": {
         "findings": [],
         "firstAction": {
-          "y": 430,
+          "y": 341,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -42890,14 +45223,14 @@
           "h1": 32,
           "largest": 53.13,
           "ratio": 0.6,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "760": {
         "findings": [],
         "firstAction": {
-          "y": 430,
+          "y": 341,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -42914,14 +45247,14 @@
           "h1": 32,
           "largest": 53.2,
           "ratio": 0.6,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "761": {
         "findings": [],
         "firstAction": {
-          "y": 430,
+          "y": 341,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -42938,14 +45271,14 @@
           "h1": 32,
           "largest": 53.27,
           "ratio": 0.6,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "767": {
         "findings": [],
         "firstAction": {
-          "y": 430,
+          "y": 341,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -42962,14 +45295,14 @@
           "h1": 32,
           "largest": 53.69,
           "ratio": 0.6,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "768": {
         "findings": [],
         "firstAction": {
-          "y": 430,
+          "y": 341,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -42986,14 +45319,14 @@
           "h1": 32,
           "largest": 53.76,
           "ratio": 0.6,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "769": {
         "findings": [],
         "firstAction": {
-          "y": 430,
+          "y": 341,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -43010,14 +45343,14 @@
           "h1": 32,
           "largest": 53.83,
           "ratio": 0.59,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "799": {
         "findings": [],
         "firstAction": {
-          "y": 430,
+          "y": 341,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -43034,14 +45367,14 @@
           "h1": 32,
           "largest": 55.93,
           "ratio": 0.57,
-          "peers": 32,
-          "share": 0.07
+          "peers": 31,
+          "share": 0.06
         }
       },
       "800": {
         "findings": [],
         "firstAction": {
-          "y": 430,
+          "y": 341,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -43059,13 +45392,13 @@
           "largest": 56,
           "ratio": 0.57,
           "peers": 31,
-          "share": 0.07
+          "share": 0.06
         }
       },
       "801": {
         "findings": [],
         "firstAction": {
-          "y": 430,
+          "y": 341,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -43083,13 +45416,13 @@
           "largest": 56.07,
           "ratio": 0.57,
           "peers": 31,
-          "share": 0.07
+          "share": 0.06
         }
       },
       "878": {
         "findings": [],
         "firstAction": {
-          "y": 430,
+          "y": 341,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -43107,13 +45440,13 @@
           "largest": 61.46,
           "ratio": 0.52,
           "peers": 31,
-          "share": 0.07
+          "share": 0.06
         }
       },
       "879": {
         "findings": [],
         "firstAction": {
-          "y": 430,
+          "y": 341,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -43131,13 +45464,13 @@
           "largest": 61.53,
           "ratio": 0.52,
           "peers": 31,
-          "share": 0.07
+          "share": 0.06
         }
       },
       "880": {
         "findings": [],
         "firstAction": {
-          "y": 397,
+          "y": 308,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -43155,13 +45488,13 @@
           "largest": 61.6,
           "ratio": 0.52,
           "peers": 31,
-          "share": 0.07
+          "share": 0.06
         }
       },
       "881": {
         "findings": [],
         "firstAction": {
-          "y": 397,
+          "y": 308,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -43179,13 +45512,13 @@
           "largest": 61.67,
           "ratio": 0.52,
           "peers": 31,
-          "share": 0.07
+          "share": 0.06
         }
       },
       "899": {
         "findings": [],
         "firstAction": {
-          "y": 397,
+          "y": 308,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -43203,13 +45536,13 @@
           "largest": 62.93,
           "ratio": 0.51,
           "peers": 31,
-          "share": 0.07
+          "share": 0.06
         }
       },
       "900": {
         "findings": [],
         "firstAction": {
-          "y": 397,
+          "y": 308,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -43227,13 +45560,13 @@
           "largest": 63,
           "ratio": 0.51,
           "peers": 31,
-          "share": 0.07
+          "share": 0.06
         }
       },
       "901": {
         "findings": [],
         "firstAction": {
-          "y": 397,
+          "y": 308,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -43251,13 +45584,13 @@
           "largest": 63.07,
           "ratio": 0.51,
           "peers": 31,
-          "share": 0.07
+          "share": 0.06
         }
       },
       "919": {
         "findings": [],
         "firstAction": {
-          "y": 397,
+          "y": 308,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -43275,13 +45608,13 @@
           "largest": 64.33,
           "ratio": 0.5,
           "peers": 31,
-          "share": 0.07
+          "share": 0.06
         }
       },
       "920": {
         "findings": [],
         "firstAction": {
-          "y": 397,
+          "y": 308,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -43299,13 +45632,13 @@
           "largest": 64.4,
           "ratio": 0.5,
           "peers": 31,
-          "share": 0.07
+          "share": 0.06
         }
       },
       "921": {
         "findings": [],
         "firstAction": {
-          "y": 397,
+          "y": 308,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -43323,13 +45656,13 @@
           "largest": 64.47,
           "ratio": 0.5,
           "peers": 31,
-          "share": 0.07
+          "share": 0.06
         }
       },
       "959": {
         "findings": [],
         "firstAction": {
-          "y": 397,
+          "y": 308,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -43347,13 +45680,13 @@
           "largest": 67.13,
           "ratio": 0.48,
           "peers": 31,
-          "share": 0.07
+          "share": 0.06
         }
       },
       "960": {
         "findings": [],
         "firstAction": {
-          "y": 405,
+          "y": 275,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -43371,13 +45704,13 @@
           "largest": 67.2,
           "ratio": 0.48,
           "peers": 31,
-          "share": 0.07
+          "share": 0.06
         }
       },
       "961": {
         "findings": [],
         "firstAction": {
-          "y": 405,
+          "y": 275,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -43395,13 +45728,13 @@
           "largest": 67.27,
           "ratio": 0.48,
           "peers": 31,
-          "share": 0.07
+          "share": 0.06
         }
       },
       "998": {
         "findings": [],
         "firstAction": {
-          "y": 405,
+          "y": 275,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -43419,13 +45752,13 @@
           "largest": 69.86,
           "ratio": 0.46,
           "peers": 31,
-          "share": 0.07
+          "share": 0.06
         }
       },
       "999": {
         "findings": [],
         "firstAction": {
-          "y": 405,
+          "y": 275,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -43443,13 +45776,13 @@
           "largest": 69.93,
           "ratio": 0.46,
           "peers": 31,
-          "share": 0.07
+          "share": 0.06
         }
       },
       "1000": {
         "findings": [],
         "firstAction": {
-          "y": 405,
+          "y": 275,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -43473,7 +45806,7 @@
       "1001": {
         "findings": [],
         "firstAction": {
-          "y": 405,
+          "y": 275,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -43497,7 +45830,7 @@
       "1023": {
         "findings": [],
         "firstAction": {
-          "y": 405,
+          "y": 275,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -43521,7 +45854,7 @@
       "1024": {
         "findings": [],
         "firstAction": {
-          "y": 405,
+          "y": 275,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -43545,7 +45878,7 @@
       "1025": {
         "findings": [],
         "firstAction": {
-          "y": 405,
+          "y": 275,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -43569,7 +45902,7 @@
       "1069": {
         "findings": [],
         "firstAction": {
-          "y": 405,
+          "y": 275,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -43593,7 +45926,7 @@
       "1070": {
         "findings": [],
         "firstAction": {
-          "y": 405,
+          "y": 275,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -43617,7 +45950,7 @@
       "1071": {
         "findings": [],
         "firstAction": {
-          "y": 405,
+          "y": 275,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -43641,7 +45974,7 @@
       "1099": {
         "findings": [],
         "firstAction": {
-          "y": 405,
+          "y": 275,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -43665,7 +45998,7 @@
       "1100": {
         "findings": [],
         "firstAction": {
-          "y": 405,
+          "y": 275,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -43689,7 +46022,7 @@
       "1101": {
         "findings": [],
         "firstAction": {
-          "y": 405,
+          "y": 275,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -43713,7 +46046,7 @@
       "1199": {
         "findings": [],
         "firstAction": {
-          "y": 405,
+          "y": 275,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -43737,7 +46070,7 @@
       "1200": {
         "findings": [],
         "firstAction": {
-          "y": 405,
+          "y": 275,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -43761,7 +46094,7 @@
       "1201": {
         "findings": [],
         "firstAction": {
-          "y": 405,
+          "y": 275,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -43785,7 +46118,7 @@
       "1279": {
         "findings": [],
         "firstAction": {
-          "y": 405,
+          "y": 275,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -43809,7 +46142,7 @@
       "1280": {
         "findings": [],
         "firstAction": {
-          "y": 405,
+          "y": 275,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -43833,7 +46166,7 @@
       "1281": {
         "findings": [],
         "firstAction": {
-          "y": 405,
+          "y": 275,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -43857,7 +46190,7 @@
       "1440": {
         "findings": [],
         "firstAction": {
-          "y": 405,
+          "y": 275,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -43881,7 +46214,7 @@
       "1535": {
         "findings": [],
         "firstAction": {
-          "y": 405,
+          "y": 275,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -43905,7 +46238,7 @@
       "1536": {
         "findings": [],
         "firstAction": {
-          "y": 405,
+          "y": 275,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {
@@ -43929,7 +46262,7 @@
       "1537": {
         "findings": [],
         "firstAction": {
-          "y": 405,
+          "y": 275,
           "sel": "a.hero-banner-btn.hero-banner-btn--primary"
         },
         "chrome": {

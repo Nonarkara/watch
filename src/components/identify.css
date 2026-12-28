@@ -1,5 +1,5 @@
 /* Photo identifier in the home hero. Ruled ledger, content-sized, no new sizes. */
-.identify { grid-column: 2; }
+.identify { grid-column: 1; }
 /* once there is an answer it takes the whole ledger, not half of it */
 .identify:has(.identify-result) { grid-column: 1 / -1; }
 .home-page .timepop-hero-copy:has(.identify-result) .hero-actions { grid-column: 1 / -1; }

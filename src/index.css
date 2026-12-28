@@ -487,10 +487,13 @@ main.shell { padding-top: var(--space-xl); padding-bottom: calc(var(--space-2xl)
   .discovery-card { overflow-wrap: anywhere; }
   .discovery-actions .btn { white-space: normal; }
 }
-@media (max-width: 319px) {
+/* Beside the mast on a narrow phone, the portrait leaves half its column empty. */
+@media (max-width: 360px) {
   .discovery-opening--photo { display: block; }
   .discovery-portrait { display: flex; align-items: center; gap: 8px; padding: 0 12px 12px; }
   .discovery-portrait img { width: 56px; max-height: 64px; }
+}
+@media (max-width: 319px) {
   .discover-filters .chip { padding-inline: 4px; }
 }
 
