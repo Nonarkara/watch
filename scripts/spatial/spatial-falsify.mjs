@@ -15,7 +15,9 @@
  *
  * Usage: node spatial-falsify.mjs [path-to-built-site]
  */
-import { execFileSync, spawnSync } from "node:child_process";
+import { execFileSync, spawn, spawnSync } from "node:child_process";
+import { once } from "node:events";
+import { createServer } from "node:http";
 import { existsSync, readFileSync, writeFileSync, readdirSync, mkdirSync, rmSync } from "node:fs";
 import { tmpdir, homedir } from "node:os";
 import path from "node:path";
@@ -307,6 +309,21 @@ function requireFinished(res) {
   process.exit(1);
 }
 
+// ---------------------------------------------------------------- the seed page
+// Three rules below tamper with a finding the baseline recorded. A site that
+// has fixed all its findings records none, and those rules then tamper with
+// nothing and report themselves dead. So the copy always carries one page
+// with one known gap.
+mkdirSync(path.join(COPY, "sl-seed"), { recursive: true });
+writeFileSync(
+  path.join(COPY, "sl-seed", "index.html"),
+  `<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>seed</title>
+<style>body{margin:0}main{padding:24px}.sl-seed{display:flex;flex-direction:column}h1{font-size:32px}
+.sl-seed-a,.sl-seed-b{height:24px;background:#ddd}.sl-seed-b{margin-top:400px}</style></head>
+<body><main id="content"><h1>Seed</h1><div class="sl-seed"><div class="sl-seed-a"></div><div class="sl-seed-b"></div></div></main></body></html>`,
+);
+
 // ---------------------------------------------------------------- the baseline
 // Generated from the clean copy, with a synthetic reason on every finding so
 // the clean copy can pass. This baseline is a measuring device for the
@@ -335,6 +352,10 @@ for (const byWidth of Object.values(baseline.routes || {})) {
   }
 }
 writeFileSync(BASELINE, JSON.stringify(baseline, null, 2) + "\n");
+if (!baseline.reasons["dead|div.sl-seed-a"]) {
+  console.error("\nFAIL — the seed page recorded no finding, so the baseline rules would test nothing.\n");
+  process.exit(1);
+}
 
 // ---------------------------------------------------------------- the clean run
 const clean = runGate([]);
@@ -747,6 +768,44 @@ for (const rule of BASELINE_RULES) {
   }
 }
 
+// A page whose data arrives after it has stopped moving. The gate must wait
+// for it, or it measures a shell and finds no holes in what is not there.
+// Only a --base sweep has requests in flight, so this case serves its own page,
+// and the gate runs as an async child so this process can answer it.
+{
+  const server = createServer((req, res) => {
+    if (req.url.startsWith("/late.json")) {
+      return setTimeout(() => {
+        res.writeHead(200, { "content-type": "application/json" });
+        res.end(JSON.stringify("word ".repeat(400)));
+      }, 900);
+    }
+    res.writeHead(req.url.startsWith("/late/") ? 200 : 404, { "content-type": "text/html" });
+    res.end(`<!doctype html><html lang="en"><head><meta name="viewport" content="width=device-width"></head>
+<body><main><h1>Late</h1><p id="x"></p></main>
+<script>fetch("/late.json").then((r) => r.json()).then((t) => { document.getElementById("x").textContent = t; });</script></body></html>`);
+  });
+  await once(server.listen(0, "127.0.0.1"), "listening");
+  const json = path.join(WORK, "late.json");
+  const child = spawn(
+    process.execPath,
+    [CHECK, "--base", `http://127.0.0.1:${server.address().port}/`, "--routes", "/late/",
+      "--widths", WIDTHS, "--baseline", BASELINE, "--json", json],
+    { stdio: "ignore", timeout: ONE_ROUTE_BUDGET_MS },
+  );
+  await once(child, "close");
+  server.close();
+  const chars = existsSync(json)
+    ? JSON.parse(readFileSync(json, "utf8")).measurements.map((m) => m.chars)
+    : [];
+  if (chars.length === WIDTHS.split(",").length && chars.every((c) => c > 1000)) {
+    console.log("  · caught: data that arrives late is measured  [the gate waits for the server]");
+  } else {
+    console.error(`  ✗ data that arrives late was not measured — characters per width: ${chars.join(", ") || "none"}`);
+    failures++;
+  }
+}
+
 if (failures) {
   console.error(`\nFAIL — ${failures} rule(s) did not bite. The gate is not trustworthy.\n`);
   process.exit(1);
@@ -755,7 +814,7 @@ if (failures) {
 const modes = [...new Set(FIXTURES.map((f) => f.mode))].sort();
 console.log(
   `\n  · spatial gate: ${FIXTURES.length} injected page defects, ${BASELINE_RULES.length + 1} broken-baseline cases ` +
-    `and 1 case about the instrument itself, all caught.\n` +
+    `and 2 cases about the instrument itself, all caught.\n` +
     `  · modes covered: ${modes.join(", ")} — ${modes.length} of the 8.\n` +
     `  · Every mode has failed at least once, every rule about the baseline has failed at least once, ` +
     `and a page that decides its layout once, from the width it was loaded at, has been caught at the width ` +

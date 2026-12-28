@@ -386,6 +386,10 @@ function arrived(d) {
     if (img.complete) continue;
     // An explicitly sized lazy image below the fold may never be requested.
     // Its reserved box is still measured; visible or unsized images must settle.
+    // A lazy image that is not rendered at all (inside a closed disclosure) is
+    // never requested either, and it reports a box near the top of the page.
+    // Waiting for it spent the whole settle cap on every width.
+    if (img.loading === 'lazy' && img.checkVisibility && !img.checkVisibility()) continue;
     if (img.loading === 'lazy' &&
         Number(img.getAttribute('width')) > 0 &&
         Number(img.getAttribute('height')) > 0 &&
@@ -409,6 +413,9 @@ function arrived(d) {
 function settle(d, cb) {
   var tries = 0, last = null, stable = 0, start = Date.now();
   var verified = false;
+  // Time spent waiting on the server does not count against the page's cap,
+  // up to 8 seconds in all, so a measurement stays bounded.
+  var credit = 8000;
   var w = watch(d);
   function step() {
     var elapsed = Date.now() - start;
@@ -426,15 +433,24 @@ function settle(d, cb) {
     if (stable >= 3 && elapsed >= 100 && quiet && arrived(d)) {
       if (verified) return cb();
       verified = true;
-      // One more beat, then look again. If the page moved, it was still
-      // moving, and the measurement is taken again.
-      setTimeout(function () {
-        var again;
-        try { again = signature(d); } catch (e) { return cb(); }
-        if (again === last) return cb();
-        verified = false; stable = 0; last = again;
-        step();
-      }, 40);
+      // A page holding still can still be WAITING: its data is on the way.
+      // Ask the server to answer only once every request has been served,
+      // give it one more beat, then look again. If the page moved, it was
+      // still moving, and the measurement is taken again.
+      var asked = Date.now();
+      var look = function () {
+        var waited = Math.min(credit, Date.now() - asked);
+        start += waited;
+        credit -= waited;
+        setTimeout(function () {
+          var again;
+          try { again = signature(d); } catch (e) { return cb(); }
+          if (again === last) return cb();
+          verified = false; stable = 0; last = again;
+          step();
+        }, 40);
+      };
+      fetch('/__spatial-idle').then(look, look);
       return;
     }
     setTimeout(step, 25);
@@ -715,12 +731,15 @@ function run() {
   var i = SKIP, j = 0;
   var routeStart = 0;
   function step() {
-    if (i >= ROUTES.length) { post({ measurements: results, done: true }); return; }
+    // The last route's chunk already said "done". A second post from here
+    // holds only this browser's routes and could overtake it.
+    if (i >= ROUTES.length) return;
     var route = ROUTES[i];
     var W = WIDTHS[j];
     loadPage(route, W, heightFor(W), function (rec) {
       rec.route = route; rec.w = W;
       results.push(rec);
+      try { fetch('/__spatial-results', { method: 'POST', body: '{"beat":1}' }); } catch (e) {}
       j++;
       if (j >= WIDTHS.length) {
         j = 0;
@@ -770,6 +789,19 @@ let collected = [];
 // would be a guarantee about nothing.
 const upstreamStatus = new Map();
 let completedRoutes = 0;
+// When the harness was last heard from, and the marker for "one route is
+// done, give the next one a fresh browser".
+let lastHeard = Date.now();
+const RECYCLE = Symbol("recycle");
+// Requests the proxy has not yet answered. A directory sweep reads its files
+// synchronously, so there it is always zero.
+let inflight = 0;
+function answerWhenIdle(res, since = Date.now()) {
+  // Capped: one stalled upstream request must not hold a measurement for ever.
+  if (inflight > 0 && Date.now() - since < 8000) return setTimeout(answerWhenIdle, 25, res, since);
+  res.writeHead(204);
+  res.end();
+}
 function newResultsPromise() {
   return new Promise((resolve) => {
     resultsResolve = resolve;
@@ -781,12 +813,14 @@ function takeResults(req, res) {
   req.on("end", () => {
     res.writeHead(204);
     res.end();
+    lastHeard = Date.now();
     let payload = null;
     try {
       payload = JSON.parse(Buffer.concat(chunks).toString("utf8"));
     } catch (e) {
       payload = { error: "the harness posted something that is not JSON" };
     }
+    if (payload && payload.beat) return;
     if (payload && payload.progress) {
       process.stderr.write(`  · ${payload.progress}\n`);
       return;
@@ -797,7 +831,7 @@ function takeResults(req, res) {
       // gate skip a route whose measurements were never collected.
       if (typeof payload.routes === "number") completedRoutes = payload.routes;
       collected.push(...payload.chunk);
-      if (payload.done && resultsResolve) resultsResolve({ measurements: collected });
+      if (resultsResolve) resultsResolve(payload.done ? { measurements: collected } : RECYCLE);
       return;
     }
     if (resultsResolve) resultsResolve(payload);
@@ -817,6 +851,9 @@ async function startServer(routes, widths) {
         return res.end(harnessHtml(widths, routes, completedRoutes));
       }
       if (raw === "/__spatial-results") return takeResults(req, res);
+      if (raw === "/__spatial-idle") return answerWhenIdle(res);
+      inflight++;
+      res.on("close", () => inflight--);
       const q = (req.url || "").split("?")[1] || "";
       try {
         const target = new URL(raw, base + "/");
@@ -863,6 +900,7 @@ async function startServer(routes, widths) {
         return res.end(harnessHtml(widths, routes, completedRoutes));
       }
       if (raw === "/__spatial-results") return takeResults(req, res);
+      if (raw === "/__spatial-idle") return answerWhenIdle(res);
       const url = path.posix.normalize(raw).replace(/\/+$/, "") || "/";
       if (url.includes("..")) {
         res.writeHead(400);
@@ -1316,7 +1354,8 @@ if (!routes.length) {
 async function measureInBrowser() {
 await startServer(routes, widths);
 
-const prof = `${tmpdir()}/spatial-law-${process.pid}-${Date.now()}`;
+const profBase = `${tmpdir()}/spatial-law-${process.pid}-${Date.now()}`;
+let prof = profBase;
 let cleaned = false;
 function cleanup() {
   if (cleaned) return;
@@ -1359,10 +1398,17 @@ for (const sig of ["SIGINT", "SIGTERM"]) process.on(sig, () => { cleanup(); proc
 //
 // The clock is real now. The gate is slower and its verdict is the same on
 // every run, which is the only property a verdict is worth.
-const RUN_TIMEOUT_MS = 45 * 60 * 1000;
+// ONE BROWSER PER ROUTE. Every same-origin load shares one renderer process,
+// and it keeps growing: on a CI runner it reached 7.2 GB after about 600
+// loads and crashed. The browser process outlived it, so nothing "exited", and
+// the old 45-minute watchdog was longer than the job that ran this gate.
+// So a finished route ends its browser, and the watchdog is on SILENCE: one
+// measurement is bounded at about a minute, so three minutes without a word
+// means this browser will never report again.
+const STALL_MS = 3 * 60 * 1000;
 let payload = null;
 let chromeError = null;
-// Twelve attempts, not five. Another agent on the same machine can take this
+// HISTORY: twelve attempts, not five, when one browser did the whole sweep. Another agent on the same machine can take this
 // gate's browser out from under it with a `pkill -f "Google Chrome"`, and a
 // sweep that is killed at the twentieth minute should try again rather than
 // report a failure that is really a collision.
@@ -1378,13 +1424,23 @@ let chromeError = null;
 // The attempts are not free, so the budget stays finite: twelve is four
 // more than the worst recorded run, and each attempt is bounded by the
 // watchdog above.
-const MAX_ATTEMPTS = 12;
-for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
-  // Pick up where the last attempt stopped.
-  if (attempt > 1) console.error(`  · resuming after ${completedRoutes} route(s)`);
-  // A FRESH profile per attempt: a browser that was killed leaves a dirty
-  // profile behind, and the next attempt would fail for the wrong reason.
-  const attemptProf = attempt === 1 ? prof : `${prof}-${attempt}`;
+// Now the count is CONSECUTIVE failures with no route finished (a finished
+// route resets it). Five silent ones are about 15 minutes, so a hopeless route
+// ends in a FAIL inside the job limit instead of a cancelled run.
+const MAX_ATTEMPTS = 5;
+// `attempt` counts FAILURES only; a recycle after a finished route is not one.
+for (let attempt = 1, launch = 1; attempt <= MAX_ATTEMPTS; launch++) {
+  // A browser can be judged dead just before its last route's results are
+  // handled. They are all here: there is nothing left to measure.
+  if (completedRoutes >= routes.length) {
+    payload = { measurements: collected };
+    chromeError = null;
+    break;
+  }
+  // A FRESH profile per browser: a browser that was killed leaves a dirty
+  // profile behind, and the next one would fail for the wrong reason.
+  prof = `${profBase}-${launch}`;
+  lastHeard = Date.now();
   const waiting = newResultsPromise();
   const child = spawn(
     CHROME,
@@ -1397,7 +1453,7 @@ for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
       "--no-first-run",
       "--no-default-browser-check",
       "--disable-extensions",
-      `--user-data-dir=${attemptProf}`,
+      `--user-data-dir=${prof}`,
       `http://127.0.0.1:${port}/__spatial-harness`,
     ],
     // LOCAL PATCH (kuching-ioc): detached, so the browser leads its own
@@ -1418,10 +1474,8 @@ for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
   child.stderr.on("data", (d) => {
     err += d;
   });
-  // The browser POSTs its measurements back when it is done. The watchdog is
-  // LONGER than the job that runs this gate, or the browser is taken down
-  // mid-sweep and the gate reports a failure that is really a timeout — the
-  // measurement was fine.
+  // The browser POSTs a beat per measurement and its results per route. The
+  // watchdog is on silence (STALL_MS), so a long healthy sweep is never cut.
   //
   // A browser that DIES is not a browser that is slow. Waiting out the whole
   // watchdog for a process that has already exited is how a sweep turns into
@@ -1444,10 +1498,12 @@ for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
     waiting,
     gone,
     new Promise((r) => {
-      watchdog = setTimeout(() => r(timeout), RUN_TIMEOUT_MS);
+      watchdog = setInterval(() => {
+        if (Date.now() - lastHeard > STALL_MS) r(timeout);
+      }, 1000);
     }),
   ]);
-  if (watchdog) clearTimeout(watchdog);
+  clearInterval(watchdog);
   // LOCAL PATCH (kuching-ioc): kill the whole process group, not just the
   // browser process. Chrome's helpers outlive a SIGKILL to the parent, and a
   // gate that leaks a browser per failed attempt fails itself.
@@ -1460,6 +1516,21 @@ for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
       /* already gone */
     }
   }
+  // Let it close before its profile is removed. Bounded: "close" waits for
+  // every holder of the pipes, and a helper outside the group would hold
+  // them for ever.
+  await Promise.race([gone, new Promise((r) => setTimeout(r, 5000).unref())]);
+  child.stdout.destroy();
+  child.stderr.destroy();
+  try {
+    rmSync(prof, { recursive: true, force: true });
+  } catch {
+    /* best effort */
+  }
+  if (got === RECYCLE) {
+    attempt = 1;
+    continue;
+  }
   if (got !== timeout && got !== died) {
     payload = got;
     chromeError = null;
@@ -1468,13 +1539,9 @@ for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
   chromeError =
     got === died
       ? new Error("the browser exited before it reported its measurements")
-      : new Error(`the browser did not finish within ${Math.round(RUN_TIMEOUT_MS / 60000)} minutes`);
-  console.error(`  · Chrome attempt ${attempt}/${MAX_ATTEMPTS} ${got === died ? "exited early" : "did not finish"} — retrying`);
-  try {
-    rmSync(attemptProf, { recursive: true, force: true });
-  } catch {
-    /* best effort */
-  }
+      : new Error(`the browser went silent for ${STALL_MS / 60000} minutes`);
+  console.error(`  · Chrome attempt ${attempt}/${MAX_ATTEMPTS} ${got === died ? "exited early" : "went silent"} — resuming after ${completedRoutes} route(s)`);
+  attempt++;
   await new Promise((r) => setTimeout(r, 3000));
 }
 if (chromeError || !payload) {

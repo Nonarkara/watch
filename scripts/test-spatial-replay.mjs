@@ -18,13 +18,14 @@ const checker = fileURLToPath(new URL('./spatial/spatial-check.mjs', import.meta
 const readinessSource = readFileSync(checker, 'utf8').match(/^function arrived\(d\) \{[\s\S]*?^\}/m)?.[0]
 assert.ok(readinessSource, 'the browser harness must define its image readiness check')
 const arrived = runInNewContext(`(${readinessSource})`, { stillLoading: (doc) => doc.booting })
-const imageReady = ({ top = 800, width = 400, height = 300, loading = 'lazy', complete = false } = {}, doc = {}) =>
+const imageReady = ({ top = 800, width = 400, height = 300, loading = 'lazy', complete = false, rendered = true } = {}, doc = {}) =>
   arrived({
     defaultView: { innerHeight: 800 },
     getElementsByTagName: () => [{
       complete, loading,
       getAttribute: (name) => ({ width, height })[name],
       getBoundingClientRect: () => ({ top }),
+      checkVisibility: () => rendered,
     }],
     ...doc,
   })
@@ -33,6 +34,9 @@ assert.equal(imageReady({ top: 799 }), false, 'a partially visible lazy image st
 assert.equal(imageReady({ width: null }), false, 'an unsized image may change layout')
 assert.equal(imageReady({ height: 0 }), false, 'a zero-sized reservation is not evidence')
 assert.equal(imageReady({ loading: 'eager' }), false, 'eager images still settle')
+assert.equal(imageReady({ top: 0, rendered: false }), true, 'an unrendered lazy image is never requested')
+assert.equal(imageReady({ top: 0, rendered: true }), false, 'a rendered lazy image in view still blocks')
+assert.equal(imageReady({ top: 0, rendered: false, loading: 'eager' }), false, 'an unrendered eager image is requested')
 assert.equal(imageReady({ complete: true, top: 0 }), true, 'a completed visible image does not block')
 assert.equal(imageReady({}, { fonts: { status: 'loading' } }), false, 'fonts still settle')
 assert.equal(imageReady({}, { booting: true }), false, 'a route placeholder is not ready')
