@@ -487,10 +487,14 @@ main.shell { padding-top: var(--space-xl); padding-bottom: calc(var(--space-2xl)
   .discovery-card { overflow-wrap: anywhere; }
   .discovery-actions .btn { white-space: normal; }
 }
-@media (max-width: 319px) {
+/* A 72px portrait beside a wrapping mast leaves the photo stranded in a tall
+   row. Stack it under the identity, the same repair already used at 319px. */
+@media (max-width: 460px) {
   .discovery-opening--photo { display: block; }
   .discovery-portrait { display: flex; align-items: center; gap: 8px; padding: 0 12px 12px; }
   .discovery-portrait img { width: 56px; max-height: 64px; }
+}
+@media (max-width: 319px) {
   .discover-filters .chip { padding-inline: 4px; }
 }
 
