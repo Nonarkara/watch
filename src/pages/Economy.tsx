@@ -55,9 +55,9 @@ export default function Economy() {
                   <span className="lab mono">{f.label.toUpperCase()}</span>
                   <span className="val mono">{f.value}</span>
                   <span className="note dim">{f.detail}</span>
-                  <span className="src mono dim">{f.sources.map((s, i) => s.url
-                    ? <a key={i} className="src-a" href={s.url} target="_blank" rel="noreferrer">{s.name}</a>
-                    : <span key={i}>{s.name}</span>)}</span>
+                  <span className="src mono dim">{f.sources.map((s) => s.url
+                    ? <a key={s.url} className="src-a" href={s.url} target="_blank" rel="noreferrer">{s.name}</a>
+                    : <span key={s.name}>{s.name}</span>)}</span>
                 </div>
               ))}
             </div>

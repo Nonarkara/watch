@@ -7,6 +7,7 @@
 // Resellability (teal) so the buyer reads the whole thing in 5 seconds.
 // The story block quotes the dossier, never invents.
 
+import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import type { Card } from '../lib/data.ts'
 import { yearsLabel } from '../lib/format.ts'
@@ -41,6 +42,8 @@ interface SpotlightProps {
 export default function Spotlight({ card, eyebrow, reason, trend }: SpotlightProps) {
   const c = card
   const m = c.media.find(image => image.match === 'exact_reference') ?? c.media[0]
+  const [failedUrl, setFailedUrl] = useState<string | null>(null)
+  const showPhoto = m && failedUrl !== m.url
   const related = m?.match === 'reference_family'
   const { scarcity, collectibility, resellability } = c.computed
   const provCount = c.provenance_events.length
@@ -70,10 +73,10 @@ export default function Spotlight({ card, eyebrow, reason, trend }: SpotlightPro
 
       <div className="spotlight-grid">
         <a className="spotlight-photo" href={m?.source_url ?? `/w/${c.id}`} target={m?.source_url ? '_blank' : undefined} rel={m?.source_url ? 'noreferrer' : undefined}>
-          {m
-            ? <img src={m.url} alt={related ? `Related watch, not reference ${c.identity.reference}` : c.identity.name} loading="lazy" decoding="async" width={640} height={380} />
-            : <span className="dim">NO CC PHOTO</span>}
-          {m && (
+          {showPhoto
+            ? <img src={m.url} alt={related ? `Related watch, not reference ${c.identity.reference}` : c.identity.name} loading="lazy" decoding="async" width={640} height={380} onError={() => setFailedUrl(m.url)} />
+            : <span className="dim mono micro">{m ? 'PHOTO UNVERIFIED' : 'NO CC PHOTO'}</span>}
+          {showPhoto && (
             <span className="spotlight-photo-cap mono">
               {related ? 'RELATED WATCH · NOT THIS REFERENCE' : 'EXACT REFERENCE'}
               {m.configuration_reference ? ` · ${m.configuration_reference}` : ''}

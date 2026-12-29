@@ -238,7 +238,7 @@ a { color: inherit; text-decoration: none; }
   min-height: 44px;
   display: inline-flex;
   align-items: center;
-  z-index: 9999;
+  z-index: 1200;
   font-family: var(--font-mono);
   font-size: 14px;
   text-decoration: none;
@@ -376,7 +376,7 @@ h1, h2, h3 { text-wrap: balance; font-weight: 600; letter-spacing: -0.02em; }
 @media (min-width: 720px) and (max-width: 999px) { .nav-a { letter-spacing: 0.03em; padding: 0 6px; } }
 @media (max-width: 360px) {
   .nav { grid-template-columns: repeat(4, minmax(max-content, 1fr)); }
-  .nav-a { padding-inline: 1px; letter-spacing: 0; }
+  .nav-a { padding-inline: 4px; font-size: 9px; letter-spacing: 0; }
 }
 @media (max-width: 319px) {
   .nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -917,7 +917,7 @@ details.why p { color: var(--dim); font-size: var(--text-micro); letter-spacing:
 /* Lightbox Modal */
 .lightbox-backdrop {
   position: fixed; inset: 0; background: rgba(0, 0, 0, 0.85);
-  z-index: 999; display: flex; align-items: center; justify-content: center; padding: var(--space-md);
+  z-index: 1000; display: flex; align-items: center; justify-content: center; padding: var(--space-md);
 }
 .lightbox-content {
   position: relative; background: var(--bg); border: var(--border); max-width: 900px; width: 100%;
@@ -1084,7 +1084,7 @@ details.why p { color: var(--dim); font-size: var(--text-micro); letter-spacing:
 }
 .timepop-hero-copy {
   position: relative;
-  z-index: 1;
+  z-index: 10;
   margin: 20px var(--pad) 16px;
   max-width: 34rem;
   padding: 18px 20px 16px;
@@ -1112,7 +1112,7 @@ details.why p { color: var(--dim); font-size: var(--text-micro); letter-spacing:
 
 .hero-ledger {
   position: relative;
-  z-index: 1;
+  z-index: 10;
   background: var(--mg-counter);
   color: var(--paper);
   border-top: var(--mg-rule) solid var(--ink);
@@ -1543,7 +1543,7 @@ details.why p { color: var(--dim); font-size: var(--text-micro); letter-spacing:
    the footer by however tall it is, and it grows (57px empty, 131px with four
    watches); in-flow it can never cover anything, with no number to keep right. */
 .cdock {
-  position: sticky; bottom: 0; z-index: var(--z-drawer);
+  position: sticky; bottom: 0; z-index: 100;
   border-top: 1px solid var(--rule);
   background: var(--bg);
   padding-bottom: var(--sab);
@@ -1706,7 +1706,7 @@ details.why p { color: var(--dim); font-size: var(--text-micro); letter-spacing:
   .dsr-top { grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: var(--space-xl); align-items: start; }
 }
 .dsr-top .dossier-object { padding: 14px; }
-.dsr-top .dossier-object img { height: min(46vw, 300px); }
+.dsr-top .dossier-object img { width: 100%; height: auto; max-height: min(46vw, 300px); object-fit: contain; }
 .dsr-top .dossier-object figcaption { padding-top: 10px; line-height: 1.5; }
 .dossier-photo-note > summary { cursor: pointer; min-block-size: 32px; align-content: center; }
 .masthead .mast-line { margin-top: 10px; max-width: 56ch; }
@@ -2630,7 +2630,7 @@ main.shell:has(.err-boundary) + .ftr { background: var(--paper); }
   margin-top: 20px;
   position: sticky;
   top: var(--header-h, 56px);
-  z-index: 5;
+  z-index: 10;
 }
 .wmp-tab {
   display: flex; flex-direction: column; gap: 4px;
@@ -3012,7 +3012,7 @@ main.shell:has(.err-boundary) + .ftr { background: var(--paper); }
 }
 .art-band {
   position: relative;
-  z-index: 2;
+  z-index: 10;
   flex: 1 1 auto;
   /* body and credit sit in normal flow, stacked and bottom-aligned. An
      absolutely-positioned credit has to have its height guessed by a padding
@@ -3046,7 +3046,7 @@ main.shell:has(.err-boundary) + .ftr { background: var(--paper); }
 .art-band-scrim {
   position: absolute;
   inset: 0;
-  z-index: 1;
+  z-index: 0;
   background: linear-gradient(
     90deg,
     rgba(10, 10, 10, 0.95) 0%,
@@ -3057,7 +3057,7 @@ main.shell:has(.err-boundary) + .ftr { background: var(--paper); }
 }
 .art-band-body {
   position: relative;
-  z-index: 2;
+  z-index: 10;
   padding: var(--space-lg) var(--pad) 0;
   max-width: 62ch;
 }
@@ -3087,7 +3087,7 @@ main.shell:has(.err-boundary) + .ftr { background: var(--paper); }
 }
 .art-band-credit {
   position: relative;
-  z-index: 2;
+  z-index: 10;
   display: block;
   padding: 12px var(--pad) 14px;
   /* kept inside the dark end of the scrim so the attribution stays legible
@@ -3394,10 +3394,10 @@ main.shell:has(.err-boundary) + .ftr { background: var(--paper); }
    The hue variant only tints the 3px top rule above the copy block and
    the eyebrow label, so each page keeps a distinct identity without a
    second accent colour anywhere else. */
-.hero-banner { position: relative; width: calc(100% + 2 * var(--pad) + 2 * var(--sal)); margin: 0 calc(-1 * (var(--pad) + var(--sal))); background: var(--paper-2); border-bottom: 1px solid var(--rule); }
+.hero-banner { position: relative; width: 100%; margin: 0; background: var(--paper-2); border-bottom: 1px solid var(--rule); }
 .hero-banner-grid {
   display: grid; grid-template-columns: 1fr; gap: 24px;
-  padding: 28px calc(var(--pad) + var(--sal)); width: 100%; box-sizing: border-box;
+  padding: 24px 0; width: 100%; box-sizing: border-box;
 }
 .hero-banner--align-center .hero-banner-grid { justify-items: center; text-align: center; }
 .hero-banner--align-left .hero-banner-grid { justify-items: start; text-align: left; }
@@ -4378,6 +4378,7 @@ main.shell:has(.err-boundary) + .ftr { background: var(--paper); }
   font-family: var(--font-mono);
 }
 .srch-btn:hover { background: var(--paper-2); }
+.srch-btn > span:first-child { font-size: 16px; line-height: 1; }
 .srch-btn-text { font-weight: 700; }
 .srch-btn-kbd { font-size: 9px; color: var(--dim); border: 1px solid var(--rule); padding: 1px 4px; }
 @media (max-width: 720px) {
@@ -4399,7 +4400,7 @@ main.shell:has(.err-boundary) + .ftr { background: var(--paper); }
 }
 
 /* ── Search palette (modal) ──────────────────────────────────────────────── */
-.srch-bk { position: fixed; inset: 0; background: rgba(0,0,0,0.7); display: flex; align-items: flex-start; justify-content: center; z-index: 9999; padding-top: 12vh; }
+.srch-bk { position: fixed; inset: 0; background: rgba(0,0,0,0.7); display: flex; align-items: flex-start; justify-content: center; z-index: 1100; padding-top: 12vh; }
 /* .srch is the one soft drop-shadow the house law allows (§11.10-style named
    exemption): a modal floating over a dimmed backdrop needs depth separation
    that a hard offset block cannot give without reading as a misprint. It is
@@ -4758,7 +4759,7 @@ main.shell:has(.err-boundary) + .ftr { background: var(--paper); }
 }
 .labs-hero-copy {
   position: relative;
-  z-index: 1;
+  z-index: 10;
   margin: 20px var(--pad) 16px;
   max-width: 34rem;
   padding: 18px 20px 16px;
@@ -4811,7 +4812,7 @@ main.shell:has(.err-boundary) + .ftr { background: var(--paper); }
 }
 .labs-hero-ledger {
   position: relative;
-  z-index: 1;
+  z-index: 10;
   background: color-mix(in srgb, var(--canvas) 94%, transparent);
   border-top: 1px solid var(--navy);
 }
@@ -5354,7 +5355,7 @@ main.shell:has(.err-boundary) + .ftr { background: var(--paper); }
   position: absolute;
   top: calc(100% + 6px);
   left: 0;
-  z-index: 30;
+  z-index: 100;
   min-width: 240px;
   max-width: 320px;
   padding: 10px 12px;
@@ -5366,7 +5367,6 @@ main.shell:has(.err-boundary) + .ftr { background: var(--paper); }
   opacity: 0;
   transform: translateY(-4px);
   transition: opacity 120ms ease, transform 120ms ease;
-  z-index: 100;
 }
 .cite-source-eyebrow {
   font-size: 9px; letter-spacing: 0.16em; color: var(--coral-text);
@@ -5758,35 +5758,44 @@ main.shell:has(.err-boundary) + .ftr { background: var(--paper); }
 .venue-filters-bar {
   display: flex;
   justify-content: space-between;
-  align-items: center;
+  align-items: flex-start;
   flex-wrap: wrap;
-  gap: var(--space-md);
-  margin: var(--space-lg) 0;
-  border-block: var(--border);
-  padding: var(--space-sm) 0;
+  gap: var(--space-sm) var(--space-md);
+  margin: var(--space-sm) 0 var(--space-md);
+  border: 0;
+  padding: 0;
 }
 .vf-search {
-  flex: 1 1 300px;
+  flex: 1 1 280px;
 }
 .vf-selects {
   display: flex;
   gap: var(--space-sm);
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
+}
+@media (max-width: 639px) {
+  .vf-selects { width: 100%; flex-direction: column; }
+  .vf-selects .mini-sel { width: 100%; }
 }
 .mini-sel {
-  min-height: 38px;
+  min-height: 44px;
   font-size: var(--text-micro);
 }
 
 .venues-grid, .dossier-venue-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
-  gap: var(--space-lg);
-  margin: var(--space-lg) 0;
+  gap: 0;
+  border-top: var(--border);
+  border-left: var(--border);
+  margin: var(--space-md) 0 var(--space-lg);
+  align-items: stretch;
 }
 
 .venue-card, .dossier-venue-card {
-  border: var(--border);
+  border: 0;
+  border-right: var(--border);
+  border-bottom: var(--border);
   background: var(--bg);
   padding: var(--space-md);
   display: flex;
@@ -5795,7 +5804,6 @@ main.shell:has(.err-boundary) + .ftr { background: var(--paper); }
   min-inline-size: 0;
   overflow-wrap: anywhere;
 }
-.venues-grid { align-items: start; }
 .vc-top, .dvc-head {
   display: flex;
   justify-content: space-between;

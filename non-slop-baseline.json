@@ -67,58 +67,9 @@
       "scope": "file"
     },
     {
-      "key": "index-key@src/components/MarketChart.tsx",
-      "rule": "index-key",
-      "file": "src/components/MarketChart.tsx",
-      "severity": "P1",
-      "scope": "file"
-    },
-    {
-      "key": "index-key@src/components/Sparkline.tsx",
-      "rule": "index-key",
-      "file": "src/components/Sparkline.tsx",
-      "severity": "P1",
-      "scope": "file"
-    },
-    {
-      "key": "index-key@src/pages/About.tsx",
-      "rule": "index-key",
-      "file": "src/pages/About.tsx",
-      "severity": "P1",
-      "scope": "file"
-    },
-    {
-      "key": "index-key@src/pages/Dossier.tsx",
-      "rule": "index-key",
-      "file": "src/pages/Dossier.tsx",
-      "severity": "P1",
-      "scope": "file"
-    },
-    {
-      "key": "index-key@src/pages/Economy.tsx",
-      "rule": "index-key",
-      "file": "src/pages/Economy.tsx",
-      "severity": "P1",
-      "scope": "file"
-    },
-    {
-      "key": "index-key@src/pages/Home.tsx",
-      "rule": "index-key",
-      "file": "src/pages/Home.tsx",
-      "severity": "P1",
-      "scope": "file"
-    },
-    {
       "key": "z-index-guess@scripts/spatial/spatial-falsify.mjs",
       "rule": "z-index-guess",
       "file": "scripts/spatial/spatial-falsify.mjs",
-      "severity": "P1",
-      "scope": "file"
-    },
-    {
-      "key": "z-index-guess@src/index.css",
-      "rule": "z-index-guess",
-      "file": "src/index.css",
       "severity": "P1",
       "scope": "file"
     }

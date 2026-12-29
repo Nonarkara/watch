@@ -29,13 +29,13 @@ export default function Sparkline({ msrp, sales }: { msrp: MsrpEntry[]; sales: S
           <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label="Price evidence chart"
             aria-description={`Recorded observations only, ${year(start)} to ${year(end)}, on a scale of zero to ${usd(high)}. Values and sources are listed beside or below the chart.`}>
             <line x1={PAD} y1={H - PAD} x2={W - PAD} y2={H - PAD} stroke="var(--line)" strokeWidth="1" />
-            {retail.map(({ t, v, entry }, i) => (
-              <circle key={i} cx={x(t)} cy={y(v)} r="6" fill="var(--paper)" stroke="var(--ink)" strokeWidth="2" vectorEffect="non-scaling-stroke">
+            {retail.map(({ t, v, entry }) => (
+              <circle key={`${entry.effective_year}-${entry.price_usd}-${entry.source_url}`} cx={x(t)} cy={y(v)} r="6" fill="var(--paper)" stroke="var(--ink)" strokeWidth="2" vectorEffect="non-scaling-stroke">
                 <title>{`${entry.effective_year} list price · ${usd(v)}`}</title>
               </circle>
             ))}
-            {transactions.map(({ t, v, sale }, i) => (
-              <rect key={i} x={x(t) - 5} y={y(v) - 5} width="10" height="10" fill="var(--amber)">
+            {transactions.map(({ t, v, sale }) => (
+              <rect key={`${sale.date}-${sale.price_usd}-${sale.url}`} x={x(t) - 5} y={y(v) - 5} width="10" height="10" fill="var(--amber)">
                 <title>{`${sale.date} verified sale · ${usd(v)}`}</title>
               </rect>
             ))}
@@ -50,7 +50,7 @@ export default function Sparkline({ msrp, sales }: { msrp: MsrpEntry[]; sales: S
           <summary>List-price records · {retail.length}</summary>
           {points.length > 1 && <p className="micro dim">List-price marks sit at the start of the recorded year; the day is unknown.</p>}
           <ul>
-            {retail.map(({ entry }, i) => <li key={i}><a className="src-a" href={entry.source_url} target="_blank" rel="noopener noreferrer">
+            {retail.map(({ entry }) => <li key={`${entry.effective_year}-${entry.price_usd}-${entry.source_url}`}><a className="src-a" href={entry.source_url} target="_blank" rel="noopener noreferrer">
               {entry.effective_year} · {usd(entry.price_usd)} <span aria-hidden="true">↗</span>
             </a>{entry.source_gone && <span className="micro dim"> source page no longer loads</span>}</li>)}
           </ul>

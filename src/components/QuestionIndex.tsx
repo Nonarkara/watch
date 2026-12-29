@@ -1,7 +1,14 @@
+import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { CHAPTERS, LESSONS } from '../lib/lessons.ts'
 import type { Card } from '../lib/data.ts'
 import './lessons.css'
+
+function QuestionThumb({ url }: { url?: string }) {
+  const [failed, setFailed] = useState<string | null>(null)
+  if (!url || failed === url) return null
+  return <img src={url} alt="" loading="lazy" decoding="async" width={72} height={88} onError={() => setFailed(url)} />
+}
 
 /** The twelve questions as one ruled ledger: a row per chapter. */
 export default function QuestionIndex({ cards, photos = false }: { cards: Card[]; photos?: boolean }) {
@@ -21,7 +28,7 @@ export default function QuestionIndex({ cards, photos = false }: { cards: Card[]
                   <span className="qx-q">{l.question}</span>
                   {c && <span className="qx-watch mono">{c.identity.brand} · {c.identity.name}</span>}
                 </span>
-                {m && <img src={m.url} alt="" loading="lazy" decoding="async" width={72} height={88} />}
+                {m && <QuestionThumb url={m.url} />}
               </Link>
             )
           })}

@@ -174,17 +174,17 @@ export default function MarketChart({ cards, brand = 'Rolex', height = 340 }: Pr
           )
         })}
         {/* Diamonds distinguish sample summaries from actual sale dots. */}
-        {quarterly.map((q, i) => {
+        {quarterly.map((q) => {
           const cx = x(q.date), cy = y(q.median)
           return (
-            <rect key={`q-${i}`} x={cx - 4} y={cy - 4} width="8" height="8" transform={`rotate(45 ${cx} ${cy})`} fill="var(--bg)" stroke="var(--amber)" strokeWidth="1.5">
+            <rect key={`q-${q.q}`} x={cx - 4} y={cy - 4} width="8" height="8" transform={`rotate(45 ${cx} ${cy})`} fill="var(--bg)" stroke="var(--amber)" strokeWidth="1.5">
               <title>{`${q.q} · ${usd(q.median)} · n=${q.n} (quarterly median)`}</title>
             </rect>
           )
         })}
         {/* x-axis labels */}
-        {xTicks.map((d, i) => (
-          <text key={`x-${i}`} x={x(d.getTime())} y={H - PAD_B + 16} fontSize="10" fontFamily="var(--font-mono)" fill="var(--dim)" textAnchor="middle">
+        {xTicks.map((d) => (
+          <text key={`x-${d.toISOString()}`} x={x(d.getTime())} y={H - PAD_B + 16} fontSize="10" fontFamily="var(--font-mono)" fill="var(--dim)" textAnchor="middle">
             {d.toISOString().slice(0, 7)}
           </text>
         ))}
@@ -193,8 +193,8 @@ export default function MarketChart({ cards, brand = 'Rolex', height = 340 }: Pr
         <details className="market-chart-sources market-chart-outliers">
           <summary>{outliers.length} {outliers.length === 1 ? 'sale' : 'sales'} not plotted · above 5× the sample median</summary>
           <ul>
-            {outliers.map((s, i) => (
-              <li key={i} className="mono">
+            {outliers.map((s) => (
+              <li key={`${s.reference}-${s.date}-${s.price_usd}-${s.url}`} className="mono">
                 <a className="src-a" href={s.url} target="_blank" rel="noreferrer">{s.reference} · {s.date}</a>
                 <span>{usd(s.price_usd)}</span>
               </li>
@@ -209,7 +209,7 @@ export default function MarketChart({ cards, brand = 'Rolex', height = 340 }: Pr
       <details className="market-chart-sources">
         <summary>Sale records and event dates</summary>
         <ul>
-          {sortedSales.map((s, i) => <li key={i}><a className="src-a" href={s.url} target="_blank" rel="noreferrer">
+          {sortedSales.map((s) => <li key={`${s.reference}-${s.date}-${s.price_usd}-${s.url}`}><a className="src-a" href={s.url} target="_blank" rel="noreferrer">
             {s.reference} · {s.date} · {usd(s.price_usd)}
           </a></li>)}
         </ul>

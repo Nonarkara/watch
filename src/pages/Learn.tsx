@@ -15,7 +15,7 @@ export default function Learn() {
           stays open. Start at 01 or anywhere.
         </p>
       </header>
-      <QuestionIndex cards={data.cards} photos />
+      <QuestionIndex cards={data.cards} />
     </>
   )
 }

@@ -414,8 +414,8 @@ export default function Dossier() {
             <table className="sales-table dossier-sales" aria-label="Verified sales">
               <thead><tr><th scope="col">Sale</th><th scope="col" className="num">Price</th><th scope="col">Source</th></tr></thead>
               <tbody>
-                {c.notable_sales.map((s, i) => (
-                  <tr key={i}>
+                {c.notable_sales.map((s) => (
+                  <tr key={`${s.venue}-${s.date}-${s.price_usd}-${s.url}`}>
                     <td>{VENUE_LABEL[s.venue] ?? s.venue}<time className="dossier-sale-detail mono micro dim" dateTime={s.date}>{s.date}</time></td>
                     <td className="num">{usd(s.price_usd)}<span className="dossier-sale-detail mono micro dim">{s.box_papers?.replace('_', ' ') ?? 'Set unknown'}</span></td>
                     <td><a className="src-a" href={s.url} target="_blank" rel="noopener noreferrer" aria-label={`Record: ${VENUE_LABEL[s.venue] ?? s.venue}, ${s.date}, ${usd(s.price_usd)}`}>Record <span aria-hidden="true">↗</span></a></td>
@@ -448,12 +448,12 @@ export default function Dossier() {
           <table className="sales-table dossier-sales" aria-label="Variant sales excluded from the estimate">
             <thead><tr><th scope="col">Sale and exclusion</th><th scope="col" className="num">Price</th><th scope="col">Source</th></tr></thead>
             <tbody>
-              {c.variant_sales.map((s, i) => {
+              {c.variant_sales.map((s) => {
                 const fx = s.fx_conversion
                 const result = fx?.original_display ?? usd(s.price_usd)
                 const dateLabel = s.date_basis === 'auction_start' ? 'Auction opened' : s.date_basis === 'lot_date' ? 'Sold' : 'Recorded date'
                 return (
-                <tr key={i}>
+                <tr key={`${s.venue}-${s.date}-${s.price_usd}-${s.url}`}>
                   <td>
                     {VENUE_LABEL[s.venue] ?? s.venue}
                     <span className="dossier-sale-detail mono micro dim">{dateLabel} <time dateTime={s.date}>{s.date}</time></span>
@@ -562,8 +562,8 @@ export default function Dossier() {
         <section className="sect">
           <h2 className="sect-h"><span>Provenance & influence</span><span className="mono">{c.provenance_events.length} SOURCED EVENTS</span></h2>
           <div className="timeline">
-            {[...c.provenance_events].sort((a, b) => a.date.localeCompare(b.date)).map((e, i) => (
-              <div className="tl-item" key={i}>
+            {[...c.provenance_events].sort((a, b) => a.date.localeCompare(b.date)).map((e) => (
+              <div className="tl-item" key={`${e.date}-${e.person_or_event}-${e.source_url}`}>
                 <p className="tl-date">{e.date}</p>
                 <p className="tl-what">{e.person_or_event}</p>
                 <p className="tl-desc">{e.description} <a className="src-a" href={e.source_url} target="_blank" rel="noopener noreferrer">source ↗</a>{e.source_gone && <span className="micro dim"> (that page no longer loads)</span>}</p>
@@ -778,6 +778,12 @@ function findRelated(current: Card, all: Card[]): Card[] {
   return out
 }
 
+function RelatedThumb({ url, alt }: { url?: string; alt: string }) {
+  const [failed, setFailed] = useState<string | null>(null)
+  if (!url || failed === url) return <span className="related-watch-img-empty mono">NO PHOTO</span>
+  return <img src={url} alt={alt} loading="lazy" decoding="async" width={400} height={300} onError={() => setFailed(url)} />
+}
+
 function RelatedWatches({ current, all }: { current: Card; all: Card[] }) {
   const related = findRelated(current, all)
   if (related.length === 0) return null
@@ -792,8 +798,7 @@ function RelatedWatches({ current, all }: { current: Card; all: Card[] }) {
           return (
             <Link key={r.id} to={`/w/${r.id}`} className="related-watch">
               <span className="related-watch-img">
-                {m ? <img src={m.url} alt={r.identity.name} loading="lazy" decoding="async"  width={400} height={300} />
-                  : <span className="related-watch-img-empty mono">NO PHOTO</span>}
+                <RelatedThumb url={m?.url} alt={r.identity.name} />
               </span>
               <span className="related-watch-body">
                 <span className="related-watch-source mono">{r.identity.brand.toUpperCase()} · {r.identity.reference}</span>

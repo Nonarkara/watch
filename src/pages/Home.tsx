@@ -150,9 +150,8 @@ export default function Home() {
   const stills = screen ? screen.sightings.filter((s) => s.media).length : null  // null = not loaded yet; never render a loading state as 0
   const screenPicks = useMemo(() => topScreenPicks(screen), [screen])
   const ticker = useMemo(() => tasteOfRegister(cards), [cards])
-  const archiveLead = ticker.slice(0, 1)
-  const archivePhoto = ticker.slice(1).find((c) => c.media.some((image) => image.match === 'exact_reference')) ?? ticker[1]
-  if (archivePhoto) archiveLead.push(archivePhoto)
+  const exactTicker = ticker.filter((c) => c.media.some((image) => image.match === 'exact_reference'))
+  const archiveLead = [...exactTicker, ...ticker.filter((c) => !exactTicker.includes(c))].slice(0, 4)
   const archiveMore = ticker.filter((c) => !archiveLead.includes(c))
   const asiaPicks = useMemo(() => {
     const byMaker = new Map<string, Card>()
@@ -646,8 +645,8 @@ export default function Home() {
             <span className="sticker-inline mono">CREDITED STILLS · 14 ICONIC FILMS</span>
           </div>
           <ul className="marquee-list">
-            {screenPicks.map((p, i) => (
-              <li key={i}>
+            {screenPicks.map((p) => (
+              <li key={p.href}>
                 <Link to={p.href} className="marquee-link">
                   <span className="marquee-eyebrow mono">{p.meta}</span>
                   <span className="marquee-title">{p.title}</span>

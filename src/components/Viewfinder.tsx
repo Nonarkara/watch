@@ -78,7 +78,7 @@ export function Viewfinder({ onPhoto, onFail, onClose }: { onPhoto: (photo: Blob
     <>
       <div className="lens">
         <video ref={video} className="lens-view" muted playsInline aria-label="Live camera" />
-        <Ring held={held} />
+        <Ring held={held} live />
         <p className="lens-say" role="status">{!live ? 'Opening the camera…' : held > 0.2 ? 'Hold still…' : 'Fill the ring with the dial'}</p>
       </div>
       <div className="lens-bar">
@@ -89,11 +89,12 @@ export function Viewfinder({ onPhoto, onFail, onClose }: { onPhoto: (photo: Blob
   )
 }
 
-/** where the dial goes: twelve marks, and an arc that fills while you hold still */
-export function Ring({ held = 0 }: { held?: number }) {
+/** where the dial goes: twelve marks, a centre pip when aiming, and an arc that fills while you hold still */
+export function Ring({ held = 0, live = false }: { held?: number; live?: boolean }) {
   return (
     <svg className="lens-ring" viewBox="0 0 200 200" aria-hidden="true">
       <circle cx="100" cy="100" r="88" />
+      {live && <circle className="lens-pip" cx="100" cy="100" r="2" />}
       {[0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330].map((deg) => (
         <line key={deg} x1="100" y1="16" x2="100" y2={deg % 90 ? 21 : 27} transform={`rotate(${deg} 100 100)`} />
       ))}

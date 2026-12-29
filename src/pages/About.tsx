@@ -20,8 +20,8 @@ function TheoriesDiagram() {
         { x: 640, y: 60, label: 'COLLECTIBILITY', sub: 'how wanted' },
         { x: 80, y: 220, label: 'PROVENANCE', sub: 'what story' },
         { x: 640, y: 220, label: 'ATTENTION', sub: 'who is watching' },
-      ].map((n, i) => (
-        <g key={i}>
+      ].map((n) => (
+        <g key={n.label}>
           <line x1="360" y1="140" x2={n.x} y2={n.y} stroke="var(--line)" strokeWidth="1" />
           <rect x={n.x - 70} y={n.y - 22} width="140" height="44" fill="var(--bg)" stroke="var(--amber)" strokeWidth="1.5" />
           <text x={n.x} y={n.y - 4} fontSize="11" fontFamily="var(--font-mono)" textAnchor="middle" fill="var(--amber)" letterSpacing="1">{n.label}</text>
@@ -53,7 +53,7 @@ function ScarcityDiagram() {
         const y = 24 + i * 36
         const w = (r.weight / 25) * 240
         return (
-          <g key={i}>
+          <g key={r.label}>
             <text x="0" y={y + 13} fontSize="10" fontFamily="var(--font-mono)" fill="var(--fg)" letterSpacing="1">{r.label}</text>
             <rect x="180" y={y} width="240" height="20" fill="var(--paper-2)" stroke="var(--line)" />
             <rect x="180" y={y} width={w} height="20" fill="var(--amber)" fillOpacity="0.85" />
@@ -79,7 +79,7 @@ function PriceWaterfallDiagram() {
         { x: 450, label: 'PROVENANCE', sub: 'event timeline', tone: 'in' },
         { x: 600, label: 'MARKET', sub: 'last hand-to-hand sale', tone: 'out' },
       ].map((step, i) => (
-        <g key={i}>
+        <g key={step.label}>
           <rect x={step.x} y="40" width="120" height="60" fill={step.tone === 'in' ? 'var(--paper-2)' : 'var(--amber)'} stroke="var(--fg)" strokeWidth="1" />
           <text x={step.x + 60} y="68" fontSize="10" fontFamily="var(--font-mono)" textAnchor="middle" fill="var(--fg)" letterSpacing="1">{step.label}</text>
           <text x={step.x + 60} y="84" fontSize="8" fontFamily="var(--font-mono)" textAnchor="middle" fill="var(--dim)">{step.sub.toUpperCase()}</text>
@@ -113,8 +113,8 @@ function HonestyLadderDiagram() {
         { y: 60, label: 'THIN EVIDENCE', sub: 'small-sample median + named band', tone: 'b' },
         { y: 100, label: 'INSUFFICIENT', sub: '"—" + reason code', tone: 'c' },
         { y: 140, label: 'NO EVIDENCE', sub: 'card shows identity, no price', tone: 'd' },
-      ].map((rung, i) => (
-        <g key={i}>
+      ].map((rung) => (
+        <g key={rung.label}>
           <rect x="0" y={rung.y} width="720" height="32" fill={rung.tone === 'a' ? 'var(--amber)' : 'var(--bg)'} stroke={rung.tone === 'a' ? 'var(--amber)' : 'var(--rule)'} strokeWidth="1" />
           <text x="14" y={rung.y + 20} fontSize="11" fontFamily="var(--font-mono)" fill={rung.tone === 'a' ? 'var(--bg)' : 'var(--fg)'} letterSpacing="2">{rung.label}</text>
           <text x="220" y={rung.y + 20} fontSize="10" fontFamily="var(--font-mono)" fill={rung.tone === 'a' ? 'var(--bg)' : 'var(--dim)'}>{rung.sub}</text>
@@ -154,7 +154,7 @@ function HorologyTimeline() {
           const pct = ((e.year - startY) / (endY - startY)) * 100
           const isLeft = i % 2 === 0
           return (
-            <div key={i} className="htl-event" style={{ left: `${pct}%` }}>
+            <div key={`${e.year}-${e.label}`} className="htl-event" style={{ left: `${pct}%` }}>
               <div className={`htl-dot ${isLeft ? 'htl-dot-l' : 'htl-dot-r'}`} />
               <div className={`htl-card ${isLeft ? 'htl-card-l' : 'htl-card-r'}`}>
                 <p className="htl-year mono">{e.year}</p>
@@ -913,7 +913,7 @@ export default function About() {
         </div>
         <div className="history-grid">
           {HISTORY_PIECES.map((piece, i) => (
-            <article className="history-card" key={i}>
+            <article className="history-card" key={piece.title}>
               <div className="history-frame">
                 <img src={`/img/illustration-${['vintage-1960', '1972-royaloak', '1969-chrono', '1950-tank'][i]}.png`} alt={piece.title} loading="lazy" decoding="async" className="history-img"  width={400} height={300} />
                 <span className="frame-id mono">{['1962', '1972', '1969', '1954'][i]}</span>
