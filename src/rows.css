@@ -58,6 +58,7 @@
 .rolex-subtabs > *,
 .labs-card-sources > *,
 .bible-dossier-list > * { flex: 0 0 auto; }
+.labs-card-sources { min-width: 0; max-inline-size: 100%; }
 @media (max-width: 879px) {
   .dsr-top { grid-template-columns: minmax(0, 1fr); }
   .dsr-top > * { min-width: 0; }
